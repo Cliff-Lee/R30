@@ -1,107 +1,398 @@
-% Standalone research fragment.  Do not include in the manuscript before audit.
+% Standalone authoritative research fragment.  It uses only standard
+% amsmath, amssymb, and amsthm notation and is not included in the manuscript.
+
+\paragraph{Definitions and conventions.}
+A \emph{configuration} is a bi-infinite binary sequence
+$x=(x_j)_{j\in\mathbb Z}\in\{0,1\}^{\mathbb Z}$.  Rule~30 acts synchronously:
+if $F(x)$ is the next configuration, then every coordinate is updated from
+the same preceding row by
+\begin{equation}
+  F(x)_j=f(x_{j-1},x_j,x_{j+1})
+  =x_{j-1}\mathbin{\oplus}(x_j\mathbin{\lor}x_{j+1}),
+  \qquad j\in\mathbb Z,
+  \label{eq:p1-rule30}
+\end{equation}
+where $\oplus$ is exclusive OR and $\lor$ is Boolean OR; below, $\land$ and
+$\neg$ denote Boolean AND and negation.  We put $F^0(x)=x$ and write
+$c_x(t)=F^t(x)_0$ for the centre trace.  The support of $x$ is
+\[
+  \operatorname{supp}(x)=\{j\in\mathbb Z:x_j=1\}.
+\]
+Let $\mathbb N_0=\{0,1,2,\ldots\}$.  For $W\in\mathbb N_0$, define
+\[
+  \mathcal X_W=
+  \{x\in\{0,1\}^{\mathbb Z}:x\ne0\text{ and }
+    \operatorname{supp}(x)\subseteq[-W,W]\}.
+\]
+All intervals are inclusive.  The inclusive one-step centre-agreement horizon
+is
+\begin{equation}
+  M(1,W)=\sup\bigl\{H\in\mathbb N_0:
+  \exists x\in\mathcal X_W\ \forall s\in\{0,\ldots,H\},\
+  c_x(s)=c_x(s+1)\bigr\},
+  \label{eq:p1-definition-M}
+\end{equation}
+with $\sup\varnothing=-1$ and value $+\infty$ if the set is unbounded.  Thus
+horizon $H$ consists of $H+1$ equalities and makes the centre column constant
+at times $0,\ldots,H+1$.
+
+We first isolate the finite-cone fact used in both directions of the proof.
+
+\begin{lemma}[Finite-cone trace reconstruction]
+\label{lem:p1-trace-reconstruction}
+Fix $T\in\mathbb N_0$, a prescribed binary centre trace
+$b_0,\ldots,b_T$, and prescribed binary right initial data
+$r_0,\ldots,r_T$ satisfying the compatibility condition $r_0=b_0$.
+There is a unique triangular array
+\[
+  (u_{t,j})_{(t,j)\in\Delta_T},
+  \qquad
+  \Delta_T=\{(t,j):0\le t\le T, |j|\le T-t\},
+\]
+such that
+\begin{enumerate}
+  \item $u_{t,0}=b_t$ for $0\le t\le T$;
+  \item $u_{0,j}=r_j$ for $0\le j\le T$; and
+  \item every local update whose output lies in $\Delta_T$ obeys Rule~30:
+  \[
+    u_{t+1,j}=u_{t,j-1}\oplus(u_{t,j}\lor u_{t,j+1})
+    \quad
+    \bigl(0\le t<T, |j|\le T-t-1\bigr).
+  \]
+\end{enumerate}
+In particular, the prescribed trace and right initial data uniquely determine
+the left initial cells $u_{0,-1},\ldots,u_{0,-T}$ and the entire left
+triangle.
+
+Conversely, the reconstructed array is a genuine finite Rule~30 spacetime
+patch.  If $z\in\{0,1\}^{\mathbb Z}$ is any configuration satisfying
+$z_j=u_{0,j}$ for $-T\le j\le T$, with arbitrary values outside this interval,
+then
+\[
+  F^t(z)_j=u_{t,j}
+  \quad(0\le t\le T, |j|\le T-t).
+\]
+Consequently $F^t(z)_0=b_t$ for $0\le t\le T$, and changing the extension
+outside $[-T,T]$ cannot affect that trace through time $T$.
+\end{lemma}
+
+\begin{proof}
+First set $u_{0,j}=r_j$ for $0\le j\le T$ and $u_{t,0}=b_t$ for
+$0\le t\le T$; compatibility makes the two prescriptions agree at $(0,0)$.
+The nonnegative part of the triangle is then forced forward, from left to
+right in each new row, by
+\[
+  u_{t+1,j}=u_{t,j-1}\oplus(u_{t,j}\lor u_{t,j+1})
+  \quad(1\le j\le T-t-1).
+\]
+Rule~30 is left-permutive: solving the same equation for its left input gives
+\begin{equation}
+  u_{t,j-1}=u_{t+1,j}\oplus(u_{t,j}\lor u_{t,j+1}).
+  \label{eq:p1-left-inverse}
+\end{equation}
+Starting with $j=0$, equation~\eqref{eq:p1-left-inverse} uniquely determines
+column $-1$ for times $0,\ldots,T-1$.  Starting with $j=-1$ then uniquely
+determines column $-2$ for times $0,\ldots,T-2$, and iteration fills the whole
+left triangle.  This proves uniqueness.  It also proves existence: every
+entry has been defined, and each use of \eqref{eq:p1-left-inverse} is equivalent
+to the Rule~30 equation at its output site.  Hence all local equations in
+$\Delta_T$ hold.
+
+Finally, let $z$ be any extension of the reconstructed initial interval.
+At time zero it agrees with $u$ throughout $[-T,T]$.  If it agrees with row
+$t$ on $[-(T-t),T-t]$, then each site of the next interval
+$[-(T-t-1),T-t-1]$ has all three predecessors in the former interval.  The
+synchronous local rule therefore makes row $t+1$ agree as well.  Induction on
+$t$ proves the displayed cone identity and the assertion about arbitrary
+extensions.
+\end{proof}
+
 \begin{theorem}[Exact one-step centre-agreement horizon]
-Let
+\label{thm:p1-exact}
+For every integer $W\ge0$,
 \[
- f(\ell,c,r)=\ell\mathbin{\mathrm{xor}}(c\mathbin{\mathrm{or}}r),
- \qquad F(x)[j]=f(x[j-1],x[j],x[j+1]).
-\]
-For every $W\in\mathbb N_0$, let $M(1,W)$ be the supremum of the inclusive
-horizons $H\in\mathbb N_0$ for which there is a nonzero $x$ supported on
-$[-W,W]$ such that
-\[
- F^s(x)[0]=F^{s+1}(x)[0]\qquad(0\le s\le H).
-\]
-Then
-\[
- M(1,W)=W.
+  M(1,W)=W.
 \]
 \end{theorem}
 
 \begin{proof}
-Write $u_{t,j}=F^t(x)[j]$.  We first construct a witness.  Put
-$q\equiv W\pmod 2$, where $q\in\{0,1\}$, and define
-\[
- y_j=1\quad\Longleftrightarrow\quad j\le q\ \text{ and }\ j\equiv q\pmod2.
-\]
-The alternating ray $j\le q$ is invariant: its interior neighbourhoods are
-$010$ at a one and $101$ at a zero, and at its right endpoint
-$f(0,1,r)=1$ independently of $r$.  Hence $F^t(y)[0]=1-q$ for all $t$.
-Now let
-\[
- \operatorname{supp}(x^{(W)})=\{-W,-W+2,\ldots,q\}.
-\]
-The configurations $x^{(W)}$ and $y$ agree at every $j\ge -W-1$.  By
-radius-one finite dependence, their centre values agree through time $W+1$.
-Thus $x^{(W)}$ is nonzero, is supported on $[-W,W]$, and satisfies all
-equalities indexed by $0\le s\le W$.  Therefore $M(1,W)\ge W$.
+We prove the two inequalities separately.
 
-For the converse, we record two trace-reconstruction facts.  Rule 30 is
-left-permutive, with inverse equation
+\smallskip
+\noindent\emph{Lower bound.}
+Put $q\in\{0,1\}$ for the residue of $W$ modulo two, and define the
+left-infinite configuration $y$ by
+\[
+  y_j=1
+  \quad\Longleftrightarrow\quad
+  j\le q\text{ and }j\equiv q\pmod2.
+\]
+The alternating ray $j\le q$ is invariant.  At its interior sites, a one has
+neighbourhood $010$ and a zero has neighbourhood $101$, and
+$f(0,1,r)=1$ at its right endpoint independently of the value $r$ to its
+right.  Induction on time therefore gives
 \begin{equation}
- u_{t,j-1}=u_{t+1,j}\mathbin{\mathrm{xor}}
-            (u_{t,j}\mathbin{\mathrm{or}}u_{t,j+1}).
- \label{eq:p1-left-inverse}
-\end{equation}
-If $u_{t,0}=1$ for $0\le t\le T$, the local truth table first forces column
-$-1$ to be zero.  A zero column forces its two neighbours to agree.  Induction
-therefore gives
-\begin{equation}
- u_{t,-k}=1\quad\Longleftrightarrow\quad k\ \text{is even}
- \qquad(t+k\le T).
- \label{eq:p1-one-trace}
+  F^t(y)_j=y_j\quad(j\le q, t\ge0),
+  \qquad\text{and hence}\qquad
+  c_y(t)=1-q.
+  \label{eq:p1-invariant-ray}
 \end{equation}
 
-For a zero trace, define Boolean functions
-\[
- P_0=0,qquad
- P_k(r_1,\ldots,r_k)=
- \begin{cases}
-  \displaystyle\bigvee_{i=1}^k r_i,&k\text{ odd},\\[4pt]
-  \displaystyle r_k\mathbin{\mathrm{and}}
-    \bigwedge_{i=1}^{k-1}\neg r_i,&k>0\text{ even}.
- \end{cases}
-\]
-We claim that if $u_{t,0}=0$ for $0\le t\le T$, then
+Truncate only the left end of this ray by defining
 \begin{equation}
- u_{t,-k}=P_k(u_{t,1},\ldots,u_{t,k})qquad(t+k\le T).
- \label{eq:p1-zero-trace}
+  \operatorname{supp}(x^{(W)})=
+  \{-W,-W+2,\ldots,q\}.
+  \label{eq:p1-witness-family}
 \end{equation}
-The cases $k=0,1$ follow directly from the zero-centre agreement rows $000$
-and $101$.  For the induction, set $r_0=0$ and
-$r'_i=f(r_{i-1},r_i,r_{i+1})$.  Equation
-\eqref{eq:p1-left-inverse} reduces the next case to
+This is a nonzero configuration supported on $[-W,W]$.  Since
+$-W\equiv q\pmod2$, the two initial rows $x^{(W)}$ and $y$ agree at
+$-W-1$ and at every site to its right.  Their nearest disagreement to the
+centre is exactly at $-W-2$: there $x^{(W)}_{-W-2}=0$ while
+$y_{-W-2}=1$.  A radius-one dependency cone for the centre at time $t$ uses
+only the initial interval $[-t,t]$.  Therefore this disagreement cannot reach
+the centre for $0\le t\le W+1$, and \eqref{eq:p1-invariant-ray} gives
 \[
- P_{k+1}(r)=P_k(r')\mathbin{\mathrm{xor}}
-             (P_k(r)\mathbin{\mathrm{or}}P_{k-1}(r)).
+  c_{x^{(W)}}(t)=c_y(t)=1-q
+  \qquad(0\le t\le W+1).
 \]
-The identity
+Equivalently,
+$c_{x^{(W)}}(s)=c_{x^{(W)}}(s+1)$ for every $0\le s\le W$.
+Thus $M(1,W)\ge W$.
+
+\smallskip
+\noindent\emph{Upper bound: preliminary trace identities.}
+Write $u_{t,j}=F^t(x)_j$.
+
+First suppose the centre trace is constantly one through time $T$.  At each
+time before $T$, the local equation at the centre is
+\[
+  1=u_{t,-1}\oplus(1\lor u_{t,1})=u_{t,-1}\oplus1,
+\]
+so column $-1$ is zero through time $T-1$.  Whenever a column is zero at two
+successive times, the local equation says that its left and right neighbours
+are equal.  More precisely, if column $j$ is zero through times $0,\ldots,L$,
+then $u_{t,j-1}=u_{t,j+1}$ for $0\le t<L$; if it is one through those times,
+then $u_{t,j-1}=0$ for $0\le t<L$.  Alternating these two observations proves
+by induction that
 \begin{equation}
- \bigvee_{i=1}^n r'_i=\bigvee_{i=1}^{n+1}r_i
- \label{eq:p1-prefix}
+  u_{t,-k}=
+  \begin{cases}
+    1,&k\text{ even},\\
+    0,&k\text{ odd},
+  \end{cases}
+  \qquad t+k\le T.
+  \label{eq:p1-one-trace}
 \end{equation}
-proves both parity cases.  Indeed, the left side of
-\eqref{eq:p1-prefix} is zero iff the right side is zero: starting with
-$r_0=0$, each zero output successively forces the next input to be zero.
-For odd $k$, XOR of the two prefix ORs detects a first one at $k+1$, giving
-the even formula.  For even $k$, $P_k(r')$ detects precisely a first one
-entering at $k+1$, and XOR with the old prefix OR gives the new prefix OR.
-This proves \eqref{eq:p1-zero-trace}.
 
-Suppose now, toward a contradiction, that a nonzero $x$ supported on
-$[-W,W]$ satisfies the one-step centre equalities through inclusive horizon
-$W+1$.  Its centre is constant at times $0,\ldots,W+2$; call the value $a$.
-If $a=1$, one of $W+1,W+2$ is even.  For that even $k>W$,
-\eqref{eq:p1-one-trace} gives $x[-k]=1$, contradicting the support bound.
-
-If $a=0$, choose the odd integer $k=W+1$ when $W$ is even and $k=W+2$ when
-$W$ is odd.  Then $W<k\le W+2$, so $x[-k]=0$, while
-\eqref{eq:p1-zero-trace} gives
+Now suppose the prescribed centre trace is constantly zero through time $T$.
+For a finite right word $r=(r_1,r_2,\ldots)$ define
 \[
- 0=x[-k]=\bigvee_{i=1}^k x[i].
+  A_0(r)=0,
+  \qquad
+  A_k(r)=\bigvee_{i=1}^{k}r_i\quad(k\ge1),
 \]
-All positive cells in the support vanish.  Applying
-\eqref{eq:p1-zero-trace} for $1\le j\le W$ also makes every negative cell in
-the support vanish, and $x[0]=a=0$.  This contradicts $x\ne0$.
-Thus horizon $W+1$ is impossible, so $M(1,W)\le W$.  The two bounds prove the
-claim, including $W=0$.
+and
+\[
+  E_0(r)=0,
+  \qquad
+  E_k(r)=r_k\land\neg A_{k-1}(r)\quad(k\ge1).
+\]
+Thus $A_k$ records whether the first $k$ entries contain a one, whereas $E_k$
+records that the first one occurs exactly at position $k$.  Put
+\begin{equation}
+  P_0(r)=0,
+  \qquad
+  P_k(r)=
+  \begin{cases}
+    A_k(r),&k\text{ odd},\\
+    E_k(r),&k\text{ positive and even}.
+  \end{cases}
+  \label{eq:p1-P-definition}
+\end{equation}
+The value $P_0=0$ is not an inferred boundary condition: it is precisely the
+prescribed zero centre value $u_{t,0}=0$.
+
+We claim that the reconstructed left triangle is
+\begin{equation}
+  u_{t,-k}=P_k(u_{t,1},\ldots,u_{t,k})
+  \qquad(t+k\le T).
+  \label{eq:p1-zero-trace}
+\end{equation}
+For $k=0$ this is the prescribed zero trace.  For $k=1$, the local equation
+$0=u_{t,-1}\oplus u_{t,1}$ gives $u_{t,-1}=u_{t,1}=P_1$.
+
+For the induction, fix a time $t$, put $r_0=0$ and $r_i=u_{t,i}$ for $i\ge1$,
+and write
+\[
+  r'_i=f(r_{i-1},r_i,r_{i+1})=u_{t+1,i}.
+\]
+We need the prefix identity
+\begin{equation}
+  A_n(r')=\bigvee_{i=1}^{n}r'_i
+  =\bigvee_{i=1}^{n+1}r_i=A_{n+1}(r)
+  \qquad(n\ge1).
+  \label{eq:p1-prefix}
+\end{equation}
+To prove it, first note that $r_1=\cdots=r_{n+1}=0$ plainly makes
+$r'_1=\cdots=r'_n=0$.  Conversely, suppose $r'_1=\cdots=r'_n=0$.  Since
+$r_0=0$,
+\[
+  0=r'_1=f(0,r_1,r_2)=r_1\lor r_2,
+\]
+so $r_1=r_2=0$.  If $r_{i-1}=r_i=0$ for some $1\le i\le n$, then
+\[
+  0=r'_i=f(0,0,r_{i+1})=r_{i+1}.
+\]
+Induction gives $r_1=\cdots=r_{n+1}=0$.  Hence the two ORs in
+\eqref{eq:p1-prefix} vanish on exactly the same inputs, and because they are
+Boolean-valued they are equal.
+
+Assume \eqref{eq:p1-zero-trace} for $k-1$ and $k$.  The left inverse
+\eqref{eq:p1-left-inverse} reduces the next column to the Boolean recurrence
+\begin{equation}
+  P_{k+1}(r)
+  =P_k(r')\oplus\bigl(P_k(r)\lor P_{k-1}(r)\bigr).
+  \label{eq:p1-P-recurrence}
+\end{equation}
+Both parity branches follow explicitly.
+
+If $k$ is odd, then $P_k=A_k$, $P_{k-1}=E_{k-1}$, and
+$E_{k-1}\le A_k$.  Using \eqref{eq:p1-prefix},
+\begin{align*}
+  P_k(r')&=A_k(r')=A_{k+1}(r),\\
+  P_k(r)\lor P_{k-1}(r)&=A_k(r),\\
+  P_{k+1}(r)
+    &=A_{k+1}(r)\oplus A_k(r)\\
+    &=\bigl(A_k(r)\lor r_{k+1}\bigr)\oplus A_k(r)\\
+    &=r_{k+1}\land\neg A_k(r)=E_{k+1}(r).
+\end{align*}
+This is the required positive-even formula.
+
+If $k$ is even, then $P_k=E_k$, $P_{k-1}=A_{k-1}$, and
+\begin{equation*}
+  P_k(r)\lor P_{k-1}(r)
+  =E_k(r)\lor A_{k-1}(r)=A_k(r).
+\end{equation*}
+Moreover, \eqref{eq:p1-prefix} gives
+\begin{align*}
+  P_k(r')=E_k(r')
+    &=r'_k\land\neg A_{k-1}(r')\\
+    &=r'_k\land\neg A_k(r)\\
+    &=r_{k+1}\land\neg A_k(r).
+\end{align*}
+For the last equality, if $A_k(r)=1$ both sides are zero; if $A_k(r)=0$, then
+$r_{k-1}=r_k=0$ and $r'_k=f(0,0,r_{k+1})=r_{k+1}$.  The two terms in the next
+XOR are disjoint, so \eqref{eq:p1-P-recurrence} becomes
+\begin{align*}
+  P_{k+1}(r)
+    &=\bigl(r_{k+1}\land\neg A_k(r)\bigr)\oplus A_k(r)\\
+    &=A_k(r)\lor r_{k+1}=A_{k+1}(r),
+\end{align*}
+which is the required odd formula.  This proves \eqref{eq:p1-zero-trace}.
+
+\smallskip
+\noindent\emph{Upper bound: constant-one case.}
+Suppose that some $x\in\mathcal X_W$ satisfies the equalities through horizon
+$W+1$.  Its centre trace is constant through time $T=W+2$.  If that constant
+is one, one of the two integers $W+1,W+2$ is even; call it $k$.  Then
+$W<k\le T$, and \eqref{eq:p1-one-trace} forces $x_{-k}=1$.  This contradicts
+$\operatorname{supp}(x)\subseteq[-W,W]$.
+
+\smallskip
+\noindent\emph{Upper bound: constant-zero case.}
+If the constant centre value is zero, choose the odd integer
+\[
+  k=
+  \begin{cases}
+    W+1,&W\text{ even},\\
+    W+2,&W\text{ odd}.
+  \end{cases}
+\]
+Again $W<k\le T$, so the support condition gives $x_{-k}=0$.  Since $k$ is
+odd, \eqref{eq:p1-zero-trace} gives
+\[
+  0=x_{-k}=A_k(x_1,\ldots,x_k)=\bigvee_{i=1}^{k}x_i.
+\]
+Thus every positive cell in the support is zero.  Equations
+\eqref{eq:p1-P-definition} and \eqref{eq:p1-zero-trace} now give
+$x_{-j}=0$ for $1\le j\le W$, and the prescribed centre value gives $x_0=0$.
+Hence $x=0$, contradicting $x\in\mathcal X_W$.
+
+Both constant values are impossible at horizon $W+1$.  Therefore
+$M(1,W)\le W$, and the lower bound proves $M(1,W)=W$ for every $W\ge0$.
+Explicitly, at $W=0$ the witness $x_0=1$ has centre trace $110$ through time
+two, so $M(1,0)=0$; at $W=1$ the row $101$ on $[-1,1]$ has centre trace
+$0001$ through time three, so $M(1,1)=1$.
+\end{proof}
+
+The same reconstruction gives an exact count of all extremizers.
+
+\begin{theorem}[Enumeration of the extremizers]
+\label{thm:p1-extremizer-count}
+For $W\in\mathbb N_0$, let
+\[
+  \mathcal A_W=
+  \{x\in\mathcal X_W:
+    c_x(s)=c_x(s+1)\text{ for every }0\le s\le W\},
+  \qquad N_W=|\mathcal A_W|.
+\]
+Thus $N_W$ is the number of nonzero configurations supported on $[-W,W]$
+that attain the maximal inclusive horizon $W$ of
+Theorem~\ref{thm:p1-exact}.  Then
+\[
+  N_W=
+  \begin{cases}
+    2^W,&W\text{ even},\\
+    2^W-1,&W\text{ odd}.
+  \end{cases}
+\]
+In particular, $N_0=N_1=1$, while $N_2=4$; nonuniqueness begins at $W=2$.
+\end{theorem}
+
+\begin{proof}
+Membership in $\mathcal A_W$ prescribes a constant centre trace through time
+$T=W+1$.  The initial cells $x_j$ with $j>W$ and $j<-W$ are zero.
+
+Suppose first that $W$ is even, so $T$ is odd.  A constant-zero trace is
+impossible for a nonzero member of $\mathcal A_W$: at the odd exterior
+distance $T=W+1$, the support condition and \eqref{eq:p1-zero-trace} give
+\[
+  0=x_{-T}=A_T(x_1,\ldots,x_T),
+\]
+so all positive cells vanish, and the reconstruction formulas then make the
+negative cells and centre vanish as well.  For a constant-one trace,
+\eqref{eq:p1-one-trace} forces
+\[
+  x_{-k}=1\iff k\text{ is even}\qquad(1\le k\le W),
+\]
+while $x_0=1$; the exterior value $x_{-T}=0$ is compatible because $T$ is odd.
+The $W$ cells $x_1,\ldots,x_W$ are arbitrary.  Conversely, for each of their
+$2^W$ assignments, prescribe the all-one trace through $T$, take
+$x_{W+1}=0$, and use Lemma~\ref{lem:p1-trace-reconstruction}.  The unique
+reconstruction is exactly the displayed negative half and has
+$x_{-(W+1)}=0$, so extending by zeros produces a configuration in
+$\mathcal A_W$.  Hence $N_W=2^W$ for even $W$.
+
+Now suppose that $W$ is odd, so $T$ is even.  A constant-one trace is
+impossible because \eqref{eq:p1-one-trace} forces
+$x_{-T}=1$ at the exterior even distance $T=W+1$.  For a constant-zero trace,
+choose an arbitrary word $x_1,\ldots,x_W$ and put $x_T=x_{W+1}=0$.  The even
+formula gives
+\[
+  x_{-T}=E_T(x_1,\ldots,x_T)
+  =x_T\land\neg A_{T-1}(x_1,\ldots,x_{T-1})=0,
+\]
+so the reconstructed triangle is compatible with the left support boundary.
+Lemma~\ref{lem:p1-trace-reconstruction} proves conversely that extending this
+initial interval by zeros gives a genuine configuration with the prescribed
+zero trace.  The all-zero positive word reconstructs the excluded zero
+configuration; every nonzero positive word gives a distinct nonzero member of
+$\mathcal A_W$.  Thus $N_W=2^W-1$ for odd $W$.
+
+For $W=0$, the even case has no free positive cells and gives the unique row
+$x_0=1$.  For $W=1$, the odd case has the single nonzero positive word
+$x_1=1$; \eqref{eq:p1-zero-trace} gives $x_{-1}=1$ and $x_0=0$, namely the
+unique row $101$ on $[-1,1]$.  At $W=2$ the two positive cells are free, so
+there are four extremizers.  This proves the stated base cases and the onset
+of nonuniqueness.
 \end{proof}
