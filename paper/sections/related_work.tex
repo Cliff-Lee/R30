@@ -1,0 +1,36 @@
+\section{Related work}
+\label{sec:related}
+
+Wolfram's early systematic study placed elementary cellular automata, including
+Rule 30, in the context of statistical mechanics and symbolic dynamics
+\citep{wolfram1983statistical}. The modern prize statement concerns the
+single-cell centre trace generated from the single seed
+\citep{rule30prize}. We use the prize only as motivation; the quantified
+finite-support statement in \cref{eq:strong-separation} is a stronger and
+different target.
+
+Jen developed global and aperiodicity criteria for one-dimensional cellular
+automata \citep{jen1986global,jen1990aperiodicity}. More recently, Kopra
+placed Rule 30 in a class of rapidly left expansive cellular automata and
+proved aperiodicity results for wider traces under hypotheses that do not
+settle the single-cell centre-column problem \citep{kopra2023rapid}. These
+results show that meaningful aperiodicity theorems are available near the
+present question, while also clarifying that changing trace width or the class
+of initial states changes the theorem. Our bounded SAT formulation does not
+subsume those symbolic-dynamical arguments.
+
+The computational method combines satisfiability search and proof logging. Z3
+is used for incremental model discovery \citep{demoura2008z3}; a separate
+truth-table CNF generator supplies DIMACS to CaDiCaL
+\citep{biere2019cadical}. For unsatisfiable cases, CaDiCaL emits plain DRAT,
+and \texttt{drat-trim} checks the resulting clausal proof
+\citep{wetzler2014drat}. This separation is intended to prevent a bare solver
+status from being mistaken for an independently checked bounded result.
+
+The repository also contains initial Lean definitions and elementary local
+identities, using the style of kernel-checked formalization associated with
+Lean \citep{demoura2015lean}. Lean does not presently check the CNF
+correspondence, the DRAT certificates, the finite transition table, or the main
+conjecture. A systematic literature review remains necessary before
+submission; the present bibliography is a conservative scaffold of primary
+sources rather than a claim of completeness.

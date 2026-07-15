@@ -1,0 +1,47 @@
+\section{Witness and certificate verification}
+\label{sec:verification}
+
+Positive and negative solver results require different validation routes.
+A SAT result contains a short constructive object: the initial set of one
+coordinates. Before a witness is saved, the project checks that it is nonzero
+and supported within $[-W,W]$, evolves it through time $H+p$ in a sparse
+cell-array simulator and an independent Python-integer bit-parallel simulator,
+compares every generated row and centre-trace entry, and checks all $H+1$
+centre equalities. The endpoint audit found one such verified record for each
+of the 240 parameter pairs.
+
+An UNSAT result has no comparably short assignment. For each decisive horizon
+the dependency-free encoder writes a DIMACS file. CaDiCaL 3.0.0 is run in a
+separate process with a deterministic seed and emits a plain-DRAT proof.
+A distinct \texttt{drat-trim} process receives the saved CNF and proof. A case
+is marked \texttt{certificate-verified} only if CaDiCaL reports UNSAT,
+\texttt{drat-trim} exits successfully, and its output contains
+\texttt{s VERIFIED}. The manifest stores the parameter tuple, transition
+horizon, filenames, and SHA-256 hashes of the CNF, DRAT file, and combined
+checker log.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/verification_pipeline.pdf}
+  \caption{The finite artifact pipeline. SAT endpoints are replayed as
+  witnesses; first-UNSAT endpoints are checked as clausal proofs.}
+  \label{fig:pipeline}
+\end{figure}
+
+\input{tables/certificate_summary}
+
+The trust statement is bounded. Acceptance by \texttt{drat-trim} checks that
+the saved CNF is unsatisfiable according to the DRAT proof system
+\citep{wetzler2014drat}; it does not prove that the CNF expresses Rule 30.
+That connection is exactly \cref{prop:cnf-correct}. The checker executable,
+operating system, Python code, hash implementation, and artifact preservation
+remain part of the practical trust base. No certificate is described as
+kernel-verified in Lean.
+
+The test suite adds complementary checks. It exhausts all initial
+configurations for several small $(p,W,H)$ triples and compares direct
+simulation with CNF truth; checks all 64 product-neighbourhood transitions;
+cross-checks randomized simulator rows and traces; and tests artifact,
+incremental-solving, frontier, and analysis invariants. These tests protect
+implementation exactness but are not substitutes for the missing general
+reduction proof.

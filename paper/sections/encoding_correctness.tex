@@ -1,0 +1,75 @@
+\section{Encoding correctness: proposition and proof plan}
+\label{sec:correctness}
+
+The central reduction should be stated independently of any solver.
+
+\begin{proposition}[Desired CNF correspondence]
+\label{prop:cnf-correct}
+For $p\geq1$, $W\geq0$, and $H\geq0$, the generated CNF
+$\Phi(p,W,H)$ is satisfiable if and only if there exists a nonzero
+configuration $x$ supported on $[-W,W]$ whose Rule 30 centre trace satisfies
+$c_x(s)=c_x(s+p)$ for every integer $0\leq s\leq H$.
+\end{proposition}
+
+The repository exhaustively tests this statement on several small parameter
+triples, but a test suite is not a general proof. The following separates the
+two logical directions and records the remaining obligations.
+
+\subsection{Forward direction: assignment to configuration}
+
+Assume that a total Boolean assignment $\alpha$ satisfies
+$\Phi(p,W,H)$.
+\begin{enumerate}
+  \item Define $x[i]=\alpha(r_{0,i})$ for $-W\leq i\leq W$, and $x[i]=0$
+  otherwise. The nonzero clause gives $x\neq0$, and the definition gives
+  $\supp(x)\subseteq[-W,W]$.
+  \item Prove the finite-propagation lemma \cref{eq:light-cone} by induction on
+  $t$. This justifies replacing any absent predecessor of a boundary variable
+  by the constant zero.
+  \item Prove a local truth-table lemma: satisfaction of all clauses emitted by
+  the local-relation routine is equivalent to
+  \[
+    \alpha(r_{t+1,i})
+    =f(\alpha(r_{t,i-1}),\alpha(r_{t,i}),\alpha(r_{t,i+1})),
+  \]
+  with absent inputs interpreted as zero. The proof must explicitly cover
+  the branch in which a constant-zero input makes an enumerated tuple
+  impossible.
+  \item Induct on $t$ to prove
+  $\alpha(r_{t,i})=F^t(x)[i]$ for every represented pair $(t,i)$. The base
+  case is the definition of $x$; the step uses the local truth-table lemma and
+  the finite-propagation lemma at both cone boundaries.
+  \item Each pair of centre-equality clauses implies
+  $\alpha(r_{s,0})=\alpha(r_{s+p,0})$. Substituting the induction result gives
+  $c_x(s)=c_x(s+p)$ for all $0\leq s\leq H$.
+\end{enumerate}
+
+\subsection{Reverse direction: configuration to assignment}
+
+Assume that $x\neq0$, $\supp(x)\subseteq[-W,W]$, and the $H+1$ required centre
+equalities hold.
+\begin{enumerate}
+  \item Define $\alpha(r_{t,i})=F^t(x)[i]$ for every allocated variable.
+  \item Since $x$ is nonzero within $[-W,W]$, at least one literal in the
+  initial disjunction is true.
+  \item The global definition \cref{eq:rule30} makes every local relation true.
+  The local truth-table lemma, now used from right to left, shows that every
+  emitted clause is satisfied, including clauses whose missing parents denote
+  zero.
+  \item The assumed centre equalities satisfy both implication clauses for
+  every $0\leq s\leq H$.
+  \item Therefore every clause in $\Phi(p,W,H)$ is true under $\alpha$.
+\end{enumerate}
+
+\subsection{Details not yet discharged}
+
+A complete proof still needs a precise semantics for the in-memory CNF object
+and its DIMACS serialization; a proof that variable allocation is injective;
+the general local truth-table lemma with constant inputs; and a line-by-line
+correspondence between the implementation loops and the quantified cone. One
+must also specify whether satisfiable DIMACS is interpreted through a formal
+parser or through the in-memory clause list. The existing small-case
+exhaustion and simulator cross-checks are strong regression evidence, but they
+do not close these proof obligations. Accordingly, we use
+\cref{prop:cnf-correct} as the proposition to be proved, not as a theorem
+already formalized by the project.

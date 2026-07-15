@@ -1,0 +1,38 @@
+\section{Certified finite results}
+\label{sec:results}
+
+The certified domain is
+\[
+  1\leq p\leq12,\qquad 1\leq W\leq20.
+\]
+For every pair, the recorded endpoint witness establishes
+$\mathcal E(p,W,M(p,W))$. The independently accepted certificate at the next
+horizon establishes that $\Phi(p,W,M(p,W)+1)$ is unsatisfiable. Subject to the
+encoding correspondence in \cref{prop:cnf-correct}, these two artifacts pin
+down the exact finite value of $M(p,W)$. The complete table below is generated
+directly from the tracked CSV.
+
+A direct residual calculation on the table gives the following bounded
+corollary.
+
+\begin{proposition}[Finite-grid slope-two bound]
+\label{prop:finite-bound}
+For every $1\leq p\leq12$ and $1\leq W\leq20$,
+\[
+  M(p,W)\leq2W+3.
+\]
+\end{proposition}
+\noindent
+This proposition is a finite restatement of the 240 exact entries, not an
+induction theorem and not a statement for parameters outside the grid. Its
+residual audit is generated rather than transcribed.
+
+\input{tables/bound_summary}
+
+The proposition combines two types of evidence: explicit SAT witnesses at the
+displayed horizons and independently checked UNSAT certificates at the next
+horizons. It should therefore not be paraphrased as a solver-only curve fit.
+Conversely, certificate verification of all finite endpoints does not supply a
+uniform explanation for the bound.
+
+\input{tables/exact_horizons}

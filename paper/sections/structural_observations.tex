@@ -1,0 +1,58 @@
+\section{Empirical structural observations}
+\label{sec:structure}
+
+This section describes patterns in certified values and in selected endpoint
+witnesses. The observations are not promoted to general lemmas.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figures/exact_horizons_heatmap.pdf}
+  \caption{Heatmap of the same certified values as
+  \cref{tab:exact-horizons}. Colour is used only to expose finite-grid
+  structure; it is not a fitted model.}
+  \label{fig:heatmap}
+\end{figure}
+
+\paragraph{The tested $p=1$ row.}
+On the twenty tested widths, the exact row follows $M(1,W)=W$. Each equality
+on that finite interval is supported by the artifacts in
+\cref{tab:exact-horizons}; the suggestion that the formula continues for all
+$W$ is empirical and unproved.
+
+\paragraph{Plateaus and jumps.}
+For several fixed shifts, increasing $W$ leaves $M(p,W)$ constant over multiple
+widths and then produces a larger jump. The heatmap makes these plateaus
+visible. In the detailed $p=2$ study, most strict increases cannot be obtained
+by merely retaining the previous solver-selected witness and choosing the two
+new boundary bits. This rules out a literal recursive chain for those stored
+witnesses, but not a different canonical family or a more subtle induction.
+
+\paragraph{Defect frontiers.}
+The four-state product rows have exact leftmost and rightmost defect
+coordinates. Radius-limited motifs around those frontiers often recur, and
+the $p=2$ models display outward-travelling local cycles. No complete
+normalized product row repeats in the stored $p=2$ endpoint trajectories.
+Because a fixed-radius motif omits the remote interior, a motif-graph cycle
+does not imply a realizable cycle of a full configuration.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.92\textwidth]{figures/representative_defect_path.pdf}
+  \caption{Stored leftmost and rightmost defect-frontier trajectories for one
+  longest-lived $p=2$ endpoint witness. The figure is generated from an
+  existing analysis JSON and is representative, not universal.}
+  \label{fig:defect-path}
+\end{figure}
+
+At the last agreeing row, the radius-one product neighbourhood uniquely
+determines whether the next centre state is a defect. Several terminal motifs
+occur across the stored $p=2$ family; one short sufficient motif appears in
+only part of that family. Thus it is useful as a local forcing pattern but is
+not yet a universal obstruction.
+
+The repository's candidate causal-path lemma proposes that a defect ancestry
+path to the first centre disagreement can be chosen with at most $W$
+non-inward steps. A dynamic program found no counterexample among stored SAT
+models. The quantifier in the proposed lemma, however, ranges over all
+admissible configurations, not just the saved solver witnesses. A proof would
+need a local predecessor-selection argument, and none is presently known.

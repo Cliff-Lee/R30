@@ -1,0 +1,37 @@
+\section{Limitations and open proof obligations}
+\label{sec:limitations}
+
+The finite calculation leaves several logically distinct gaps.
+\begin{enumerate}
+  \item \textbf{Encoding theorem.} The general equivalence in
+  \cref{prop:cnf-correct} has an auditable proof plan and exhaustive small
+  tests, but is not yet formalized or fully written as a conventional proof.
+  \item \textbf{Unbounded parameters.} The certificate set covers only
+  $1\leq p\leq12$ and $1\leq W\leq20$. It gives no theorem for arbitrary
+  $p$ or $W$.
+  \item \textbf{Uniform detection bound.} No general linear bound, including
+  $M(p,W)\leq2W+3$, has been proved. The coefficient and dependence on $p$
+  outside the tested grid are unknown.
+  \item \textbf{Causal-path lemma.} Testing stored witnesses does not prove
+  that every defect evolution admits the proposed bounded-cost ancestry path.
+  \item \textbf{Frontier abstraction.} Radius-limited motifs may merge
+  incompatible contexts. Closure, realizability, and eventual forcing have
+  not been proved for the observed frontier graphs.
+  \item \textbf{Single-seed consequence.} The strong separation statement
+  \cref{eq:strong-separation} remains unproved. Its implication for eventual
+  periodicity also requires proofs that finite support and nonzeroness persist
+  under every time shift.
+  \item \textbf{Formal verification.} Lean currently contains definitions and
+  elementary local identities only. It does not import the CSV, parse DIMACS,
+  check DRAT, or prove the main conjecture.
+\end{enumerate}
+
+The trust boundary is also practical. DRAT checking validates the saved CNF,
+so preservation of source, build instructions, tool revisions, and artifact
+hashes matters. The large raw certificate corpus and endpoint witness JSON
+must be deposited with an immutable archival identifier before publication.
+The tracked manifest is an index, not a replacement for those files.
+
+Most importantly, neither single-centre-column nonperiodicity nor Wolfram Rule
+30 Prize Problem 1 is solved by these computations. Any statement to that
+effect would exceed the evidence.

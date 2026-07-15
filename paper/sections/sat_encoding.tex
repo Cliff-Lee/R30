@@ -1,0 +1,45 @@
+\section{SAT encoding}
+\label{sec:encoding}
+
+For parameters $p\geq1$, $W\geq0$, and $H\geq0$, the generator constructs a
+CNF formula $\Phi(p,W,H)$. A Boolean variable $r_{t,i}$ exists for
+\[
+  0\leq t\leq H+p,\qquad -W-t\leq i\leq W+t,
+\]
+and is intended to mean $F^t(x)[i]=1$. There are no time-zero variables
+outside $[-W,W]$, and a predecessor outside the previous time cone is treated
+as the Boolean constant zero.
+
+The clauses fall into three groups.
+\begin{enumerate}
+  \item \textbf{Nonzero initial state.} The clause
+  $\bigvee_{i=-W}^{W}r_{0,i}$ excludes the all-zero configuration.
+  \item \textbf{Local evolution.} For every later cone variable, the
+  generator enforces
+  \[
+    r_{t+1,i}=
+    r_{t,i-1}\mathbin{\mathrm{xor}}
+      (r_{t,i}\mathbin{\mathrm{or}}r_{t,i+1}).
+  \]
+  It enumerates the eight input triples and, for each triple, forbids the
+  opposite output. When an input is the constant zero, an assignment that
+  gives it value one is already impossible and contributes no clause.
+  \item \textbf{Centre agreement.} For each $0\leq s\leq H$, equality of
+  $r_{s,0}$ and $r_{s+p,0}$ is represented by
+  \[
+    (\neg r_{s,0}\lor r_{s+p,0})
+    \land(r_{s,0}\lor\neg r_{s+p,0}).
+  \]
+\end{enumerate}
+
+Variable allocation is deterministic by increasing time and coordinate.
+DIMACS comments map every initial coordinate to its variable number. This
+allows a SAT model to be decoded without Z3. The Z3 and DIMACS paths share the
+mathematical target but use different encoders: Z3 supports incremental
+discovery, while the dependency-free CNF builder is used for the decisive
+certificate run.
+
+The number of time layers is $H+p+1$, including time zero. This is sufficient
+because the last equality compares times $H$ and $H+p$. By
+\cref{eq:light-cone}, values outside each represented row are necessarily zero;
+no guessed padding is involved.
