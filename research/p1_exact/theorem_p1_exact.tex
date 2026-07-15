@@ -1,0 +1,107 @@
+% Standalone research fragment.  Do not include in the manuscript before audit.
+\begin{theorem}[Exact one-step centre-agreement horizon]
+Let
+\[
+ f(\ell,c,r)=\ell\mathbin{\mathrm{xor}}(c\mathbin{\mathrm{or}}r),
+ \qquad F(x)[j]=f(x[j-1],x[j],x[j+1]).
+\]
+For every $W\in\mathbb N_0$, let $M(1,W)$ be the supremum of the inclusive
+horizons $H\in\mathbb N_0$ for which there is a nonzero $x$ supported on
+$[-W,W]$ such that
+\[
+ F^s(x)[0]=F^{s+1}(x)[0]\qquad(0\le s\le H).
+\]
+Then
+\[
+ M(1,W)=W.
+\]
+\end{theorem}
+
+\begin{proof}
+Write $u_{t,j}=F^t(x)[j]$.  We first construct a witness.  Put
+$q\equiv W\pmod 2$, where $q\in\{0,1\}$, and define
+\[
+ y_j=1\quad\Longleftrightarrow\quad j\le q\ \text{ and }\ j\equiv q\pmod2.
+\]
+The alternating ray $j\le q$ is invariant: its interior neighbourhoods are
+$010$ at a one and $101$ at a zero, and at its right endpoint
+$f(0,1,r)=1$ independently of $r$.  Hence $F^t(y)[0]=1-q$ for all $t$.
+Now let
+\[
+ \operatorname{supp}(x^{(W)})=\{-W,-W+2,\ldots,q\}.
+\]
+The configurations $x^{(W)}$ and $y$ agree at every $j\ge -W-1$.  By
+radius-one finite dependence, their centre values agree through time $W+1$.
+Thus $x^{(W)}$ is nonzero, is supported on $[-W,W]$, and satisfies all
+equalities indexed by $0\le s\le W$.  Therefore $M(1,W)\ge W$.
+
+For the converse, we record two trace-reconstruction facts.  Rule 30 is
+left-permutive, with inverse equation
+\begin{equation}
+ u_{t,j-1}=u_{t+1,j}\mathbin{\mathrm{xor}}
+            (u_{t,j}\mathbin{\mathrm{or}}u_{t,j+1}).
+ \label{eq:p1-left-inverse}
+\end{equation}
+If $u_{t,0}=1$ for $0\le t\le T$, the local truth table first forces column
+$-1$ to be zero.  A zero column forces its two neighbours to agree.  Induction
+therefore gives
+\begin{equation}
+ u_{t,-k}=1\quad\Longleftrightarrow\quad k\ \text{is even}
+ \qquad(t+k\le T).
+ \label{eq:p1-one-trace}
+\end{equation}
+
+For a zero trace, define Boolean functions
+\[
+ P_0=0,qquad
+ P_k(r_1,\ldots,r_k)=
+ \begin{cases}
+  \displaystyle\bigvee_{i=1}^k r_i,&k\text{ odd},\\[4pt]
+  \displaystyle r_k\mathbin{\mathrm{and}}
+    \bigwedge_{i=1}^{k-1}\neg r_i,&k>0\text{ even}.
+ \end{cases}
+\]
+We claim that if $u_{t,0}=0$ for $0\le t\le T$, then
+\begin{equation}
+ u_{t,-k}=P_k(u_{t,1},\ldots,u_{t,k})qquad(t+k\le T).
+ \label{eq:p1-zero-trace}
+\end{equation}
+The cases $k=0,1$ follow directly from the zero-centre agreement rows $000$
+and $101$.  For the induction, set $r_0=0$ and
+$r'_i=f(r_{i-1},r_i,r_{i+1})$.  Equation
+\eqref{eq:p1-left-inverse} reduces the next case to
+\[
+ P_{k+1}(r)=P_k(r')\mathbin{\mathrm{xor}}
+             (P_k(r)\mathbin{\mathrm{or}}P_{k-1}(r)).
+\]
+The identity
+\begin{equation}
+ \bigvee_{i=1}^n r'_i=\bigvee_{i=1}^{n+1}r_i
+ \label{eq:p1-prefix}
+\end{equation}
+proves both parity cases.  Indeed, the left side of
+\eqref{eq:p1-prefix} is zero iff the right side is zero: starting with
+$r_0=0$, each zero output successively forces the next input to be zero.
+For odd $k$, XOR of the two prefix ORs detects a first one at $k+1$, giving
+the even formula.  For even $k$, $P_k(r')$ detects precisely a first one
+entering at $k+1$, and XOR with the old prefix OR gives the new prefix OR.
+This proves \eqref{eq:p1-zero-trace}.
+
+Suppose now, toward a contradiction, that a nonzero $x$ supported on
+$[-W,W]$ satisfies the one-step centre equalities through inclusive horizon
+$W+1$.  Its centre is constant at times $0,\ldots,W+2$; call the value $a$.
+If $a=1$, one of $W+1,W+2$ is even.  For that even $k>W$,
+\eqref{eq:p1-one-trace} gives $x[-k]=1$, contradicting the support bound.
+
+If $a=0$, choose the odd integer $k=W+1$ when $W$ is even and $k=W+2$ when
+$W$ is odd.  Then $W<k\le W+2$, so $x[-k]=0$, while
+\eqref{eq:p1-zero-trace} gives
+\[
+ 0=x[-k]=\bigvee_{i=1}^k x[i].
+\]
+All positive cells in the support vanish.  Applying
+\eqref{eq:p1-zero-trace} for $1\le j\le W$ also makes every negative cell in
+the support vanish, and $x[0]=a=0$.  This contradicts $x\ne0$.
+Thus horizon $W+1$ is impossible, so $M(1,W)\le W$.  The two bounds prove the
+claim, including $W=0$.
+\end{proof}
