@@ -1,0 +1,7 @@
+name = "rule30proof"
+version = "0.1.0"
+defaultTargets = ["Rule30Proof"]
+
+[[lean_lib]]
+name = "Rule30Proof"
+

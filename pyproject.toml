@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rule30-proof"
+version = "0.1.0"
+description = "Exact, reproducible bounded experiments toward Wolfram Rule 30 Prize Problem 1"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "rule30-proof contributors"}]
+dependencies = []
+
+[project.optional-dependencies]
+sat = ["z3-solver>=4.12"]
+test = ["pytest>=8"]
+dev = ["rule30-proof[sat,test]"]
+
+[project.scripts]
+rule30-proof = "rule30proof.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-ra"
+testpaths = ["tests"]
+

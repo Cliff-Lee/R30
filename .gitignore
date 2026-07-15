@@ -1,0 +1,66 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Packaging and compiled files
+dist/
+build/
+*.o
+*.a
+*.so
+*.dylib
+
+# Temporary/editor/OS files
+tmp/
+temp/
+*.tmp
+*.temp
+*.swp
+*~
+.DS_Store
+
+# Downloaded dependencies and locally built solver/checker tools
+.deps/
+deps/
+downloads/
+vendor/
+third_party/
+.local-tools/
+/cadical/
+/drat-trim/
+/kissat/
+cadical
+drat-trim
+kissat
+
+# Generated research artifacts. Commit only the curated milestone index/reports.
+results/*
+!results/.gitkeep
+!results/certificate_manifest.csv
+!results/certificate_status.md
+!results/exact_transitions.csv
+!results/candidate_lemma.md
+!results/frontier_invariant.md
+!results/p2_family_report.md
+!results/pilot/
+results/pilot/*
+!results/pilot/anomalies.md
+!results/pilot/candidate_invariants.md
+!results/pilot/frontier_graph.json
+!results/pilot/manifest.json
+!results/pilot/pilot_instances.csv
+!results/pilot/pilot_report.md
+!results/pilot/transition_table.csv
+
+# Lean build cache
+lean/.lake/
+lean/lake-manifest.json
