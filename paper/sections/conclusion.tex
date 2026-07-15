@@ -10,9 +10,13 @@ corollary is $M(p,W)\leq2W+3$ on this grid.
 The table also exposes potentially useful structure: a simple tested $p=1$
 row, plateaus and jumps at other shifts, and recurring defect-frontier paths.
 These observations motivate a causal-path induction argument, but do not yet
-supply one. The immediate mathematical priorities are to complete the CNF
-correspondence proof and to formulate a closed local invariant that applies to
-all admissible configurations.
+supply one. The mathematical if-and-only-if correctness of the CNF encoding is
+now proved in \cref{prop:cnf-correct}. The reviewed correspondence between that
+specification and the Python implementation is not machine formalized, and
+binding archived CNFs to the audited encoder and recorded parameters remains a
+separate provenance obligation. The main mathematical next steps are to prove
+structural bounds, especially the conjectured exact identity $M(1,W)=W$ for
+arbitrary $W$, and to extend the analysis beyond the finite certified grid.
 
 No conclusion here extends automatically to arbitrary $p$, arbitrary support,
 or unbounded time. In particular, the single-seed centre-column

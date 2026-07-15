@@ -272,9 +272,18 @@ def _pipeline_figure(path: Path) -> None:
     _arrow(c, 610, 154, 610, 116)
     _box(c, 277, 68, 165, 48, "SHA-256 manifest, logs, versions, and statuses")
     _arrow(c, 530, 92, 442, 92)
-    c.setFont(FIGURE_FONT, 9)
+    c.setFont(FIGURE_FONT, 8.5)
     c.setFillColor(colors.HexColor("#313E46"))
-    c.drawString(28, 24, "Certificates establish bounded CNF UNSAT only; the encoding correspondence remains an explicit proof obligation.")
+    c.drawCentredString(
+        width / 2,
+        29,
+        "Mathematical encoding correctness is proved; implementation correspondence is reviewed, not mechanized.",
+    )
+    c.drawCentredString(
+        width / 2,
+        16,
+        "Archived-CNF provenance and parameter binding are separate; bounded UNSAT certificates are checked independently.",
+    )
     c.showPage()
     c.save()
 

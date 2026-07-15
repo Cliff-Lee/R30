@@ -15,9 +15,11 @@
 
 - [x] Forward and reverse directions are separated.
 - [x] Nonzero, support, cone, local relation, and centre-equality clauses are covered.
-- [x] Remaining formalization gaps are listed.
-- [ ] General CNF equivalence proposition is fully proved on paper.
+- [x] General CNF equivalence proposition is fully proved on paper.
+- [x] Paper-to-Python implementation correspondence is reviewed line by line.
+- [ ] Paper-to-Python implementation correspondence is machine formalized.
 - [ ] CNF equivalence proposition is formalized in Lean or another proof assistant.
+- [x] Mathematical encoding correctness, certificate checking, provenance, and toolchain trust are stated separately.
 
 ## Artifacts and reproducibility
 
@@ -26,6 +28,7 @@
 - [x] Defect-frontier figure reads an existing analysis artifact without solving.
 - [x] Certificate counts are generated from `results/certificate_manifest.csv`.
 - [x] Build and asset commands are documented.
+- [ ] Publish a provenance audit binding every archived CNF to the audited encoder and recorded parameter tuple.
 - [ ] Assign an immutable Git tag and archival DOI.
 - [ ] Archive endpoint SAT witness JSON and the 845 MB certificate corpus.
 - [ ] Add archive URLs and checksums after deposition.
