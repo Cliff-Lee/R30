@@ -1,26 +1,26 @@
 \section{Definitions and indexing conventions}
 \label{sec:definitions}
 
-A configuration is a function $x:\Z\to\{0,1\}$. Coordinates increase to the
-right, and all coordinates update synchronously. The local Rule 30 function
-and global map are
+A configuration is a function $x:\Z\to\{0,1\}$.  Coordinates increase to the
+right, and all cells update synchronously.  The local Rule 30 function and
+global map are
 \begin{align}
   f(\ell,c,r) &= \ell\mathbin{\mathrm{xor}}(c\mathbin{\mathrm{or}}r),\\
   F(x)[i] &= f\bigl(x[i-1],x[i],x[i+1]\bigr).
   \label{eq:rule30}
 \end{align}
-Thus the arguments are ordered left, centre, right; no reflection of the
-standard rule is intended. We take $F^0$ to be the identity and define the
-centre trace by $c_x(t)=F^t(x)[0]$.
+The arguments are ordered left, centre, right; no reflection of the standard
+rule is intended.  We take $F^0$ to be the identity and define the centre
+trace by $c_x(t)=F^t(x)[0]$.
 
-The support is $\supp(x)=\{i\in\Z:x[i]=1\}$. For $W\in\Nzero$, let
+The support is $\supp(x)=\{i\in\Z:x[i]=1\}$.  For $W\in\Nzero$, let
 \[
   \mathcal X_W=
   \{x:\Z\to\{0,1\}:x\neq0\ \text{and}\ \supp(x)\subseteq[-W,W]\}.
 \]
-All intervals are inclusive.  The mathematical period-one theorem allows
-$W=0$; the certified computational grid uses $W\geq1$, and the software
-encoding also admits $W=0$.
+All intervals are inclusive.  The period-one theorem allows $W=0$; the
+certified computational grid uses $W\geq1$, while the software encoding also
+admits $W=0$.
 
 For $p\geq1$ and $H\geq0$, define the bounded agreement predicate
 \begin{equation}
@@ -30,37 +30,37 @@ For $p\geq1$ and $H\geq0$, define the bounded agreement predicate
   \forall s\in\{0,\ldots,H\}:\ c_x(s)=c_x(s+p).
   \label{eq:bounded-agreement}
 \end{equation}
-The horizon is inclusive, so \cref{eq:bounded-agreement} contains $H+1$
-equalities. Define the extended-valued extremal function
+Because the horizon is inclusive, \cref{eq:bounded-agreement} contains $H+1$
+equalities.  Define the extended-valued extremal function
 \begin{equation}
   M(p,W)=\sup\{H\in\Nzero:\mathcal E(p,W,H)\},
   \label{eq:extremal}
 \end{equation}
-with the conventions $\sup\varnothing=-1$ and $M(p,W)=\infty$ if the set is
-unbounded. In the certified parameter grid the set is nonempty and finite.
-Consequently, a stored endpoint witness satisfies $\mathcal E(p,W,M(p,W))$,
-whereas the CNF at horizon $M(p,W)+1$ is unsatisfiable. We call the latter the
-\emph{first UNSAT horizon}. This is the manuscript's principal off-by-one
-convention.
+with the conventions $\sup\varnothing=-1$ and $M(p,W)=\infty$ when the set is
+unbounded.  On the certified parameter grid, the set is nonempty and finite.
+A stored endpoint witness therefore satisfies
+$\mathcal E(p,W,M(p,W))$, whereas the CNF at horizon $M(p,W)+1$ is
+unsatisfiable.  We call the latter the \emph{first UNSAT horizon}.  This is the
+main off-by-one convention used throughout the paper.
 
-For $p=1$, agreement through horizon $H$ is exactly the assertion that the
-centre trace is constant at times $0,\ldots,H+1$.  This extra endpoint is
-important in \cref{sec:period-one}: to disprove horizon $H$ one must force a
-change between some consecutive pair indexed by $0\leq s\leq H$.
+For $p=1$, agreement through horizon $H$ means exactly that the centre trace
+is constant at times $0,\ldots,H+1$.  This extra endpoint matters in
+\cref{sec:period-one}: disproving horizon $H$ requires a change between some
+consecutive pair indexed by $0\leq s\leq H$.
 
-For defect analysis we compare complete rows
+For defect analysis, we compare complete rows
 \[
   A_s=F^s(x),\qquad B_s=F^{s+p}(x),
 \]
-and write $P_s(i)=(A_s[i],B_s[i])$. Product states $00$ and $11$ are
+and write $P_s(i)=(A_s[i],B_s[i])$.  Product states $00$ and $11$ are
 agreement states; $01$ is a $B$-only defect and $10$ an $A$-only defect.
 Applying Rule 30 independently to the two components makes $P_s$ an exact
-four-state product cellular automaton, not an approximate abstraction.
+four-state product cellular automaton, not an approximation.
 
-If $\supp(x)\subseteq[-W,W]$, radius-one locality implies
+If $\supp(x)\subseteq[-W,W]$, radius-one locality gives
 \begin{equation}
   \supp(F^t(x))\subseteq[-W-t,W+t].
   \label{eq:light-cone}
 \end{equation}
-The encodings use exactly this finite cone with implicit zero outside it. They
-do not impose periodic, reflecting, or finite-array boundary conditions.
+The encodings use exactly this finite cone, with implicit zeros outside it.
+They do not impose periodic, reflecting, or finite-array boundary conditions.

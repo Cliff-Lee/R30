@@ -1,7 +1,7 @@
 \subsection{Reproducibility}
 \label{sec:reproducibility}
 
-The manuscript assets are rebuilt without starting a solver:
+The manuscript assets can be rebuilt without running a solver:
 \begin{verbatim}
 cd paper
 python3 -m pip install -r requirements.txt
@@ -10,30 +10,34 @@ make assets
 make pdf
 \end{verbatim}
 The generator reads \texttt{results/exact\_transitions.csv} and
-\texttt{results/certificate\_manifest.csv}, checks the full Cartesian grid,
-completion flags, all $M+1$ relations, manifest correspondence, nonempty hash
-fields, and certificate statuses, and then writes the LaTeX tables and vector
-PDF figures. The representative defect figure reads an existing analysis
-JSON; it does not evolve a new state or solve a new instance.
+\texttt{results/certificate\_manifest.csv}.  It checks the complete Cartesian
+grid, completion flags, all $M+1$ relations, manifest correspondence,
+nonempty hash fields, and certificate statuses before writing the LaTeX
+tables and vector PDF figures.  The representative defect figure reads an
+existing analysis JSON; it neither evolves a new state nor solves a new
+instance.
 
 The repository test command is
 \begin{verbatim}
 python -m pytest
 \end{verbatim}
-or equivalently \texttt{make test} from the repository root. The complete
-certificate command, which regenerates and rechecks all decisive cases, is
+or, equivalently, \texttt{make test} from the repository root.  The full
+certificate command, which regenerates and rechecks every decisive case, is
 \begin{verbatim}
 rule30-proof certificates --repository . \
   --cadical "$CADICAL" --checker "$DRAT_TRIM" \
   --jobs 7 --force
 \end{verbatim}
-where the archived run used CaDiCaL 3.0.0 and a recorded
-\texttt{drat-trim} source revision. Exact revision identifiers, status
-counts, and archive policy are maintained in the repository README and
-certificate status report.
+The archived run used CaDiCaL 3.0.0 and a recorded \texttt{drat-trim} source
+revision.  Exact revision identifiers, status counts, and the archive policy are
+maintained in the repository README and certificate status report.  A review
+copy of the repository and computational archive is supplied separately with
+the manuscript; an immutable public release and archival DOI are planned
+before publication.
 
-Reproduction should begin from an immutable source revision and verify the
-SHA-256 manifest before interpreting a certificate status. The generated
-table sources carry a warning not to edit them by hand. Solver logs and proof
-files should remain byte-for-byte artifacts; rerunning a tool may change
-runtime fields or proof bytes without changing the underlying bounded result.
+Reproduction should begin from an immutable source revision and should verify
+the SHA-256 manifest before interpreting any certificate status.  The
+generated table sources contain a warning not to edit them by hand.  Solver
+logs and proof files should remain byte-for-byte artifacts: rerunning a tool
+may change runtime fields or proof bytes without changing the underlying
+bounded result.

@@ -2,29 +2,30 @@
 \label{sec:verification}
 
 The analytic results in \cref{sec:period-one,sec:extremizers} require no
-computational evidence.  This section records a separate layer of exact
-finite computation, principally for $2\leq p\leq12$.  The archived $p=1$
-cases are retained unchanged and provide independent finite consistency
-checks of \cref{thm:p1-exact}; they are not used in its proof.
+computational evidence.  This section presents a separate layer of exact
+finite computation, principally for $2\leq p\leq12$, subject to the
+implementation and provenance assumptions stated below.  The archived $p=1$
+cases are included as finite consistency checks of \cref{thm:p1-exact}; they
+are not used in its proof.
 
 \subsection{Witness and certificate verification}
 
-Positive and negative solver results require different validation routes.
-A SAT result contains a short constructive object: the initial set of one
-coordinates. Before a witness is saved, the project checks that it is nonzero
-and supported within $[-W,W]$, evolves it through time $H+p$ in a sparse
-cell-array simulator and an independent Python-integer bit-parallel simulator,
-compares every generated row and centre-trace entry, and checks all $H+1$
-centre equalities. The endpoint audit found one such verified record for each
-of the 240 parameter pairs.
+SAT and UNSAT results require different forms of validation.  A SAT result
+provides a short constructive object: the initial coordinates containing
+ones.  Before a witness is saved, the project checks that it is nonzero and
+supported within $[-W,W]$.  It then evolves the configuration through time
+$H+p$ using both a sparse cell-array simulator and a separate
+Python-integer bit-parallel simulator.  The audit compares every generated row
+and centre-trace entry and checks all $H+1$ centre equalities.  One verified
+endpoint record was found for each of the 240 parameter pairs.
 
-An UNSAT result has no comparably short assignment. For each decisive horizon
-the dependency-free encoder writes a DIMACS file. CaDiCaL 3.0.0 is run in a
-separate process with a deterministic seed and emits a plain-DRAT proof.
-A distinct \texttt{drat-trim} process receives the saved CNF and proof. A case
-is marked \texttt{certificate-verified} only if CaDiCaL reports UNSAT,
-\texttt{drat-trim} exits successfully, and its output contains
-\texttt{s VERIFIED}. The manifest stores the parameter tuple, transition
+An UNSAT result has no comparably short assignment.  For each decisive
+horizon, the dependency-free encoder writes a DIMACS file.  CaDiCaL 3.0.0 is
+run in a separate process with a deterministic seed and emits a plain-DRAT
+proof.  A distinct \texttt{drat-trim} process then checks the saved CNF and
+proof.  A case is marked \texttt{certificate-verified} only when CaDiCaL
+reports UNSAT, \texttt{drat-trim} exits successfully, and its output contains
+\texttt{s VERIFIED}.  The manifest records the parameter tuple, transition
 horizon, filenames, and SHA-256 hashes of the CNF, DRAT file, and combined
 checker log.
 
@@ -32,35 +33,36 @@ checker log.
   \centering
   \includegraphics[width=\textwidth]{figures/verification_pipeline.pdf}
   \caption{The finite artifact pipeline. SAT endpoints are replayed as
-  witnesses; first-UNSAT endpoints are checked as clausal proofs.}
+  witnesses; first-UNSAT certificates are checked by a separate DRAT checker.}
   \label{fig:pipeline}
 \end{figure}
 
 \input{tables/certificate_summary}
 
 At the level of the mathematical specification, \cref{prop:cnf-correct} proves
-for every $p\geq1$, $W\geq0$, and $H\geq0$ that the generated CNF is
+that, for every $p\geq1$, $W\geq0$, and $H\geq0$, the generated CNF is
 satisfiable if and only if an admissible nonzero finite-support Rule 30 initial
 configuration agrees at the centre with its time-$p$ shift for every
-$0\leq s\leq H$. Certificate
-checking answers a separate question: acceptance by \texttt{drat-trim} checks
-that a saved CNF is unsatisfiable according to the DRAT proof system
-\citep{wetzler2014drat}, but does not by itself establish that the file came
-from the audited encoder with the parameters recorded in the manifest.
+$0\leq s\leq H$.  Certificate checking answers a different question.
+Acceptance by \texttt{drat-trim} verifies that a saved CNF is unsatisfiable
+under the DRAT proof system \citep{wetzler2014drat}; it does not by itself show
+that the file came from the audited encoder with the parameters recorded in
+the manifest.
 
-That provenance link, and the reviewed but not machine-formalized
-correspondence between the mathematical specification and the Python
-implementation, remain assurance obligations. DIMACS parsing, the Python
-runtime, CaDiCaL, DRAT semantics, \texttt{drat-trim}, the operating system and
-hardware, the hash implementation, and artifact preservation remain in the
-practical implementation and toolchain trust base. No certificate or
-paper-to-code correspondence is described as kernel-verified in Lean.
+Two links therefore remain outside the mathematical proposition: the
+provenance of each archived CNF, and the reviewed but not machine-formalized
+correspondence between the specification and the Python implementation.
+DIMACS parsing, the Python runtime, CaDiCaL, DRAT semantics,
+\texttt{drat-trim}, the operating system and hardware, the hash
+implementation, and artifact preservation also remain in the practical trust
+base.  Neither the certificates nor the paper-to-code correspondence are
+described as kernel-verified in Lean.
 
-The test suite adds complementary checks. It exhausts all initial
+The test suite provides complementary checks.  It exhausts all initial
 configurations for several small $(p,W,H)$ triples and compares direct
 simulation with CNF truth; checks all 64 product-neighbourhood transitions;
 cross-checks randomized simulator rows and traces; and tests artifact,
-incremental-solving, frontier, and analysis invariants. These tests protect
+incremental-solving, frontier, and analysis invariants.  These tests support
 implementation exactness and complement the mathematical proof, but they do
-not machine-formalize the paper-to-code correspondence or establish the
-provenance of archived CNFs.
+not formalize the paper-to-code correspondence or establish the provenance of
+archived CNFs.

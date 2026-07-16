@@ -3,12 +3,12 @@
 
 Rule 30 is a nearest-neighbour binary cellular automaton whose elementary
 local rule produces complicated space-time diagrams
-\citep{wolfram1983statistical}.  For the evolution from a single one in an
-otherwise zero configuration, the first Wolfram Rule 30 prize problem asks
-whether the centre column is nonperiodic \citep{rule30prize}.  That question
-remains open.  This paper studies a finite-support extremal problem that is
-mathematically precise, admits an exact solution at time shift one, and can be
-certified computationally for a finite grid of larger shifts.
+\citep{wolfram1983statistical}.  For the orbit of a single one in an otherwise
+zero configuration, the first Wolfram Rule 30 prize problem asks whether the
+centre column is nonperiodic \citep{rule30prize}.  That question remains open.
+Here we study a related finite-support extremal problem that can be solved
+exactly at time shift one and certified computationally on a finite grid of
+larger shifts.
 
 Let $F$ denote Rule 30 and let $c_x(t)=F^t(x)[0]$ be the centre trace.  For a
 positive time shift $p$ and support radius $W$, we define $M(p,W)$ to be the
@@ -17,14 +17,15 @@ in $[-W,W]$ satisfies
 \[
   c_x(s)=c_x(s+p)\qquad(0\leq s\leq H).
 \]
-Thus horizon $H$ comprises $H+1$ equalities.  This extremal function turns a
-qualitative time-shift question into a family of quantitative finite-support
-problems while retaining exact global Rule 30 evolution on the zero
-background.
+Thus horizon $H$ comprises $H+1$ equalities.  In plain terms, $M(p,W)$ is the
+longest time for which a finite configuration can make its centre trace look
+$p$-periodic.  The definition turns an infinite-time qualitative question
+into a family of quantitative finite-support problems while retaining exact
+global Rule 30 evolution on the zero background.
 
 \paragraph{Exact period-one result.}
-The principal result is a complete structural solution for $p=1$.  For every
-integer $W\geq0$,
+For $p=1$, the centre trace is required to remain constant.  We prove that,
+for every integer $W\geq0$,
 \[
   M(1,W)=W.
 \]
@@ -38,14 +39,12 @@ that attain this horizon is
   \end{cases}
 \]
 The formal statements and proofs appear in
-\cref{sec:period-one,sec:extremizers}.  They do not use SAT solving,
-exhaustive search, or software tests.  The proof begins from the classical
-sideways reconstruction made possible by left permutivity.  The additional
-work here is the exact interaction between a prescribed constant trace and the two forced
-zero support boundaries: the all-one trace reconstructs an alternating left
-half, whereas the all-zero trace reconstructs prefix-OR and first-one
-functions.  A truncated invariant alternating ray gives the matching lower
-bound.
+\cref{sec:period-one,sec:extremizers}.  They use neither SAT solving nor
+exhaustive search.  Starting from the classical sideways reconstruction made
+possible by left permutivity, the proof analyzes how a prescribed constant
+centre trace interacts with the zero boundaries on both sides of a
+finite-support configuration.  A truncated invariant alternating ray gives
+the matching lower bound.
 
 \begin{figure}[t]
   \centering
@@ -56,43 +55,31 @@ bound.
   \label{fig:problem}
 \end{figure}
 
-For shifts $p\geq2$, no comparable general formula is proved here.  We retain
-the existing certified computation on the complete grid
-$1\leq p\leq12$, $1\leq W\leq20$.  For each of the 240 parameter pairs, a
-stored witness realizes the final satisfiable horizon and a separately
-checked clausal certificate proves unsatisfiability at the next horizon.  The
-$p=1$ entries now serve as independent finite checks of the analytic theorem;
-the 220 entries with $2\leq p\leq12$ are the higher-shift computational
-results.
+For shifts $p\geq2$, we do not prove a comparable general formula.  Instead,
+we report certificate-backed computations on the grid
+$1\leq p\leq12$, $1\leq W\leq20$.  For each of the 240 parameter pairs, an
+archived witness realizes the final satisfiable horizon, while a separately
+checked clausal certificate proves unsatisfiability of the saved CNF at the
+next horizon.  The $p=1$ entries provide finite consistency checks of the
+analytic theorem; the 220 entries with $2\leq p\leq12$ are the higher-shift
+computational results.  Their interpretation is subject to the implementation
+and provenance assumptions stated in \cref{sec:verification,sec:limitations}.
 
-The contributions are therefore:
+The paper therefore makes four contributions:
 \begin{enumerate}[label=(\arabic*)]
-  \item the finite-support time-shift extremal function $M(p,W)$ with an
+  \item the finite-support time-shift extremal function $M(p,W)$, with an
     explicit inclusive-horizon convention;
   \item an exact proof that $M(1,W)=W$ for every $W\geq0$;
   \item a complete classification and enumeration of the period-one
     extremizers, including the parity formula for $N_W$; and
-  \item an exact CNF correspondence and independently certified finite
-    values on the existing $12$-by-$20$ grid, with all numerical artifacts,
-    hashes, and certificates left unchanged.
+  \item an exact CNF correspondence and certificate-backed finite values
+    on the $12$-by-$20$ parameter grid, with archived witnesses, hashes, and
+    certificates.
 \end{enumerate}
 
-We maintain the following claim hierarchy throughout the paper.
-\begin{enumerate}[label=(\Alph*)]
-  \item \textbf{Proved mathematical theorems:} the finite-cone reconstruction
-    statement, the exact period-one horizon, the extremizer enumeration, and
-    the mathematical correctness of the CNF specification.
-  \item \textbf{Certified finite computations:} endpoint witnesses and
-    checked first-UNSAT certificates for the stated finite grid.
-  \item \textbf{Finite-grid observations:} plateaus, jumps, and recurring
-    defect-frontier behaviour seen in the computed data.
-  \item \textbf{Conjectures:} proposed bounds and structural mechanisms for
-    arbitrary $p\geq2$.
-  \item \textbf{Trusted implementation and provenance assumptions:} the
-    correspondence between audited source and archived files, tool semantics,
-    hash computation, and artifact preservation.
-  \item \textbf{Open Rule 30 questions:} in particular the full single-seed
-    centre-column problem, which is not solved here.
-\end{enumerate}
-This hierarchy is essential.  Neither a complete finite grid nor the exact
-$p=1$ theorem can be promoted to a theorem for arbitrary time shifts.
+Throughout the paper we distinguish proved mathematical theorems, certified
+finite computations, observations from the computed grid, and conjectures for
+arbitrary shifts.  We also state separately the implementation and provenance
+assumptions underlying the archived computational artifacts.  Neither the
+finite grid nor the exact $p=1$ theorem proves a result for arbitrary time
+shifts or resolves the open single-seed centre-column problem.

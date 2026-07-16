@@ -1,70 +1,71 @@
 \section{Structural observations and conjectures}
 \label{sec:structure}
 
-This section describes patterns in certified values and in selected endpoint
-witnesses. The observations are not promoted to general lemmas.
+This section records patterns in the certified values and in selected endpoint
+witnesses.  They are observations, not general lemmas.
 
 \begin{figure}[htbp]
   \centering
   \includegraphics[width=\textwidth]{figures/exact_horizons_heatmap.pdf}
-  \caption{Heatmap of the same certified values as
-  \cref{tab:exact-horizons}. Colour is used only to expose finite-grid
-  structure; it is not a fitted model.}
+  \caption{Heatmap of $M(p,W)$ on $1\leq p\leq12$ and
+  $1\leq W\leq20$. Colour exposes structure within this finite grid only
+  and has no extrapolative meaning.}
   \label{fig:heatmap}
 \end{figure}
 
 \paragraph{The analytic $p=1$ benchmark.}
 On the twenty tested widths, the certified row follows $M(1,W)=W$.  This is
 not an extrapolation: \cref{thm:p1-exact} proves the identity for all
-$W\geq0$.  The finite artifacts provide an independent check on their range,
-but are not evidence used in the theorem.
+$W\geq0$.  The finite artifacts provide a consistency check on their range but are not
+used in the theorem.
 
 \paragraph{Plateaus and jumps.}
-For several fixed shifts, increasing $W$ leaves $M(p,W)$ constant over multiple
-widths and then produces a larger jump. The heatmap makes these plateaus
-visible. In the detailed $p=2$ study, most strict increases cannot be obtained
-by merely retaining the previous solver-selected witness and choosing the two
-new boundary bits. This rules out a literal recursive chain for those stored
-witnesses, but not a different canonical family or a more subtle induction.
+For several fixed shifts, increasing $W$ leaves $M(p,W)$ unchanged over
+multiple widths before a larger jump occurs.  The heatmap makes these
+plateaus visible.  In the detailed $p=2$ study, most strict increases cannot
+be obtained simply by retaining the previous solver-selected witness and
+choosing the two new boundary bits.  This rules out a literal recursive chain
+for those stored witnesses, but not a different canonical family or a more
+subtle induction.
 
 \paragraph{Defect frontiers.}
 The four-state product rows have exact leftmost and rightmost defect
-coordinates. Radius-limited motifs around those frontiers often recur, and
-the $p=2$ models display outward-travelling local cycles. No complete
-normalized product row repeats in the stored $p=2$ endpoint trajectories.
-Because a fixed-radius motif omits the remote interior, a motif-graph cycle
-does not imply a realizable cycle of a full configuration.
+coordinates.  Fixed-radius motifs around those frontiers often recur, and the
+$p=2$ models display outward-travelling local cycles.  No complete normalized
+product row repeats in the stored $p=2$ endpoint trajectories.  Because a
+fixed-radius motif omits the remote interior, a cycle in a motif graph does
+not imply a realizable cycle of full configurations.
 
 \begin{figure}[t]
   \centering
   \includegraphics[width=0.92\textwidth]{figures/representative_defect_path.pdf}
-  \caption{Stored leftmost and rightmost defect-frontier trajectories for one
-  longest-lived $p=2$ endpoint witness. The figure is generated from an
-  existing analysis JSON and is representative, not universal.}
+  \caption{Leftmost and rightmost defect-frontier trajectories for an
+  endpoint witness attaining $M(2,20)=33$. The figure is generated from an
+  archived analysis JSON and is representative, not universal.}
   \label{fig:defect-path}
 \end{figure}
 
 At the last agreeing row, the radius-one product neighbourhood uniquely
-determines whether the next centre state is a defect. Several terminal motifs
-occur across the stored $p=2$ family; one short sufficient motif appears in
-only part of that family. Thus it is useful as a local forcing pattern but is
-not yet a universal obstruction.
+determines whether the next centre state is a defect.  Several terminal motifs
+occur across the stored $p=2$ family, and one short sufficient motif appears
+in only part of that family.  It is therefore useful as a local forcing
+pattern but is not a universal obstruction.
 
 \subsection{Conjectural directions}
 
-The natural extension of the period-one theorem is the following strictly
-stronger assertion.
+The natural extension of the period-one theorem is the following stronger
+assertion.
 \begin{conjecture}[Finite-support time-shift separation]
 \label{conj:all-shifts}
 For every $p\geq1$ and $W\geq0$, the extremal value $M(p,W)$ is finite.
 \end{conjecture}
 Theorem~\ref{thm:p1-exact} proves \cref{conj:all-shifts} only for $p=1$.
 The certified grid proves finitely many additional instances, not the
-quantified conjecture and not a uniform asymptotic bound.
+quantified conjecture or a uniform asymptotic bound.
 
-The repository's candidate causal-path lemma proposes that a defect ancestry
+The repository's candidate causal-path lemma proposes that a defect-ancestry
 path to the first centre disagreement can be chosen with at most $W$
-non-inward steps. A dynamic program found no counterexample among stored SAT
-models. The quantifier in the proposed lemma, however, ranges over all
-admissible configurations, not just the saved solver witnesses. A proof would
-need a local predecessor-selection argument, and none is presently known.
+non-inward steps.  A dynamic program found no counterexample among the stored
+SAT models.  The proposed lemma, however, quantifies over every admissible
+configuration, not only the saved solver witnesses.  A proof would require a
+local predecessor-selection argument, and none is presently known.

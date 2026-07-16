@@ -2,8 +2,8 @@
 \begin{landscape}
 \begin{table}[p]
 \centering
-\scriptsize
-\setlength{\tabcolsep}{2.8pt}
+\footnotesize
+\setlength{\tabcolsep}{3.1pt}
 \begin{tabular}{@{}r*{20}{r}@{}}
 \toprule
 $p\backslash W$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 15 & 16 & 17 & 18 & 19 & 20 \\
@@ -22,7 +22,7 @@ $p\backslash W$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 & 10 & 11 & 12 & 13 & 14 & 1
 12 & 3 & 3 & 5 & 5 & 9 & 9 & 12 & 12 & 12 & 15 & 15 & 16 & 17 & 17 & 18 & 20 & 22 & 22 & 29 & 29 \\
 \bottomrule
 \end{tabular}
-\caption{Certified exact values of $M(p,W)$. Each displayed entry has a replayed SAT witness at the displayed horizon and an independently checked plain-DRAT certificate at the next horizon. Generated from \texttt{results/exact\_transitions.csv}.}
+\caption{Certificate-backed finite values of $M(p,W)$ on $1\leq p\leq12$, $1\leq W\leq20$. Under the implementation and provenance assumptions stated in the text, each entry has a replayed SAT witness at the displayed horizon and a plain-DRAT certificate checked by a separate verifier at the next horizon. Generated from \texttt{results/exact\_transitions.csv}.}
 \label{tab:exact-horizons}
 \end{table}
 \end{landscape}
