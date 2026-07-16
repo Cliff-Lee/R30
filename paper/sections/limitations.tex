@@ -1,37 +1,76 @@
-\section{Limitations and open proof obligations}
+\section{Limitations and future work}
 \label{sec:limitations}
 
-The finite calculation leaves several logically distinct gaps.
+The exact period-one result changes the scope of the open obligations, but it
+does not remove them.
 \begin{enumerate}
-  \item \textbf{Encoding theorem.} The general equivalence in
-  \cref{prop:cnf-correct} has an auditable proof plan and exhaustive small
-  tests, but is not yet formalized or fully written as a conventional proof.
-  \item \textbf{Unbounded parameters.} The certificate set covers only
-  $1\leq p\leq12$ and $1\leq W\leq20$. It gives no theorem for arbitrary
-  $p$ or $W$.
-  \item \textbf{Uniform detection bound.} No general linear bound, including
-  $M(p,W)\leq2W+3$, has been proved. The coefficient and dependence on $p$
-  outside the tested grid are unknown.
-  \item \textbf{Causal-path lemma.} Testing stored witnesses does not prove
-  that every defect evolution admits the proposed bounded-cost ancestry path.
-  \item \textbf{Frontier abstraction.} Radius-limited motifs may merge
-  incompatible contexts. Closure, realizability, and eventual forcing have
-  not been proved for the observed frontier graphs.
-  \item \textbf{Single-seed consequence.} The strong separation statement
-  \cref{eq:strong-separation} remains unproved. Its implication for eventual
-  periodicity also requires proofs that finite support and nonzeroness persist
-  under every time shift.
-  \item \textbf{Formal verification.} Lean currently contains definitions and
-  elementary local identities only. It does not import the CSV, parse DIMACS,
-  check DRAT, or prove the main conjecture.
+  \item \textbf{Scope of the analytic theorem.}
+  Theorems~\ref{thm:p1-exact} and~\ref{thm:p1-count} apply exactly to the
+  time shift $p=1$, arbitrary support radius $W\geq0$, nonzero binary
+  configurations, the zero background, and the inclusive horizon convention
+  of \cref{sec:definitions}.  They give no formula or extremizer count for
+  $p\geq2$.
+
+  \item \textbf{Bounded higher-shift parameters.}
+  The certificate set covers only $2\leq p\leq12$ and
+  $1\leq W\leq20$ beyond the analytic case.  It supplies exact values on that
+  grid but no theorem for arbitrary $p\geq2$ or $W$.
+
+  \item \textbf{Implementation and provenance.}
+  The conventional proof of \cref{prop:cnf-correct} establishes, for every
+  $p\geq1$, $W\geq0$, and $H\geq0$, the equivalence between satisfiability of
+  the mathematical CNF specification and existence of an admissible Rule 30
+  configuration.  The correspondence between that specification and the
+  Python implementation has been reviewed line by line but is not machine
+  formalized.  Each archived CNF must additionally be bound to the audited
+  encoder and recorded parameter tuple.
+
+  \item \textbf{Uniform bounds for larger shifts.}
+  Although $M(1,W)=W$ is now proved, no general bound such as
+  $M(p,W)\leq2W+3$ has been proved for arbitrary $p\geq2$.  The coefficient,
+  dependence on $p$, and correct proof mechanism are unknown.
+
+  \item \textbf{Causal-path and frontier abstractions.}
+  Testing stored witnesses does not prove that every defect evolution admits
+  the proposed bounded-cost ancestry path.  Radius-limited frontier motifs
+  may merge incompatible contexts; their closure, realizability, and eventual
+  forcing have not been established.
+
+  \item \textbf{From finite-support separation to the prize problem.}
+  The all-shifts statement in \cref{conj:all-shifts} remains unproved.  Even a
+  proof for every nonzero finite-support state would require a careful argument
+  connecting eventual periodicity after a time shift to a still-nonzero
+  finite-support state.  The present period-one theorem only excludes a centre
+  trace that is constant from time zero for too long relative to its initial
+  support radius.  It does not settle the single-seed centre-column problem.
+
+  \item \textbf{Formal verification.}
+  Lean currently contains definitions and elementary local identities only.
+  It does not machine-check the finite-cone reconstruction, the period-one
+  theorem, the extremizer enumeration, the paper-to-Python correspondence,
+  DIMACS parsing, or DRAT certificates.
+
+  \item \textbf{Literature coverage.}
+  The novelty audit was extensive and source-level, but it cannot logically
+  exclude every unpublished calculation, historical note, thesis, or
+  differently worded result.  The novelty statement is therefore explicitly
+  qualified by ``to the best of our knowledge.''
 \end{enumerate}
 
-The trust boundary is also practical. DRAT checking validates the saved CNF,
-so preservation of source, build instructions, tool revisions, and artifact
-hashes matters. The large raw certificate corpus and endpoint witness JSON
-must be deposited with an immutable archival identifier before publication.
-The tracked manifest is an index, not a replacement for those files.
+Certificate checking is a separate layer.  Given a saved CNF and proof,
+acceptance by \texttt{drat-trim} checks unsatisfiability under the DRAT proof
+semantics; it does not establish the CNF's provenance or parameter mapping.
+DIMACS parsing, CaDiCaL, DRAT semantics, \texttt{drat-trim}, the operating
+environment and hardware, source and tool revisions, hash computation, and
+artifact preservation remain in the practical trust base.  The large raw
+certificate corpus and endpoint witness JSON require an immutable archival
+identifier before publication; the tracked manifest is an index, not a
+replacement for those files.
 
-Most importantly, neither single-centre-column nonperiodicity nor Wolfram Rule
-30 Prize Problem 1 is solved by these computations. Any statement to that
-effect would exceed the evidence.
+The main mathematical directions are to generalize the boundary-fibre method
+to prescribed nonconstant or periodic trace words, determine $M(p,W)$ and
+extremizer families for $p\geq2$, and prove or refute a uniform support-radius
+bound.  Formalizing the two analytic theorems and the CNF correspondence would
+separate those mathematical obligations further from implementation trust.
+Most importantly, neither the analytic theorem nor the certified finite grid
+solves Wolfram Rule 30 Prize Problem~1.

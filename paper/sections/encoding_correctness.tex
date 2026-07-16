@@ -1,75 +1,244 @@
-\section{Encoding correctness: proposition and proof plan}
+\subsection{Encoding correctness}
 \label{sec:correctness}
 
-The central reduction should be stated independently of any solver.
-
-\begin{proposition}[Desired CNF correspondence]
+\begin{proposition}[Exact CNF correspondence]
 \label{prop:cnf-correct}
-For $p\geq1$, $W\geq0$, and $H\geq0$, the generated CNF
-$\Phi(p,W,H)$ is satisfiable if and only if there exists a nonzero
-configuration $x$ supported on $[-W,W]$ whose Rule 30 centre trace satisfies
-$c_x(s)=c_x(s+p)$ for every integer $0\leq s\leq H$.
+For integers $p\geq1$, $W\geq0$, and $H\geq0$, the generated CNF
+$\Phi(p,W,H)$ is satisfiable if and only if there exists a nonzero binary
+configuration $x$ supported on $[-W,W]$ such that
+\[
+  F^s(x)[0]=F^{s+p}(x)[0]
+  \qquad\text{for every integer }0\leq s\leq H.
+\]
 \end{proposition}
 
-The repository exhaustively tests this statement on several small parameter
-triples, but a test suite is not a general proof. The following separates the
-two logical directions and records the remaining obligations.
+We first discharge the two facts used in both directions.
 
-\subsection{Forward direction: assignment to configuration}
+\begin{lemma}[Finite propagation and cone coverage]
+\label{lem:finite-cone}
+If $\supp(x)\subseteq[-W,W]$, then
+$\supp(F^t(x))\subseteq I_t=[-W-t,W+t]$ for every $t\geq0$.
+For every constrained centre value, at time $q=s$ or $q=s+p$, where
+$0\leq s\leq H$, all cells whose values can carry influence from $x$ to
+$(q,0)$ are therefore contained in the represented rows $I_0,\ldots,I_q$;
+every predecessor outside them is zero.
+\end{lemma}
 
-Assume that a total Boolean assignment $\alpha$ satisfies
+\begin{proof}
+The support assertion is by induction on $t$.  It is the hypothesis at
+$t=0$.  If $i>W+t+1$, then $i-1,i,i+1$ all lie to the right of $I_t$; if
+$i<-W-t-1$, they all lie to its left.  In either case the induction
+hypothesis makes the three inputs zero, and $f(0,0,0)=0$.  This proves the
+claim at $t+1$.
+
+Now $q\leq H+p=T$.  A radius-one dependency path ending at $(q,0)$ visits at
+time $u$ only coordinates between $-(q-u)$ and $q-u$.  If such a cell lies
+outside $I_u$, the support assertion says its value is the fixed zero and it
+cannot transmit any dependence on $x$.  Every cell on such a path that can be
+nonzero lies in $I_u$ and has a represented variable.  Thus the finite cone
+contains every nonconstant cell capable of influencing any constrained
+centre value, and treating other predecessors as zero is exact.
+\end{proof}
+
+\begin{lemma}[Local-clause equivalence]
+\label{lem:local-cnf}
+Fix one encoded site and interpret each missing predecessor as zero.  An
+assignment satisfies every clause emitted at that site if and only if
+\[
+  O=L\mathbin{\mathrm{xor}}(C\mathbin{\mathrm{or}}R).
+\]
+\end{lemma}
+
+\begin{proof}
+For each input triple $(\ell,c,r)$, the encoder considers the unique invalid
+four-tuple
+\[
+  (\ell,c,r,1-f(\ell,c,r)).
+\]
+If all inputs are variables, the corresponding clause in the table of
+\cref{sec:encoding} is false exactly on that four-tuple.  Thus an assignment
+with the wrong output falsifies the clause indexed by its actual input
+triple.  Conversely, with the correct output, a clause indexed by a different
+input triple has a true input-mismatch literal, while the clause indexed by
+the actual triple has a true output literal.  Hence all eight clauses hold.
+
+It remains to check constant inputs.  A tuple giving value one to a
+constant-zero input is impossible and its full clause becomes a tautology
+after substituting zero, so omitting it is sound.  For a tuple compatible
+with all constants, substitution merely deletes the false constant literals.
+If the output is wrong, the clause indexed by the actual variable inputs is
+still present and every remaining literal is false.  If the output is
+correct, the preceding input-mismatch/output-literal argument applies to
+every remaining clause.  This proves both implications, including every
+boundary specialization.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:cnf-correct}]
+Set $T=H+p$.
+
+\emph{Configuration to satisfying assignment.}
+Suppose $x\neq0$, $\supp(x)\subseteq[-W,W]$, and the stated centre equalities
+hold.  For every allocated variable define
+\[
+  \alpha(r_{t,i})=F^t(x)[i]
+  \qquad(0\leq t\leq T,\ i\in I_t).
+\]
+Because $x$ is nonzero and all its one-cells lie in $I_0$, at least one
+literal in the nonzero clause is true.  At every local site, the represented
+parents have their true Rule 30 values.  By \cref{lem:finite-cone}, any absent
+parent also has the value used by the encoder, namely zero.  The defining
+equation for $F$ and \cref{lem:local-cnf} therefore satisfy every emitted
+local-transition clause.  Finally, the assumed equality at each
+$s\in\{0,\ldots,H\}$ satisfies both centre-agreement clauses for that $s$.
+The support and padding convention emits no further clauses.  Since
+\cref{sec:encoding} lists every clause family, $\alpha$ satisfies
 $\Phi(p,W,H)$.
-\begin{enumerate}
-  \item Define $x[i]=\alpha(r_{0,i})$ for $-W\leq i\leq W$, and $x[i]=0$
-  otherwise. The nonzero clause gives $x\neq0$, and the definition gives
-  $\supp(x)\subseteq[-W,W]$.
-  \item Prove the finite-propagation lemma \cref{eq:light-cone} by induction on
-  $t$. This justifies replacing any absent predecessor of a boundary variable
-  by the constant zero.
-  \item Prove a local truth-table lemma: satisfaction of all clauses emitted by
-  the local-relation routine is equivalent to
-  \[
-    \alpha(r_{t+1,i})
-    =f(\alpha(r_{t,i-1}),\alpha(r_{t,i}),\alpha(r_{t,i+1})),
-  \]
-  with absent inputs interpreted as zero. The proof must explicitly cover
-  the branch in which a constant-zero input makes an enumerated tuple
-  impossible.
-  \item Induct on $t$ to prove
-  $\alpha(r_{t,i})=F^t(x)[i]$ for every represented pair $(t,i)$. The base
-  case is the definition of $x$; the step uses the local truth-table lemma and
-  the finite-propagation lemma at both cone boundaries.
-  \item Each pair of centre-equality clauses implies
-  $\alpha(r_{s,0})=\alpha(r_{s+p,0})$. Substituting the induction result gives
-  $c_x(s)=c_x(s+p)$ for all $0\leq s\leq H$.
-\end{enumerate}
 
-\subsection{Reverse direction: configuration to assignment}
+\emph{Satisfying assignment to configuration.}
+Conversely, let $\alpha$ satisfy $\Phi(p,W,H)$.  Define a complete binary
+configuration on $\Z$ by
+\[
+  x[i]=
+  \begin{cases}
+    \alpha(r_{0,i}),&-W\leq i\leq W,\\
+    0,&\text{otherwise}.
+  \end{cases}
+\]
+The nonzero clause gives $x\neq0$, and the definition gives
+$\supp(x)\subseteq[-W,W]$.
 
-Assume that $x\neq0$, $\supp(x)\subseteq[-W,W]$, and the $H+1$ required centre
-equalities hold.
-\begin{enumerate}
-  \item Define $\alpha(r_{t,i})=F^t(x)[i]$ for every allocated variable.
-  \item Since $x$ is nonzero within $[-W,W]$, at least one literal in the
-  initial disjunction is true.
-  \item The global definition \cref{eq:rule30} makes every local relation true.
-  The local truth-table lemma, now used from right to left, shows that every
-  emitted clause is satisfied, including clauses whose missing parents denote
-  zero.
-  \item The assumed centre equalities satisfy both implication clauses for
-  every $0\leq s\leq H$.
-  \item Therefore every clause in $\Phi(p,W,H)$ is true under $\alpha$.
-\end{enumerate}
+We claim by induction on $t$ that
+\begin{equation}
+  \alpha(r_{t,i})=F^t(x)[i]
+  \qquad(0\leq t\leq T,\ i\in I_t).
+  \label{eq:assignment-row}
+\end{equation}
+At $t=0$ this is the definition of $x$.  Suppose it holds at $t-1$ and take
+$i\in I_t$.  For a represented parent, the induction hypothesis identifies
+its assigned value with the corresponding cell of $F^{t-1}(x)$.  An absent
+parent lies outside $I_{t-1}$ and is zero by \cref{lem:finite-cone}, exactly as
+in the encoder.  Because $\alpha$ satisfies the local clauses at $(t,i)$,
+\cref{lem:local-cnf} now gives
+\[
+  \alpha(r_{t,i})
+  =f\bigl(F^{t-1}(x)[i-1],F^{t-1}(x)[i],F^{t-1}(x)[i+1]\bigr)
+  =F^t(x)[i].
+\]
+This proves \cref{eq:assignment-row}.  Together with
+\cref{lem:finite-cone}, it identifies the entire global row $F^t(x)$ through
+time $T$: represented cells have the assigned values and all cells outside
+$I_t$ are zero.
 
-\subsection{Details not yet discharged}
+For each $0\leq s\leq H$, the two centre clauses are respectively the
+implications $r_{s,0}\Rightarrow r_{s+p,0}$ and
+$r_{s+p,0}\Rightarrow r_{s,0}$.  Hence
+$\alpha(r_{s,0})=\alpha(r_{s+p,0})$.  Both times are at most $T$, so
+\cref{eq:assignment-row} yields
+$F^s(x)[0]=F^{s+p}(x)[0]$.  This is the required configuration.
+\end{proof}
 
-A complete proof still needs a precise semantics for the in-memory CNF object
-and its DIMACS serialization; a proof that variable allocation is injective;
-the general local truth-table lemma with constant inputs; and a line-by-line
-correspondence between the implementation loops and the quantified cone. One
-must also specify whether satisfiable DIMACS is interpreted through a formal
-parser or through the in-memory clause list. The existing small-case
-exhaustion and simulator cross-checks are strong regression evidence, but they
-do not close these proof obligations. Accordingly, we use
-\cref{prop:cnf-correct} as the proposition to be proved, not as a theorem
-already formalized by the project.
+\subsubsection{Inclusive-range and off-by-one audit}
+
+Every endpoint used above is inclusive:
+\begin{center}
+\begin{tabular}{lll}
+\toprule
+object & exact range & count or endpoint check\\
+\midrule
+initial coordinates & $-W\leq i\leq W$ & $2W+1$ bits\\
+allocated times & $0\leq t\leq H+p$ & $H+p+1$ rows\\
+transition targets & $1\leq t\leq H+p$ & $H+p$ transitions\\
+row $t$ coordinates & $-W-t\leq i\leq W+t$ & $2W+2t+1$ bits\\
+agreement indices & $0\leq s\leq H$ & $H+1$ equalities\\
+last comparison & $s=H$ & times $H$ and $H+p$\\
+\bottomrule
+\end{tabular}
+\end{center}
+The right side of a comparison ranges from $p$ through $H+p$, so no row after
+$T=H+p$ is needed.  The row at time $T$ is needed for the equality at $s=H$;
+stopping at $T-1$ would be an error.  When $H=0$ there is still one equality,
+between times $0$ and $p$.  When $W=0$ the initial interval still contains
+the single coordinate zero.  Python's exclusive upper endpoint is accounted
+for in the encoder by using $H+p+1$, $W+t+1$, and $H+1$ in the three relevant
+ranges.
+
+\subsubsection{Three exhaustive tiny examples}
+
+Words below list bits from coordinate $-W$ to coordinate $W$, and a centre
+trace lists times from zero upward.
+
+\paragraph{$(p,W,H)=(1,0,0)$.}
+Write $a=r_{0,0}$.  The local rules force the time-one row on coordinates
+$-1,0,1$ to be $(a,a,a)$: its neighbourhoods are respectively $(0,0,a)$,
+$(0,a,0)$, and $(a,0,0)$.  The CNF has four variables and nine clauses: the
+unit nonzero clause $(a)$, six specialized local clauses (two equivalence
+clauses for each output), and two clauses for $r_{0,0}=r_{1,0}$.  Exhausting
+the two initial words, $0$ is rejected by nonzeroness and $1$ has rows
+\[
+  1\longmapsto111
+\]
+and centre trace $11$, so the formula is satisfiable with its unique initial
+word $1$.
+
+\paragraph{$(p,W,H)=(1,1,1)$.}
+Here $T=2$, so the formula has $3+5+7=15$ variables and 61 clauses.  Exhausting
+all eight initial words gives
+\begin{center}
+\begin{tabular}{c c c@{\qquad}c c c}
+\toprule
+$x[-1]x[0]x[1]$ & $c_x(0)c_x(1)c_x(2)$ & accepted
+& $x[-1]x[0]x[1]$ & $c_x(0)c_x(1)c_x(2)$ & accepted\\
+\midrule
+$000$&$000$&no & $100$&$010$&no\\
+$001$&$011$&no & $101$&$000$&yes\\
+$010$&$110$&no & $110$&$100$&no\\
+$011$&$110$&no & $111$&$101$&no\\
+\bottomrule
+\end{tabular}
+\end{center}
+The word $101$ evolves on the represented intervals as
+\[
+  101\longmapsto11011\longmapsto1100101.
+\]
+Its trace $000$ obeys both required equalities $c_x(0)=c_x(1)$ and
+$c_x(1)=c_x(2)$.  Every other nonzero word fails at least one; $000$ also
+fails the nonzero clause.
+
+\paragraph{$(p,W,H)=(2,1,1)$.}
+Now $T=3$, giving $3+5+7+9=24$ variables and 113 clauses.  The complete
+enumeration is
+\begin{center}
+\small
+\begin{tabular}{c c c@{\qquad}c c c}
+\toprule
+$x[-1]x[0]x[1]$ & $c_x(0)c_x(1)c_x(2)c_x(3)$ & accepted
+& $x[-1]x[0]x[1]$ & $c_x(0)c_x(1)c_x(2)c_x(3)$ & accepted\\
+\midrule
+$000$&$0000$&no & $100$&$0101$&yes\\
+$001$&$0110$&no & $101$&$0001$&no\\
+$010$&$1101$&no & $110$&$1001$&no\\
+$011$&$1101$&no & $111$&$1011$&no\\
+\bottomrule
+\end{tabular}
+\end{center}
+For the unique accepted initial word, the complete represented rows are
+\[
+  100\longmapsto11100\longmapsto1100100\longmapsto110111100.
+\]
+The trace $0101$ satisfies the two inclusive-horizon comparisons
+$c_x(0)=c_x(2)=0$ and $c_x(1)=c_x(3)=1$.  This example also shows why the
+last allocated row is $H+p=3$, not $H+p-1$.
+
+\subsubsection{Audit conclusion and remaining trust gap}
+
+The variable family, all local clauses including constant-zero boundary
+specializations, the nonzero and centre clauses, finite-cone coverage, and
+both logical directions have now been accounted for.  Thus there is no
+unresolved mathematical case in the paper proof of \cref{prop:cnf-correct}.
+The proof is not machine formalized: a human must still verify the displayed
+truth table and the cited paper-to-source correspondence.  Applying the
+proposition to saved certificate files additionally assumes that those files
+were generated from the audited source and that conforming DIMACS and DRAT
+tools implement their published semantics; those are provenance and trusted-
+implementation assumptions, not extra clauses or implications in the
+proposition.

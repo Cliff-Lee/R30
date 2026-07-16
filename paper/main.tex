@@ -17,6 +17,7 @@
 
 \newtheorem{proposition}{Proposition}
 \newtheorem{lemma}{Lemma}
+\newtheorem{theorem}{Theorem}
 \newtheorem{conjecture}{Conjecture}
 \newcommand{\RuleThirty}{\operatorname{R30}}
 \newcommand{\supp}{\operatorname{supp}}
@@ -24,7 +25,8 @@
 \newcommand{\N}{\mathbb{N}}
 \newcommand{\Nzero}{\mathbb{N}_0}
 
-\title{Certified Exact Time-Shift Separation Bounds for Rule 30}
+\title{Finite-Support Time-Shift Agreement in Rule 30:\\
+An Exact Period-One Theorem and Certified Higher-Shift Computations}
 \author{Rule 30 finite-results project\\\small Manuscript scaffold; authorship to be supplied}
 \date{Draft of \today}
 
@@ -38,13 +40,16 @@
 \input{sections/introduction}
 \input{sections/related_work}
 \input{sections/definitions}
+\input{sections/trace_reconstruction}
+\input{sections/period_one}
+\input{sections/extremizers}
 \input{sections/sat_encoding}
 \input{sections/encoding_correctness}
 \input{sections/verification}
 \input{sections/results}
+\input{sections/reproducibility}
 \input{sections/structural_observations}
 \input{sections/limitations}
-\input{sections/reproducibility}
 \input{sections/conclusion}
 
 \bibliographystyle{plainnat}

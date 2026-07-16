@@ -1,0 +1,224 @@
+\section{Exact period-one theorem}
+\label{sec:period-one}
+
+We now solve the time-shift problem exactly when $p=1$.  In this case the
+agreement equations say that the centre column is constant from time zero
+through one time beyond the inclusive horizon.
+
+\begin{theorem}[Exact period-one centre-agreement horizon]
+\label{thm:p1-exact}
+For every integer $W\geq0$,
+\[
+  M(1,W)=W.
+\]
+\end{theorem}
+
+\begin{proof}
+We prove the lower and upper bounds separately.
+
+\smallskip
+\noindent\emph{Lower bound.}
+Let $q\in\{0,1\}$ be the residue of $W$ modulo two, and define the
+left-infinite configuration $y$ by
+\[
+  y[j]=1
+  \quad\Longleftrightarrow\quad
+  j\leq q\ \text{ and }\ j\equiv q\pmod2.
+\]
+The alternating ray $j\leq q$ is invariant.  At its interior sites, a one
+has neighbourhood $010$ and a zero has neighbourhood $101$; at the right
+endpoint, $f(0,1,r)=1$ independently of $r$.  Induction on time gives
+\begin{equation}
+  F^t(y)[j]=y[j]\quad(j\leq q,\ t\geq0),
+  \qquad c_y(t)=1-q.
+  \label{eq:invariant-ray}
+\end{equation}
+
+Truncate only the left end of this ray by defining
+\begin{equation}
+  \supp(x^{(W)})=\{-W,-W+2,\ldots,q\}.
+  \label{eq:p1-witness}
+\end{equation}
+This is a nonzero configuration supported in $[-W,W]$.  Since
+$-W\equiv q\pmod2$, the initial rows $x^{(W)}$ and $y$ agree at $-W-1$ and
+at every site to its right.  Their first discrepancy when moving left from
+the centre is exactly at $-W-2$, where $x^{(W)}[-W-2]=0$ and
+$y[-W-2]=1$.  The radius-one dependency cone for the centre at time $t$ uses
+only the initial interval $[-t,t]$.  Hence this discrepancy cannot reach the
+centre for $0\leq t\leq W+1$, and \cref{eq:invariant-ray} gives
+\[
+  c_{x^{(W)}}(t)=1-q\qquad(0\leq t\leq W+1).
+\]
+Thus all consecutive equalities indexed by $0\leq s\leq W$ hold, and
+$M(1,W)\geq W$.
+
+\smallskip
+\noindent\emph{Upper bound: the constant-one reconstruction.}
+Write $u_{t,j}=F^t(x)[j]$.  Suppose first that the centre trace is constantly
+one through time $T$.  At each time before $T$, the local equation at the
+centre is
+\[
+  1=u_{t,-1}\mathbin{\mathrm{xor}}
+    (1\mathbin{\mathrm{or}}u_{t,1})
+   =u_{t,-1}\mathbin{\mathrm{xor}}1,
+\]
+so column $-1$ is zero through time $T-1$.  Whenever a column is zero at two
+successive times, the local equation makes its left and right neighbours
+equal; whenever a column is one at two successive times, its left neighbour
+is zero.  Alternating these observations proves by induction that
+\begin{equation}
+  u_{t,-k}=
+  \begin{cases}
+    1,&k\text{ even},\\
+    0,&k\text{ odd},
+  \end{cases}
+  \qquad t+k\leq T.
+  \label{eq:one-trace}
+\end{equation}
+This makes explicit the classical all-one rigidity recalled in
+\cref{sec:related}.
+
+\smallskip
+\noindent\emph{Upper bound: the constant-zero reconstruction.}
+For a finite right word $r=(r_1,r_2,\ldots)$ define
+\[
+  A_0(r)=0,
+  \qquad
+  A_k(r)=\bigvee_{i=1}^{k}r_i\quad(k\geq1),
+\]
+and
+\[
+  E_0(r)=0,
+  \qquad
+  E_k(r)=r_k\mathbin{\land}\neg A_{k-1}(r)\quad(k\geq1).
+\]
+Thus $A_k$ records whether the first $k$ entries contain a one, whereas
+$E_k$ records that the first one occurs exactly at position $k$.  Put
+\begin{equation}
+  P_0(r)=0,
+  \qquad
+  P_k(r)=
+  \begin{cases}
+    A_k(r),&k\text{ odd},\\
+    E_k(r),&k\text{ positive and even}.
+  \end{cases}
+  \label{eq:P-definition}
+\end{equation}
+The value $P_0=0$ is the prescribed zero centre value, not an inferred
+boundary condition.
+
+We claim that a centre trace which is constantly zero through time $T$
+reconstructs the left triangle as
+\begin{equation}
+  u_{t,-k}=P_k(u_{t,1},\ldots,u_{t,k})
+  \qquad(t+k\leq T).
+  \label{eq:zero-trace}
+\end{equation}
+For $k=0$ this is the prescribed trace.  For $k=1$, the local equation
+$0=u_{t,-1}\mathbin{\mathrm{xor}}u_{t,1}$ gives
+$u_{t,-1}=u_{t,1}=P_1$.
+
+For the induction, fix a time $t$, put $r_0=0$ and $r_i=u_{t,i}$ for
+$i\geq1$, and write
+\[
+  r'_i=f(r_{i-1},r_i,r_{i+1})=u_{t+1,i}.
+\]
+The required prefix-OR identity is
+\begin{equation}
+  A_n(r')=\bigvee_{i=1}^{n}r'_i
+  =\bigvee_{i=1}^{n+1}r_i=A_{n+1}(r)
+  \qquad(n\geq1).
+  \label{eq:prefix-or}
+\end{equation}
+Indeed, $r_1=\cdots=r_{n+1}=0$ plainly makes
+$r'_1=\cdots=r'_n=0$.  Conversely, if $r'_1=\cdots=r'_n=0$, then
+$r_0=0$ gives
+\[
+  0=r'_1=f(0,r_1,r_2)=r_1\mathbin{\mathrm{or}}r_2,
+\]
+so $r_1=r_2=0$.  If $r_{i-1}=r_i=0$ for some $1\leq i\leq n$, then
+$0=r'_i=f(0,0,r_{i+1})=r_{i+1}$.  Induction gives
+$r_1=\cdots=r_{n+1}=0$.  The two Boolean ORs in
+\cref{eq:prefix-or} therefore vanish on exactly the same inputs and are
+equal.
+
+Assume \cref{eq:zero-trace} for $k-1$ and $k$.  The left inverse
+\cref{eq:left-inverse} reduces the next column to
+\begin{equation}
+  P_{k+1}(r)=P_k(r')\mathbin{\mathrm{xor}}
+    \bigl(P_k(r)\mathbin{\mathrm{or}}P_{k-1}(r)\bigr).
+  \label{eq:P-recurrence}
+\end{equation}
+Both parity branches are explicit.
+
+If $k$ is odd, then $P_k=A_k$, $P_{k-1}=E_{k-1}$, and
+$E_{k-1}\leq A_k$.  Using \cref{eq:prefix-or},
+\begin{align*}
+  P_k(r')&=A_k(r')=A_{k+1}(r),\\
+  P_k(r)\mathbin{\mathrm{or}}P_{k-1}(r)&=A_k(r),\\
+  P_{k+1}(r)
+    &=A_{k+1}(r)\mathbin{\mathrm{xor}}A_k(r)\\
+    &=r_{k+1}\mathbin{\land}\neg A_k(r)=E_{k+1}(r).
+\end{align*}
+This is the positive-even formula.
+
+If $k$ is even, then $P_k=E_k$, $P_{k-1}=A_{k-1}$, and
+\[
+  P_k(r)\mathbin{\mathrm{or}}P_{k-1}(r)=A_k(r).
+\]
+Moreover, \cref{eq:prefix-or} gives
+\begin{align*}
+  P_k(r')=E_k(r')
+    &=r'_k\mathbin{\land}\neg A_{k-1}(r')\\
+    &=r'_k\mathbin{\land}\neg A_k(r)\\
+    &=r_{k+1}\mathbin{\land}\neg A_k(r).
+\end{align*}
+For the last equality, if $A_k(r)=1$ both sides are zero; if $A_k(r)=0$,
+then $r_{k-1}=r_k=0$ and $r'_k=f(0,0,r_{k+1})=r_{k+1}$.  The terms in the
+XOR in \cref{eq:P-recurrence} are disjoint, so
+\[
+  P_{k+1}(r)
+  =\bigl(r_{k+1}\mathbin{\land}\neg A_k(r)\bigr)
+      \mathbin{\mathrm{xor}}A_k(r)
+  =A_k(r)\mathbin{\mathrm{or}}r_{k+1}=A_{k+1}(r).
+\]
+This is the odd formula and completes the induction proving
+\cref{eq:zero-trace}.
+
+\smallskip
+\noindent\emph{Upper bound: contradiction at horizon $W+1$.}
+Suppose that some $x\in\mathcal X_W$ satisfies the period-one equalities
+through horizon $W+1$.  Its centre trace is constant through time
+$T=W+2$.
+
+If the constant is one, one of $W+1,W+2$ is even; call it $k$.  Then
+$W<k\leq T$, and \cref{eq:one-trace} forces $x[-k]=1$, contradicting
+$\supp(x)\subseteq[-W,W]$.
+
+If the constant is zero, choose the odd integer
+\[
+  k=
+  \begin{cases}
+    W+1,&W\text{ even},\\
+    W+2,&W\text{ odd}.
+  \end{cases}
+\]
+Again $W<k\leq T$, so finite support gives $x[-k]=0$.  Since $k$ is odd,
+\cref{eq:zero-trace} gives
+\[
+  0=x[-k]=A_k(x[1],\ldots,x[k])
+    =\bigvee_{i=1}^{k}x[i].
+\]
+Thus every positive cell in the support is zero.  The definitions of $P_j$
+and \cref{eq:zero-trace} then give $x[-j]=0$ for $1\leq j\leq W$, and the
+prescribed centre value gives $x[0]=0$.  Hence $x=0$, contradicting
+$x\in\mathcal X_W$.
+
+Both constant values are impossible at horizon $W+1$, so
+$M(1,W)\leq W$.  Together with the lower bound this proves the theorem.
+
+For the endpoint cases, when $W=0$ the configuration $x[0]=1$ has centre
+trace $110$ through time two and therefore $M(1,0)=0$.  When $W=1$, the word
+$101$ on $[-1,1]$ has centre trace $0001$ through time three and therefore
+$M(1,1)=1$.
+\end{proof}

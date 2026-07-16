@@ -1,0 +1,73 @@
+\section{Extremizer classification and enumeration}
+\label{sec:extremizers}
+
+The same reconstruction formulas classify every configuration that attains
+the maximum in \cref{thm:p1-exact}.  Define
+\[
+  \mathcal A_W=
+  \left\{x\in\mathcal X_W:
+    c_x(s)=c_x(s+1)\ \text{for every }0\leq s\leq W\right\},
+  \qquad N_W=|\mathcal A_W|.
+\]
+
+\begin{theorem}[Enumeration of the period-one extremizers]
+\label{thm:p1-count}
+For every $W\in\Nzero$,
+\[
+  N_W=
+  \begin{cases}
+    2^W,&W\text{ even},\\
+    2^W-1,&W\text{ odd}.
+  \end{cases}
+\]
+In particular, $N_0=N_1=1$ and $N_2=4$; nonuniqueness begins at $W=2$.
+\end{theorem}
+
+\begin{proof}
+Membership in $\mathcal A_W$ prescribes a constant centre trace through time
+$T=W+1$.  The exterior initial cells $x[j]$ with $j>W$ or $j<-W$ are zero.
+
+Suppose first that $W$ is even, so $T$ is odd.  A constant-zero trace is
+impossible for a nonzero extremizer: at the odd exterior distance $T=W+1$,
+finite support and \cref{eq:zero-trace} give
+\[
+  0=x[-T]=A_T(x[1],\ldots,x[T]).
+\]
+All positive cells therefore vanish, and the reconstruction formulas make
+the negative cells and centre vanish as well.
+
+For a constant-one trace, \cref{eq:one-trace} forces
+\[
+  x[-k]=1\quad\Longleftrightarrow\quad k\text{ is even}
+  \qquad(1\leq k\leq W),
+\]
+and $x[0]=1$.  The exterior value $x[-T]=0$ is compatible because $T$ is
+odd.  The $W$ cells $x[1],\ldots,x[W]$ are arbitrary.  Conversely, for each
+of their $2^W$ assignments, prescribe the all-one trace through time $T$,
+take $x[T]=x[W+1]=0$, and apply
+\cref{lem:trace-reconstruction}.  The unique reconstruction has exactly the
+displayed negative half and satisfies $x[-T]=0$.  Extending by zeros produces
+a member of $\mathcal A_W$.  Hence $N_W=2^W$ for even $W$.
+
+Now suppose that $W$ is odd, so $T$ is even.  A constant-one trace is
+impossible because \cref{eq:one-trace} forces $x[-T]=1$ at the exterior even
+distance $T=W+1$.  For a constant-zero trace, choose an arbitrary word
+$x[1],\ldots,x[W]$ and put $x[T]=x[W+1]=0$.  The positive-even branch of
+\cref{eq:zero-trace} gives
+\[
+  x[-T]=E_T(x[1],\ldots,x[T])
+  =x[T]\mathbin{\land}\neg A_{T-1}(x[1],\ldots,x[T-1])=0.
+\]
+Thus the reconstructed triangle is compatible with the left support
+boundary.  Conversely, \cref{lem:trace-reconstruction} shows that extending
+this initial interval by zeros produces a genuine configuration with the
+prescribed all-zero trace.  The all-zero positive word reconstructs the
+excluded zero configuration; every nonzero positive word gives a distinct
+nonzero member of $\mathcal A_W$.  Hence $N_W=2^W-1$ for odd $W$.
+
+For $W=0$, the even case has no free positive cells and gives the unique
+configuration $x[0]=1$.  For $W=1$, the only nonzero positive word is
+$x[1]=1$; \cref{eq:zero-trace} gives the unique word $101$ on $[-1,1]$.
+For $W=2$, the two positive cells are free, giving four extremizers and the
+first nonunique case.
+\end{proof}

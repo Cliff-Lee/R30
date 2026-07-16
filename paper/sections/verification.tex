@@ -1,5 +1,13 @@
-\section{Witness and certificate verification}
+\section{Certified higher-shift computations}
 \label{sec:verification}
+
+The analytic results in \cref{sec:period-one,sec:extremizers} require no
+computational evidence.  This section records a separate layer of exact
+finite computation, principally for $2\leq p\leq12$.  The archived $p=1$
+cases are retained unchanged and provide independent finite consistency
+checks of \cref{thm:p1-exact}; they are not used in its proof.
+
+\subsection{Witness and certificate verification}
 
 Positive and negative solver results require different validation routes.
 A SAT result contains a short constructive object: the initial set of one
@@ -30,18 +38,29 @@ checker log.
 
 \input{tables/certificate_summary}
 
-The trust statement is bounded. Acceptance by \texttt{drat-trim} checks that
-the saved CNF is unsatisfiable according to the DRAT proof system
-\citep{wetzler2014drat}; it does not prove that the CNF expresses Rule 30.
-That connection is exactly \cref{prop:cnf-correct}. The checker executable,
-operating system, Python code, hash implementation, and artifact preservation
-remain part of the practical trust base. No certificate is described as
-kernel-verified in Lean.
+At the level of the mathematical specification, \cref{prop:cnf-correct} proves
+for every $p\geq1$, $W\geq0$, and $H\geq0$ that the generated CNF is
+satisfiable if and only if an admissible nonzero finite-support Rule 30 initial
+configuration agrees at the centre with its time-$p$ shift for every
+$0\leq s\leq H$. Certificate
+checking answers a separate question: acceptance by \texttt{drat-trim} checks
+that a saved CNF is unsatisfiable according to the DRAT proof system
+\citep{wetzler2014drat}, but does not by itself establish that the file came
+from the audited encoder with the parameters recorded in the manifest.
+
+That provenance link, and the reviewed but not machine-formalized
+correspondence between the mathematical specification and the Python
+implementation, remain assurance obligations. DIMACS parsing, the Python
+runtime, CaDiCaL, DRAT semantics, \texttt{drat-trim}, the operating system and
+hardware, the hash implementation, and artifact preservation remain in the
+practical implementation and toolchain trust base. No certificate or
+paper-to-code correspondence is described as kernel-verified in Lean.
 
 The test suite adds complementary checks. It exhausts all initial
 configurations for several small $(p,W,H)$ triples and compares direct
 simulation with CNF truth; checks all 64 product-neighbourhood transitions;
 cross-checks randomized simulator rows and traces; and tests artifact,
 incremental-solving, frontier, and analysis invariants. These tests protect
-implementation exactness but are not substitutes for the missing general
-reduction proof.
+implementation exactness and complement the mathematical proof, but they do
+not machine-formalize the paper-to-code correspondence or establish the
+provenance of archived CNFs.

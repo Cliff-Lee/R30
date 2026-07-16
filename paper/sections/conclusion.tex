@@ -1,23 +1,39 @@
 \section{Conclusion}
 \label{sec:conclusion}
 
-The project establishes a reproducible set of exact finite transitions for
-Rule 30 time-shift agreement. On the 240 tested pairs, endpoint existence is
-witnessed and independently simulated, while first-UNSAT is supported by
-plain-DRAT certificates accepted by a separate checker. A direct finite
-corollary is $M(p,W)\leq2W+3$ on this grid.
+The finite-support time-shift function $M(p,W)$ separates an exact structural
+question from the still-open global behaviour of Rule 30.  For period one we
+have solved that question completely:
+\[
+  M(1,W)=W\qquad(W\geq0),
+\]
+and the extremizers number $2^W$ for even $W$ and $2^W-1$ for odd $W$.  The
+proof is independent of computation.  It starts from known left-permutive
+trace reconstruction and obtains the sharp result by evaluating the two
+constant-trace fibres against both forced zero support boundaries.  The
+all-zero prefix formulas and the parity of the exterior distance also explain
+the extremizer count and the onset of nonuniqueness at $W=2$.
 
-The table also exposes potentially useful structure: a simple tested $p=1$
-row, plateaus and jumps at other shifts, and recurring defect-frontier paths.
-These observations motivate a causal-path induction argument, but do not yet
-supply one. The mathematical if-and-only-if correctness of the CNF encoding is
-now proved in \cref{prop:cnf-correct}. The reviewed correspondence between that
-specification and the Python implementation is not machine formalized, and
-binding archived CNFs to the audited encoder and recorded parameters remains a
-separate provenance obligation. The main mathematical next steps are to prove
-structural bounds, especially the conjectured exact identity $M(1,W)=W$ for
-arbitrary $W$, and to extend the analysis beyond the finite certified grid.
+The computational contribution occupies a separate evidentiary level.  The
+unchanged archive gives 240 exact finite transitions on
+$1\leq p\leq12$, $1\leq W\leq20$; the twenty period-one entries agree with
+the theorem, while the 220 higher-shift entries remain certificate-backed
+finite results.  Endpoint existence is witnessed and independently simulated,
+first-UNSAT is supported by checked plain-DRAT certificates, and the finite
+grid satisfies $M(p,W)\leq2W+3$.  None of those statements extends beyond the
+recorded grid without an additional proof.
 
-No conclusion here extends automatically to arbitrary $p$, arbitrary support,
-or unbounded time. In particular, the single-seed centre-column
-nonperiodicity question and Wolfram Rule 30 Prize Problem 1 remain open.
+The remaining mathematical challenge is to replace the higher-shift patterns
+with structure: a boundary reconstruction, causal-path invariant, or other
+argument that works for arbitrary $p\geq2$ and $W$.  Plateaus, jumps, and
+frontier paths are useful guides but remain observations.  The CNF
+correspondence is proved conventionally, while file provenance and software
+semantics remain trusted implementation obligations.
+
+To the best of our knowledge, the sharp two-zero-boundary cutoff and
+parity-dependent extremizer enumeration have not appeared previously;
+sideways reconstruction and all-one rigidity themselves are prior art.  The
+literature audit is extensive but not logically exhaustive.  Finally, this
+paper proves neither arbitrary-shift centre separation nor single-seed
+centre-column nonperiodicity, and it does not solve the full Wolfram Rule 30
+prize problem.

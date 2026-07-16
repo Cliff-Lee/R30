@@ -1,16 +1,19 @@
-\section{Certified finite results}
+\subsection{Exact finite grid and residual bound}
 \label{sec:results}
 
 The certified domain is
 \[
   1\leq p\leq12,\qquad 1\leq W\leq20.
 \]
-For every pair, the recorded endpoint witness establishes
+For every pair, the unchanged recorded endpoint witness establishes
 $\mathcal E(p,W,M(p,W))$. The independently accepted certificate at the next
 horizon establishes that $\Phi(p,W,M(p,W)+1)$ is unsatisfiable. Subject to the
 encoding correspondence in \cref{prop:cnf-correct}, these two artifacts pin
 down the exact finite value of $M(p,W)$. The complete table below is generated
-directly from the tracked CSV.
+directly from the tracked CSV.  The twenty $p=1$ entries agree with
+\cref{thm:p1-exact} and are redundant checks.  The remaining 220 entries are
+the certified higher-shift results; no formula for them outside this finite
+grid is inferred.
 
 A direct residual calculation on the table gives the following bounded
 corollary.

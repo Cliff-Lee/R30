@@ -1,45 +1,99 @@
-\section{SAT encoding}
+\section{SAT encoding and correctness}
 \label{sec:encoding}
 
-For parameters $p\geq1$, $W\geq0$, and $H\geq0$, the generator constructs a
-CNF formula $\Phi(p,W,H)$. A Boolean variable $r_{t,i}$ exists for
+Fix integers $p\geq1$, $W\geq0$, and $H\geq0$, and put
+$T=H+p$ and
 \[
-  0\leq t\leq H+p,\qquad -W-t\leq i\leq W+t,
+  I_t=\{-W-t,-W-t+1,\ldots,W+t\}
+  \qquad(0\leq t\leq T).
 \]
-and is intended to mean $F^t(x)[i]=1$. There are no time-zero variables
-outside $[-W,W]$, and a predecessor outside the previous time cone is treated
-as the Boolean constant zero.
+The formula $\Phi(p,W,H)$ has exactly one Boolean variable $r_{t,i}$ for
+each $(t,i)$ with $0\leq t\leq T$ and $i\in I_t$, and has no auxiliary
+variables.  Thus it has
+\[
+  \sum_{t=0}^{T}(2W+2t+1)=(T+1)(2W+T+1)
+\]
+variables.  The intended meaning is $r_{t,i}=F^t(x)[i]$.  Distinct pairs
+$(t,i)$ receive distinct DIMACS variable numbers.
 
-The clauses fall into three groups.
-\begin{enumerate}
-  \item \textbf{Nonzero initial state.} The clause
-  $\bigvee_{i=-W}^{W}r_{0,i}$ excludes the all-zero configuration.
-  \item \textbf{Local evolution.} For every later cone variable, the
-  generator enforces
-  \[
-    r_{t+1,i}=
-    r_{t,i-1}\mathbin{\mathrm{xor}}
-      (r_{t,i}\mathbin{\mathrm{or}}r_{t,i+1}).
-  \]
-  It enumerates the eight input triples and, for each triple, forbids the
-  opposite output. When an input is the constant zero, an assignment that
-  gives it value one is already impossible and contributes no clause.
-  \item \textbf{Centre agreement.} For each $0\leq s\leq H$, equality of
-  $r_{s,0}$ and $r_{s+p,0}$ is represented by
-  \[
-    (\neg r_{s,0}\lor r_{s+p,0})
-    \land(r_{s,0}\lor\neg r_{s+p,0}).
-  \]
-\end{enumerate}
+Coordinates increase to the right.  At site $i$, the encoder passes the
+variables at $i-1,i,i+1$, in that order, as the left, centre, and right
+inputs.  Its local function is
+\[
+  f(\ell,c,r)=\ell\mathbin{\mathrm{xor}}(c\mathbin{\mathrm{or}}r).
+\]
+The exact truth table, written in the conventional Rule 30 order, is
+\[
+\begin{array}{c|cccccccc}
+  (\ell c r)&111&110&101&100&011&010&001&000\\ \hline
+  f(\ell,c,r)&0&0&0&1&1&1&1&0.
+\end{array}
+\]
+Hence this is Rule 30 rather than its spatial reflection.
 
-Variable allocation is deterministic by increasing time and coordinate.
-DIMACS comments map every initial coordinate to its variable number. This
-allows a SAT model to be decoded without Z3. The Z3 and DIMACS paths share the
-mathematical target but use different encoders: Z3 supports incremental
-discovery, while the dependency-free CNF builder is used for the decisive
-certificate run.
+We use the usual CNF semantics: a positive literal $v$ is true when $v=1$,
+a negative literal $\neg v$ is true when $v=0$, a clause is a disjunction,
+and the formula is the conjunction of all emitted clauses.  The clauses are
+as follows.
 
-The number of time layers is $H+p+1$, including time zero. This is sufficient
-because the last equality compares times $H$ and $H+p$. By
-\cref{eq:light-cone}, values outside each represented row are necessarily zero;
-no guessed padding is involved.
+\paragraph{Local-transition clauses.}
+For $1\leq t\leq T$ and $i\in I_t$, write
+\[
+  L=r_{t-1,i-1},\quad C=r_{t-1,i},\quad R=r_{t-1,i+1},
+  \quad O=r_{t,i},
+\]
+where a predecessor whose coordinate is not in $I_{t-1}$ denotes the
+Boolean constant zero.  When all three predecessors are variables, the
+encoder emits the following eight clauses.  Each row permits the displayed
+transition by forbidding the same input triple with the opposite output.
+\begin{center}
+\small
+\begin{tabular}{c c c l}
+\toprule
+$LCR$ & permitted $O$ & forbidden $LCRO$ & emitted clause\\
+\midrule
+$000$ & $0$ & $0001$ & $L\lor C\lor R\lor\neg O$\\
+$001$ & $1$ & $0010$ & $L\lor C\lor\neg R\lor O$\\
+$010$ & $1$ & $0100$ & $L\lor\neg C\lor R\lor O$\\
+$011$ & $1$ & $0110$ & $L\lor\neg C\lor\neg R\lor O$\\
+$100$ & $1$ & $1000$ & $\neg L\lor C\lor R\lor O$\\
+$101$ & $0$ & $1011$ & $\neg L\lor C\lor\neg R\lor\neg O$\\
+$110$ & $0$ & $1101$ & $\neg L\lor\neg C\lor R\lor\neg O$\\
+$111$ & $0$ & $1111$ & $\neg L\lor\neg C\lor\neg R\lor\neg O$\\
+\bottomrule
+\end{tabular}
+\end{center}
+At a cone boundary these clauses are specialized by substituting zero for
+each missing predecessor.  A clause containing that predecessor positively
+loses the false literal; a clause containing it negatively is a tautology and
+is omitted.  Equivalently, an enumerated tuple that assigns one to a
+constant-zero predecessor produces no clause, while a compatible tuple has
+the constant literal deleted.  No boundary value is guessed.
+
+\paragraph{Support, zero padding, and nonzeroness.}
+There are no time-zero variables outside $I_0=[-W,W]$ and no separate padding
+clauses.  In the correspondence proof, absent time-zero cells are defined to
+be zero; at later boundaries the same convention is implemented by the
+constant-zero specialization above.  The one nonzero clause is
+\[
+  \bigvee_{i=-W}^{W}r_{0,i}.
+\]
+Thus support and zero padding are expressed by the variable domain and
+constant convention, whereas nonzeroness is an explicit clause.
+
+\paragraph{Centre-agreement clauses.}
+For every integer $s$ with $0\leq s\leq H$, the encoder emits
+\[
+  (\neg r_{s,0}\lor r_{s+p,0})
+  \quad\text{and}\quad
+  (r_{s,0}\lor\neg r_{s+p,0}).
+\]
+Their conjunction is equivalent to $r_{s,0}=r_{s+p,0}$.
+
+These are all the clauses.  Variable allocation proceeds by increasing time
+and, within a row, increasing coordinate.  The DIMACS writer records the
+initial-coordinate map in comments, writes the exact variable and clause
+counts in the header, and then writes each in-memory clause unchanged with a
+terminating zero.  Consequently the serialized DIMACS instance and the
+in-memory clause list define the same Boolean formula under standard DIMACS
+semantics.

@@ -1,36 +1,68 @@
 \section{Related work}
 \label{sec:related}
 
-Wolfram's early systematic study placed elementary cellular automata, including
-Rule 30, in the context of statistical mechanics and symbolic dynamics
-\citep{wolfram1983statistical}. The modern prize statement concerns the
-single-cell centre trace generated from the single seed
-\citep{rule30prize}. We use the prize only as motivation; the quantified
-finite-support statement in \cref{eq:strong-separation} is a stronger and
-different target.
+The reconstruction mechanism used below has substantial precedent.  Wolfram
+gave the Rule 30 inverse-in-space identity
+\[
+  a_{i-1}(t)=a_i(t+1)\mathbin{\mathrm{xor}}
+    \bigl(a_i(t)\mathbin{\mathrm{or}}a_{i+1}(t)\bigr)
+\]
+and explained that temporal data on two adjacent sites determine the
+space-time triangle to their left \citep{wolfram1986random}.  The same paper
+observed the special rigidity of an all-one temporal sequence: its left
+triangle is independent of the adjacent right-hand sequence.  Accordingly,
+neither sideways Rule 30 reconstruction nor all-one trace rigidity is claimed
+as new here.
 
-Jen developed global and aperiodicity criteria for one-dimensional cellular
-automata \citep{jen1986global,jen1990aperiodicity}. More recently, Kopra
-placed Rule 30 in a class of rapidly left expansive cellular automata and
-proved aperiodicity results for wider traces under hypotheses that do not
-settle the single-cell centre-column problem \citep{kopra2023rapid}. These
-results show that meaningful aperiodicity theorems are available near the
-present question, while also clarifying that changing trace width or the class
-of initial states changes the theorem. Our bounded SAT formulation does not
-subsume those symbolic-dynamical arguments.
+The general finite-trace version is also known.  Goles, Guillon, and Rapaport
+defined finite centre traces on computation triangles and showed that, for a
+one-sided permutive radius-one rule, fixing one initial half makes the trace
+map a bijection onto all temporal words \citep{goles2011traced}.  After
+left--right reflection, their statement gives the abstract uniqueness and
+existence principle used in \cref{sec:reconstruction}: for left-permutive Rule
+30, a prescribed centre trace and prescribed right initial data uniquely
+determine the left triangle.  Our contribution is not this bijection, but its
+exact specialization to two constant traces together with both zero support
+boundaries.
 
-The computational method combines satisfiability search and proof logging. Z3
+Jen established qualitative constraints on temporal columns generated from
+finite initial conditions \citep{jen1986global,jen1990aperiodicity}.  In
+particular, for Rule 30 there can be at most one eventually periodic vertical
+column, and her classification of eventually constant columns excludes an
+eventually all-one column from a finite Rule 30 seed.  These theorems concern
+eventual behaviour and do not bound the length of a finite constant prefix in
+terms of the support radius.  Kopra later placed Rule 30 in the class of
+rapidly left expansive cellular automata and generalized Jen's method
+\citep{kopra2023rapid}.  For Rule 30 the resulting theorem controls a
+width-two trace; the width-one single-seed eventual-periodicity problem remains
+explicitly open.  These periodicity-propagation arguments are qualitatively
+related to finite-cone reconstruction, but they do not imply either exact
+formula proved in this paper.
+
+Trace-subshift research studies the set of all infinite site histories over
+all configurations, including traceability and ultimate traceability
+\citep{cervelle2007sofic,cervelle2010ultimate}.  That viewpoint supplies
+standard terminology and important language-level results, but it does not
+count finite-support configurations in the fibre of one prescribed finite
+trace.  Spatial preimage enumeration is likewise distinct: it counts words
+mapping to a spatial word after one or more global steps rather than initial
+states realizing the temporal history of one cell.  Rowland's exact Rule 30
+nested-structure results concern half-infinite or eventually periodic data and
+boundary diagonals rather than the present two-sided support-radius extremum
+\citep{rowland2006local}.
+
+The computational part combines satisfiability search and proof logging.  Z3
 is used for incremental model discovery \citep{demoura2008z3}; a separate
 truth-table CNF generator supplies DIMACS to CaDiCaL
-\citep{biere2019cadical}. For unsatisfiable cases, CaDiCaL emits plain DRAT,
+\citep{biere2019cadical}.  For unsatisfiable cases, CaDiCaL emits plain DRAT,
 and \texttt{drat-trim} checks the resulting clausal proof
-\citep{wetzler2014drat}. This separation is intended to prevent a bare solver
-status from being mistaken for an independently checked bounded result.
+\citep{wetzler2014drat}.  This separation prevents a bare solver status from
+being mistaken for an independently checked bounded result.
 
-The repository also contains initial Lean definitions and elementary local
-identities, using the style of kernel-checked formalization associated with
-Lean \citep{demoura2015lean}. Lean does not presently check the CNF
-correspondence, the DRAT certificates, the finite transition table, or the main
-conjecture. A systematic literature review remains necessary before
-submission; the present bibliography is a conservative scaffold of primary
-sources rather than a claim of completeness.
+The novelty review underlying this positioning examined primary papers,
+books, theses, preprints, references, and citing works, but no literature
+search is logically exhaustive.  To the best of our knowledge, previous work
+does not derive the two-zero-boundary constant-trace formulas, the sharp
+support-radius cutoff $M(1,W)=W$, or the parity-dependent extremizer
+enumeration.  This cautious claim concerns those exact boundary-fibre results,
+not left-permutive reconstruction itself.

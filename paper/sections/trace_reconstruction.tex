@@ -1,0 +1,78 @@
+\section{Rule 30 trace reconstruction}
+\label{sec:reconstruction}
+
+Rule 30 is left-permutive: once its output, centre input, and right input are
+known, its left input is forced.  The corresponding sideways reconstruction
+is classical \citep{wolfram1986random,goles2011traced}.  We record the exact
+finite-cone form needed by the period-one proof, including the endpoint and
+extension statements.
+
+\begin{lemma}[Finite-cone trace reconstruction]
+\label{lem:trace-reconstruction}
+Fix $T\in\Nzero$, a prescribed binary centre trace $b_0,\ldots,b_T$, and
+binary right initial data $r_0,\ldots,r_T$ satisfying $r_0=b_0$.  There is a
+unique triangular array
+\[
+  (u_{t,j})_{(t,j)\in\Delta_T},
+  \qquad
+  \Delta_T=\{(t,j):0\leq t\leq T,\ |j|\leq T-t\},
+\]
+such that
+\begin{enumerate}
+  \item $u_{t,0}=b_t$ for $0\leq t\leq T$;
+  \item $u_{0,j}=r_j$ for $0\leq j\leq T$; and
+  \item every local update whose output lies in $\Delta_T$ obeys Rule 30:
+  \[
+    u_{t+1,j}=u_{t,j-1}\mathbin{\mathrm{xor}}
+      (u_{t,j}\mathbin{\mathrm{or}}u_{t,j+1})
+  \]
+  whenever $0\leq t<T$ and $|j|\leq T-t-1$.
+\end{enumerate}
+In particular, the prescribed trace and right initial data uniquely determine
+$u_{0,-1},\ldots,u_{0,-T}$ and the entire left triangle.
+
+Conversely, this array is a genuine finite Rule 30 space-time patch.  If a
+configuration $z$ satisfies $z[j]=u_{0,j}$ for $-T\leq j\leq T$, with
+arbitrary values outside that interval, then
+\[
+  F^t(z)[j]=u_{t,j}
+  \qquad(0\leq t\leq T,\ |j|\leq T-t).
+\]
+Consequently $F^t(z)[0]=b_t$ for $0\leq t\leq T$, and changing the extension
+outside $[-T,T]$ cannot affect that trace through time $T$.
+\end{lemma}
+
+\begin{proof}
+Set $u_{0,j}=r_j$ for $0\leq j\leq T$ and $u_{t,0}=b_t$ for
+$0\leq t\leq T$; compatibility makes the two prescriptions agree at
+$(0,0)$.  The nonnegative part of the triangle is then forced forward by
+\[
+  u_{t+1,j}=u_{t,j-1}\mathbin{\mathrm{xor}}
+    (u_{t,j}\mathbin{\mathrm{or}}u_{t,j+1})
+  \qquad(1\leq j\leq T-t-1).
+\]
+
+Solving the same Rule 30 equation for the left input gives
+\begin{equation}
+  u_{t,j-1}=u_{t+1,j}\mathbin{\mathrm{xor}}
+    (u_{t,j}\mathbin{\mathrm{or}}u_{t,j+1}).
+  \label{eq:left-inverse}
+\end{equation}
+Starting with $j=0$, \cref{eq:left-inverse} uniquely determines column $-1$
+for times $0,\ldots,T-1$.  Starting with $j=-1$ then determines column $-2$
+for times $0,\ldots,T-2$, and iteration fills the left triangle.  This proves
+uniqueness and existence, since every use of \cref{eq:left-inverse} is
+equivalent to the forward Rule 30 equation at its output site.
+
+Finally, let $z$ be any extension of the reconstructed initial interval.  At
+time zero it agrees with $u$ throughout $[-T,T]$.  If it agrees with row $t$
+on $[-(T-t),T-t]$, then each site in the next interval
+$[-(T-t-1),T-t-1]$ has all three predecessors in the former interval.
+Synchronous local evolution therefore makes row $t+1$ agree as well.
+Induction proves the displayed cone identity and the assertion about arbitrary
+extensions.
+\end{proof}
+
+The lemma supplies a bijection, not the support-radius theorem by itself.  The
+next two sections determine when the reconstructed cells at both ends of the
+initial cone agree with the zero exterior required by finite support.

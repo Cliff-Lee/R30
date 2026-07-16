@@ -1,18 +1,24 @@
-We study a finite, stronger-than-necessary separation property for the centre
-trace of Wolfram's Rule 30. For a nonzero configuration supported in
-$[-W,W]$ and a positive time shift $p$, let $M(p,W)$ be the largest inclusive
-horizon through which some centre trace agrees with its $p$-step time shift.
-For every $1\leq p\leq12$ and $1\leq W\leq20$, the project records a
-satisfying witness at horizon $M(p,W)$ and a propositional encoding that is
-unsatisfiable at horizon $M(p,W)+1$. Each witness was replayed through two
-independently implemented simulators. Each first-unsatisfiable instance was
-rerun with CaDiCaL, which emitted a plain-DRAT certificate accepted by a
-separate \texttt{drat-trim} process. The resulting 240 exact finite
-transitions satisfy $M(p,W)\leq2W+3$ on this parameter grid.
+We introduce the finite-support time-shift extremal function $M(p,W)$ for
+Wolfram's Rule 30: it is the largest inclusive horizon through which the
+centre trace of some nonzero configuration supported in $[-W,W]$ agrees with
+its shift by $p$ time steps.  Our principal result is the exact, unbounded
+period-one theorem
+\[
+  M(1,W)=W\qquad(W\geq0).
+\]
+The proof is purely mathematical.  It combines the classical sideways
+reconstruction permitted by Rule 30's left permutivity with exact formulas
+for the two constant centre traces and their compatibility with both zero
+support boundaries.  We also classify and enumerate every extremizer: their
+number is $2^W$ for even $W$ and $2^W-1$ for odd $W$, with nonuniqueness first
+appearing at $W=2$.
 
-These are bounded, certificate-backed computations, not an unbounded theorem.
-The observed $p=1$ pattern, plateaus and jumps, and defect-frontier paths are
-reported as empirical structure. No general linear bound, causal-path lemma,
-arbitrary-parameter time-shift separation theorem, centre-column
-nonperiodicity theorem, or solution of the Wolfram Rule 30 prize problem is
-claimed.
+For higher shifts, we retain independently certified finite computations on
+$2\leq p\leq12$ and $1\leq W\leq20$; the archive also contains redundant
+$p=1$ checks, giving 240 exact finite transitions in all.  Each endpoint has
+a replayed witness, and each first-unsatisfiable horizon has a deterministic
+CNF and a plain-DRAT certificate accepted by a separate checker.  The full
+grid satisfies $M(p,W)\leq2W+3$.  These higher-shift statements are bounded
+computational results, while plateaus, jumps, and defect-frontier patterns are
+observations rather than theorems.  We do not prove a general formula for
+$p\geq2$, centre-column nonperiodicity, or the full Rule 30 prize problem.

@@ -1,4 +1,4 @@
-\section{Empirical structural observations}
+\section{Structural observations and conjectures}
 \label{sec:structure}
 
 This section describes patterns in certified values and in selected endpoint
@@ -13,11 +13,11 @@ witnesses. The observations are not promoted to general lemmas.
   \label{fig:heatmap}
 \end{figure}
 
-\paragraph{The tested $p=1$ row.}
-On the twenty tested widths, the exact row follows $M(1,W)=W$. Each equality
-on that finite interval is supported by the artifacts in
-\cref{tab:exact-horizons}; the suggestion that the formula continues for all
-$W$ is empirical and unproved.
+\paragraph{The analytic $p=1$ benchmark.}
+On the twenty tested widths, the certified row follows $M(1,W)=W$.  This is
+not an extrapolation: \cref{thm:p1-exact} proves the identity for all
+$W\geq0$.  The finite artifacts provide an independent check on their range,
+but are not evidence used in the theorem.
 
 \paragraph{Plateaus and jumps.}
 For several fixed shifts, increasing $W$ leaves $M(p,W)$ constant over multiple
@@ -49,6 +49,18 @@ determines whether the next centre state is a defect. Several terminal motifs
 occur across the stored $p=2$ family; one short sufficient motif appears in
 only part of that family. Thus it is useful as a local forcing pattern but is
 not yet a universal obstruction.
+
+\subsection{Conjectural directions}
+
+The natural extension of the period-one theorem is the following strictly
+stronger assertion.
+\begin{conjecture}[Finite-support time-shift separation]
+\label{conj:all-shifts}
+For every $p\geq1$ and $W\geq0$, the extremal value $M(p,W)$ is finite.
+\end{conjecture}
+Theorem~\ref{thm:p1-exact} proves \cref{conj:all-shifts} only for $p=1$.
+The certified grid proves finitely many additional instances, not the
+quantified conjecture and not a uniform asymptotic bound.
 
 The repository's candidate causal-path lemma proposes that a defect ancestry
 path to the first centre disagreement can be chosen with at most $W$
