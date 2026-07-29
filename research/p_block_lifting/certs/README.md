@@ -14,9 +14,11 @@ dependency cone
 \]
 
 It fixes the alternating centre at times \(0,\ldots,T\) and fixes
-\(x_j^0=0\) for \(-T\le j\le-e\).  The \(8T^2\) transition clauses exclude
-the incorrect output for each of the eight input neighborhoods.  Unit
-clauses encode the centre and initial zero interval.
+\(x_j^0=0\) for \(-T\le j\le-e\).  The `table8` encoding uses \(8T^2\)
+transition clauses, one forbidden output for each input neighborhood.  The
+equivalent `prime6` encoding uses the six prime implicates per transition,
+hence \(6T^2\) transition clauses.  Unit clauses encode the centre and
+initial zero interval.
 
 Every JSON report records:
 
@@ -58,6 +60,16 @@ shasum -a 256 INSTANCE.cnf INSTANCE.drat
 The depth-200 hashes and run metadata are recorded in
 `../tmp/zero_tail_01_T200_e050.json` and
 `../tmp/zero_tail_10_T200_e050.json`.
+
+## Local large-artifact policy
+
+The depth-200 CNFs are tracked.  The much larger depth-200 DRAT proofs and
+the `tmp/` JSON/witness files are intentionally Git-ignored and retained
+locally on the verification machine.  Their SHA-256 hashes, exact paths,
+solver metadata, and verification commands are recorded here and in the
+local JSON reports.  A fresh clone therefore needs those large files copied
+from the verification store before the commands above can be rerun; their
+absence from a clone must not be reported as a successful verification.
 
 ## Scope
 

@@ -1,0 +1,36 @@
+{
+  "label": "REFUTED_INTERMEDIATE_CONJECTURES",
+  "scope": "Exact finite counterexamples only; no infinite termination conclusion.",
+  "cases": [
+    {
+      "claim_refuted": "six alternating transitions force eternal alternation",
+      "initial_one_sites": [-1],
+      "centre_trace_times_0_through_7": "01010100",
+      "first_failure_time": 7
+    },
+    {
+      "claim_refuted": "a terminal zero suffix in reconstruction proves termination",
+      "phase": "10",
+      "rightmost_index": 2,
+      "moving_initial_prefix_y_0_through_y_1": "11",
+      "zero_left_distances": [253, 256],
+      "revival_left_distance": 257
+    },
+    {
+      "claim_refuted": "a longer terminal zero suffix in reconstruction proves termination",
+      "phase": "10",
+      "rightmost_index": 9,
+      "moving_initial_prefix_y_0_through_y_8": "111001111",
+      "zero_left_distances": [245, 257],
+      "revival_left_distance": 258
+    },
+    {
+      "claim_refuted": "a longer terminal zero suffix in reconstruction proves termination",
+      "phase": "10",
+      "rightmost_index": 10,
+      "moving_initial_prefix_y_0_through_y_9": "1110000111",
+      "zero_left_distances": [243, 258],
+      "revival_left_distance": 259
+    }
+  ]
+}

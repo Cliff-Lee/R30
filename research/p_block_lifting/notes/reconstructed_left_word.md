@@ -124,9 +124,10 @@ y=\neg L\text{ and }R\text{ is free},&C=1.
 \tag{E}
 \]
 
-For either alternating phase, centre/right data extend through spatial
-column \(+2\) exactly when their active word \(q=a\) or \(q=b\) avoids
-`11`.  Hence one-column extension is the two-state golden-mean shift.
+For either alternating phase, an active word \(q=a\) or \(q=b\) admits
+**some** choice of inactive temporal samples and **some** spatial column
+\(+2\) exactly when \(q\) avoids `11`.  Hence this existential one-column
+extension problem is the two-state golden-mean shift.
 
 **PROVED.** The implication follows twice around each two-time block.
 Conversely, when `11` is absent, choose each inactive sample forced after or
@@ -134,9 +135,15 @@ before an active 1; over `00` the unused choice is free.  Equation (E) then
 defines column \(+2\).  Exhaustive tests check active words through length
 eight.
 
-**REFUTED AS A BOUNDED-RUN METHOD.** The golden-mean constraint alone permits
-long reconstructed zero runs.  Full right-half compatibility, rather than
-one additional column, is indispensable.
+**OPEN AS A BOUNDED-RUN METHOD.** The golden-mean constraint permits finite
+long reconstructed zero runs, but no unbounded family has been proved.
+Full right-half compatibility, rather than one additional column, is
+indispensable for the original completion-map question.
+
+The existential quantifier is essential.  For phase `01`, the fully
+prescribed pair \(c=0101\), \(r=1000\) has active projection `10`, which
+avoids `11`, but has no successor column: \(r_0=1\) would require
+\(r_1=\neg c_0=1\).
 
 ## Interpretation
 

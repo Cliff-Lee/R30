@@ -55,8 +55,9 @@ as an audit.
 
 ### One-column golden-mean lemma
 
-Alternating centre/right temporal data extend through one additional spatial
-column exactly when the active sample word \(a\) or \(b\) avoids `11`.
+An active sample word \(a\) or \(b\) admits **some** assignment of the
+inactive temporal samples and **some** successor spatial column exactly when
+it avoids `11`.
 
 Proof sketch: solve Rule 30 for its right input.  When the middle input is
 zero the right input is forced; when it is one, compatibility fixes the next
@@ -81,14 +82,85 @@ reconstruction.  The covering left triangle and boundary-driven right
 triangle are exhaustively audited equation by equation, and their output
 hashes are saved in `counterexamples/reconstructed_zero_runs.json`.
 
-## CONJECTURED
+### Phase transfer for finite support
+
+Rule 30 advances an exact `01` centre trace to `10` and an exact `10` trace
+to `01`.  It preserves finite support.  Hence existence of a finite-support
+configuration with eternal exact alternating centre is phase-independent.
+
+Computational dependency: none.
+
+### Nonnegative-half-line obstruction
+
+No configuration initially supported in \(\{0,1,2,\ldots\}\) has an eternal
+exact alternating centre trace.
+
+Proof sketch: in phase `10`, \(f(0,1,r)=1\), contradicting the required
+second centre bit.  In phase `01`, the first required 1 forces \(x_1^0=1\);
+the negative half remains zero at site \(-1\) for that step, so the next
+centre output is forced to 1 instead of 0.
+
+Computational dependency: none; a standalone literal-table exhaustion is
+an audit only.
+
+### Moving-right-edge recurrence and fixed-prefix periods
+
+For finite nonzero support with rightmost initial 1 at \(N\), put
+\(y_j^t=x_{N+t-j}^t\).  Then the rightmost 1 is at \(N+t\),
+\[
+y_j^{t+1}=y_j^t\oplus(y_{j-1}^t\lor y_{j-2}^t),
+\]
+and each prefix \(y_0,\ldots,y_J\) is purely periodic with period dividing
+\(2^J\).
+
+If \(N\geq0\), prescribing the centre successively determines the new
+initial bits \(y_{N+t}^0=x_{-t}^0\) triangularly.  This restriction is
+automatic in phase `10`; phase transfer reduces a hypothetical phase-`01`
+finite-support example to that case.
+
+Proof sketch and exact indexing are in
+`notes/completion_map_finite_support.md`.
+
+Computational dependency: none; exhaustive small-frame tests are audits.
+
+### Moving-edge support and fixed-edge periodicity
+
+For a finite moving-frame seed with outer support index \(M_t\),
+\(M_{t+1}=M_t+2\).  At fixed distance \(k\) behind that edge,
+\[
+e_k^{t+1}=e_{k-2}^t\oplus(e_{k-1}^t\lor e_k^t),
+\]
+and every sequence \(t\mapsto e_k^t\) is eventually periodic with a
+power-of-two period.
+
+Proof sketch: the cell two indices beyond the edge is forced by the previous
+edge bit.  For fixed \(k\), induct on lower edge offsets.  Over a common
+dyadic period of \(e_{k-1},e_{k-2}\), either an occurrence of
+\(e_{k-1}=1\) resets \(e_k\) independently of its old value, or the
+period-map is \(e_k\mapsto e_k\oplus C\).
+
+Computational dependency: none.
+
+### Exact generating-polynomial identity
+
+For finite moving-frame rows,
+\[
+Y_{t+1}=(1+X+X^2)Y_t+X^2A_t,\qquad
+A_t=\sum_i y_i^ty_{i+1}^tX^i
+\]
+over \(\mathbb F_2\).
+
+Proof sketch: substitute \(a\lor b=a+b+ab\) into the literal moving-frame
+recurrence and collect shifts.
+
+Computational dependency: none.
+
+## OPEN
 
 ### Uniform zero-run bound for the completion map
 
-For an alternating centre, the image left word under the completion map
-\(\Phi_c\) may have a universal finite maximum zero-run length.
-
-Status: no proof and no exact uniform finite-state quotient.  Genuine
+It is unknown whether the image left word under the alternating completion
+map \(\Phi_c\) has a universal finite maximum zero-run length.  Genuine
 infinite-line examples contain a run of length 17, so any such maximum is at
 least 17.  Finite-depth SAT boundaries and solver behavior do not support an
 infinite conclusion.
@@ -99,26 +171,42 @@ simple periodic and finite-support right halves, including the saved
 
 ### Height-independent finite-state quotient
 
-The completion map might admit a finite-state representation that tracks
-zero runs without retaining the full temporal columns.
-
-Status: OPEN/CONJECTURED.  Exact finite-height pair graphs grow
+It is unknown whether the completion map admits a finite-state
+representation that tracks zero runs without retaining the full temporal
+columns.  Exact finite-height pair graphs grow
 exponentially, and the triangular frontier has unbounded raw input
 dependency.  Neither fact disproves a sequential finite-state quotient.
 
+### Does reconstruction alone uniformly bound zero runs?
+
+The triangular frontier allows an arbitrary word on one parity of the
+reconstructed left half, and finite long zero factors occur before imposing
+any right-half origin.  Neither observation proves an unbounded family of
+contiguous zero runs.  The universal boundedness question remains open.
+
+### Does existential one-column compatibility uniformly bound zero runs?
+
+The exact golden-mean filter admits active words whose reconstructed left
+factors contain finite long zero runs.  No unbounded family is proved, so
+universal boundedness remains open.  In any case, extending through site
+\(+2\) is not a substitute for a complete right half.
+
+- Is the zero-run length in the image of \(\Phi_c\) uniformly bounded?
+- Can \(\Phi_c\) produce arbitrarily long zero runs?
+- Can any completed alternating-centre configuration have an
+  eventually-zero left tail?
+- Is there an exact height-independent sofic/transducer presentation of the
+  relevant factor language?
+- Can the complementary parity constraints in the triangular frontier be
+  expressed by a synchronization or forbidden-block lemma?
+- Does there exist an eventually-zero right input whose completion-map
+  image is eventually zero?
+- Equivalently, does a two-sided finite-support Rule 30 configuration with
+  eternal exact alternating centre exist?
+- Can the infinite vanishing conditions in the triangular reconstruction be
+  controlled directly along the slope-one bulk diagonal?
+
 ## REFUTED
-
-### Reconstruction alone bounds zero runs
-
-False.  The triangular frontier allows an arbitrary word on one parity of
-the reconstructed left half.  Long zero factors occur before imposing any
-right-half origin.
-
-### One-column right compatibility bounds zero runs
-
-False.  The exact golden-mean filter still admits active words whose
-reconstructed left factors contain long zero runs.  Thus extending through
-site \(+2\) is not a substitute for a complete right half.
 
 ### A small universal maximum
 
@@ -133,13 +221,19 @@ False without a left-tail hypothesis.  The smallest known example in this
 stage is the verified seven-site period-four ring orbit already recorded in
 `notes/defect_equations.tex`.
 
-## OPEN
+### Short alternating prefix forces eternal alternation
 
-- Is the zero-run length in the image of \(\Phi_c\) uniformly bounded?
-- Can \(\Phi_c\) produce arbitrarily long zero runs?
-- Can any completed alternating-centre configuration have an
-  eventually-zero left tail?
-- Is there an exact height-independent sofic/transducer presentation of the
-  relevant factor language?
-- Can the complementary parity constraints in the triangular frontier be
-  expressed by a synchronization or forbidden-block lemma?
+False: the singleton initial configuration at site \(-1\) has centre prefix
+`0101010` and fails at time 7.
+
+### A long terminal zero suffix proves reconstruction termination
+
+False.  Exact phase-`10` reconstructions have zero suffixes of lengths
+4, 13, and 16 followed immediately by another reconstructed 1.  See
+`counterexamples/apparent_termination_failures.json`.
+
+### Total parity and naive dyadic linearization
+
+Total parity is not invariant, adjacency-free data need not remain in a
+linear regime, and the exact polynomial evolution contains the nonlinear
+adjacent-pair term \(X^2A_t\).

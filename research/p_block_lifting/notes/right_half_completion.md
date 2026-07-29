@@ -97,6 +97,6 @@ on all small right halves.
 
 These examples prove that any universal maximum zero-run length, if one
 exists, is at least 17.  Equivalently, they refute every proposed maximum
-strictly below 17.  They neither prove unbounded zero runs nor have
-eventually-zero left tails.  The original infinite-tail question remains
-open.
+strictly below 17.  They do not prove unbounded zero runs.  The computed
+factors do not determine whether either reconstructed tail is eventually
+zero.  The original infinite-tail question remains open.

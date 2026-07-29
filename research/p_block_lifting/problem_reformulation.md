@@ -147,6 +147,28 @@ the completion map
 The original eventual-zero question asks whether an alternating \(c\) can
 make \(\Phi_c(u)\) eventually zero for some right half \(u\).
 
+More precisely, the finite-support question asks for an eventually-zero
+right input \(u\) whose image \(\Phi_c(u)\) is eventually zero.  Advancing
+one time step transfers phase `01` to `10` and conversely while preserving
+finite support, so existence is phase-independent.
+
+**PROVED subclass obstruction.** No initial configuration supported on the
+nonnegative half-line can have an eternal alternating centre.  For phase
+`10` the first update already fails; for phase `01` the first required
+update forces \(x_1^0=1\), after which the second update fails.  See
+`notes/completion_map_finite_support.md`.
+
+**PROVED structure.** For a finite configuration with rightmost 1 at \(N\),
+the moving-edge variables \(y_j^t=x_{N+t-j}^t\) obey
+\[
+y_j^{t+1}=y_j^t\oplus(y_{j-1}^t\lor y_{j-2}^t).
+\]
+Every fixed prefix through \(y_J\) is purely periodic with period dividing
+\(2^J\), while the centre samples the growing index \(J=N+t\).  When
+\(N\geq0\) (automatic in phase `10`), this gives an exact triangular
+construction of the missing initial left half, but not an eventual-zero
+criterion.
+
 **CONJECTURED/OPEN.** The image of \(\Phi_c\) might have a uniform zero-run
 bound or a finite-state forbidden-factor description.
 

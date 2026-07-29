@@ -116,9 +116,10 @@ This is a conceptual reduction, not yet a finite-state reduction.
 - The maps from \(a_0,\ldots,a_M\) to odd left distances, and from
   \(b_0,\ldots,b_M\) to even left distances, are triangular Boolean
   bijections.
-- Extension of centre/right temporal data through just one additional
-  spatial column is exactly the golden-mean constraint `11` forbidden on
-  the active samples.
+- An active sample word admits **some** assignment of inactive temporal
+  samples and **some** successor spatial column exactly when `11` is
+  forbidden on the active samples.  This is not a statement about every
+  fully prescribed temporal pair with that active projection.
 
 The proofs are symbolic.  Exhaustive assignment, recurrence, and literal
 simulator tests provide independent audits.
@@ -139,8 +140,9 @@ contains the flanked left factor \(1\,0^{17}\,1\) at distances
 \(1\,0^{15}\,1\) at distances 1418 through 1434.  Complete covering
 triangles were reconstructed and every local equation checked.
 
-**OPEN.** These examples do not prove unbounded zero runs, and neither has
-an eventually-zero left tail.
+**OPEN.** These examples do not prove unbounded zero runs.  The computed
+factors do not determine whether either reconstructed tail is eventually
+zero.
 
 ### Finite-state assessment
 
@@ -161,7 +163,113 @@ frontier remains `[51,200]` for both phases.  The depth-200 `e=50` DRAT
 proofs and `e=200` SAT witnesses were independently reverified before new
 work.
 
-The expanded test suite has 15 tests.  It includes exhaustive small
+The expanded test suite has 21 tests.  It includes exhaustive small
 right-half completions, literal Rule 30 replay, parity-erasure checks,
 triangular-bijection enumeration, the golden-mean filter, and the two saved
-zero-run examples.
+zero-run examples.  A standalone checker now reproduces the saved factors
+without importing production reconstruction helpers.
+
+## Finite-support continuation
+
+### Session integrity audit
+
+This continuation started on branch `research/p_block_lifting` at
+`3b8c523712223d68e5b9e3f53f873e0845e74b06` with a clean tracked
+worktree; the depth-200 DRAT files and `tmp/` reports/witnesses were present
+as intentionally ignored local artifacts.  The host exposed 28 CPU threads
+and 62 GiB RAM.  CaDiCaL 3.0.0 and `drat-trim` were available; Python was
+3.12.3 with pytest 9.1.1 and without PySAT, Z3, NumPy, SymPy, or a BDD
+package.
+
+### Review corrections
+
+All hostile-review wording corrections were applied.  The saved finite
+factors are no longer said to decide eventual-zero tails.  Long finite runs
+do not refute a universal bound.  The golden-mean theorem consistently has
+the existential quantifier over inactive samples and a successor column,
+and the false fully prescribed pair `c=0101`, `r=1000` is retained as a
+regression test.  The certificate documentation distinguishes the `table8`
+and `prime6` clause counts and records the intentional ignored storage of
+large local verification artifacts.
+
+### New infinite structure
+
+**PROVED.**
+
+- Finite-support existence is phase-independent under one-step phase
+  transfer.
+- No configuration supported only on the nonnegative half-line can have an
+  eternal exact alternating centre.
+- If \(N\) is the initial rightmost 1 and
+  \(y_j^t=x_{N+t-j}^t\), then
+  \[
+  y_j^{t+1}=y_j^t\oplus(y_{j-1}^t\lor y_{j-2}^t).
+  \]
+  Every fixed prefix through \(y_J\) is purely periodic with period dividing
+  \(2^J\).
+- When \(N\geq0\), the same recurrence is triangular in the new initial bit
+  \(y_{N+t}^0=x_{-t}^0\), giving an exact moving-edge formulation of the
+  completion map for finite right support.  This restriction is automatic
+  for phase `10`, to which phase `01` existence transfers.
+
+These are infinite statements proved from the local rule.  They materially
+clarify why fixed-width periodicity does not settle the centre: the centre
+samples a moving coordinate whose index grows with time.
+
+### Complementary parity
+
+**PROVED.** The triangular selected-parity map has an explicit recursive
+Boolean inverse.  Substitution makes each complementary bit a causal
+Boolean function of the selected prefix.  The necessary prefix grows with
+distance; no height-independent finite-state quotient or eventual-zero
+criterion has been proved.
+
+### Constructive and negative searches
+
+**OBSERVED.** The canonical empty-right-support completion has flanked
+zero runs of length 19 within the first 500,000 reconstructed sites in both
+phases.  This is a finite observation only.  It neither proves unbounded
+runs nor determines whether the tail is eventually zero.  The exact packed
+recurrence is reproducible with `experiments/packed_empty_right_runs.py`.
+
+**OBSERVED.** Straight translation, doubling, and anchored dyadic scaling
+of the saved phase-`10` support all give shorter maximum runs in the tested
+finite prefix.  This defeats the simplest evidence for those constructions,
+but it is not an infinite refutation: a later factor could still occur.
+
+### Main status
+
+**OPEN.** No eventually-zero \(\to\) eventually-zero example for
+\(\Phi_c\) is known, and impossibility for two-sided finite support is not
+proved.  No new SAT threshold runs were needed; the depth-200 frontier
+remains exactly `[51,200]` for both phases.
+
+## Final overnight attack
+
+**Outcome: E — ROUTE EXHAUSTED.**  The exact termination problem remains
+**OPEN**.  See `notes/final_p2_attack.md` and `final_decision.md`.
+
+**PROVED.** In moving-frame coordinates, finite support advances at its
+outer edge by exactly two indices per time step.  Every fixed coordinate
+measured from that edge is eventually periodic with power-of-two period.
+The centre has an edge offset growing linearly with time, so this theorem
+does not constrain the required slope-one bulk diagonal.
+
+**PROVED.** The exact generating-polynomial identity is
+\[
+Y_{t+1}=(1+X+X^2)Y_t+X^2A_t,\qquad
+A_t=\sum_i y_i^ty_{i+1}^tX^i.
+\]
+The adjacency term is the explicit obstruction to a Rule-90/Frobenius
+linearization.
+
+**REFUTED.** Total parity invariance, persistent linearity from
+adjacency-free data, forward minimal-support descent, and inference from a
+long terminal-looking zero suffix all fail.  No bounded post-support quotient
+was derived, but its existence remains **OPEN**.  Exact revival examples are stored in
+`counterexamples/apparent_termination_failures.json`.
+
+**OBSERVED finite audit.** Independent direct-spacetime and triangular
+finite-support formulations agree exhaustively on small radii and horizons.
+The final suite has 24 tests.  No new SAT run changed the certified
+depth-200 frontier.
