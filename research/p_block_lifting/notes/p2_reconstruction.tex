@@ -1,0 +1,140 @@
+% Standalone mathematical note for the p=2 reconstruction stage.
+\section*{Rule 30 reconstruction for an alternating centre}
+
+\paragraph{Conventions.}
+Let \(x=(x_i)_{i\in\mathbb Z}\in\{0,1\}^{\mathbb Z}\), write
+\(x_i^t=F^t(x)_i\), and use the Rule~30 orientation
+\[
+ x_i^{t+1}=f(x_{i-1}^t,x_i^t,x_{i+1}^t),\qquad
+ f(a,b,c)=a\oplus(b\lor c).
+\]
+Here \(\oplus,\lor,\land,\neg\) denote Boolean exclusive-or, or, and,
+and negation.  The exact inverse in the left input is
+\begin{equation}
+ x_{i-1}^t=x_i^{t+1}\oplus(x_i^t\lor x_{i+1}^t).
+ \tag{R}\label{eq:left-inverse}
+\end{equation}
+Indeed, substituting the definition of \(f\) in the right-hand side cancels
+\(x_i^t\lor x_{i+1}^t\).  Thus \eqref{eq:left-inverse} holds in all eight
+Rule~30 truth-table rows.
+
+\paragraph{Finite reconstruction lemma (PROVED).}
+Fix \(T\geq 1\), prescribe two temporal columns
+\[
+ C=(C_0,\ldots,C_T),\qquad R=(R_0,\ldots,R_T),
+\]
+and place them at spatial coordinates \(0\) and \(1\), respectively.  There
+is a unique shrinking left triangle
+\[
+ L^{(j)}=(L^{(j)}_0,\ldots,L^{(j)}_{T-j}),
+ \qquad 1\leq j\leq T,
+\]
+at spatial coordinate \(-j\) for which every Rule~30 equation whose output
+and three inputs lie in the triangle is valid.  It is obtained recursively by
+\[
+ L^{(j)}_t
+ =L^{(j-1)}_{t+1}
+  \oplus\bigl(L^{(j-1)}_t\lor L^{(j-2)}_t\bigr),
+ \quad 0\leq t\leq T-j,
+\]
+where \(L^{(0)}=C\) and \(L^{(-1)}=R\).
+
+\emph{Proof.}
+For \(j=1\), formula \eqref{eq:left-inverse} determines every entry at
+coordinate \(-1\).  Inductively, the already determined columns
+\(-j+1\) and \(-j+2\) determine column \(-j\) by the same inverse.
+This proves uniqueness.  Conversely, substituting each recursively defined
+entry into \eqref{eq:left-inverse} and cancelling the repeated Boolean term
+recovers the forward Rule~30 equation.  Hence every local equation in the
+shrinking triangle is valid. \(\square\)
+
+\subsection*{Centre trace \(01\)}
+
+Assume
+\[
+ c_t=x_0^t,\qquad c_{2k}=0,\quad c_{2k+1}=1,
+ \qquad r_t=x_1^t,\quad a_k=r_{2k}.
+\]
+Write \(\ell_t=x_{-1}^t\), \(m_t=x_{-2}^t\),
+\(n_t=x_{-3}^t\), and \(q_t=x_{-4}^t\).
+Successive applications of \eqref{eq:left-inverse} give
+\[
+\begin{array}{c|cc}
+ &t=2k&t=2k+1\\ \hline
+x_{-1}^t&\neg a_k&1\\
+x_{-2}^t&a_k&a_{k+1}\\
+x_{-3}^t&\neg a_{k+1}&\neg a_{k+1}\\
+x_{-4}^t&a_k\land a_{k+1}&a_{k+2}.
+\end{array}
+\tag{01}\label{eq:01-table}
+\]
+For completeness, the intermediate Boolean equalities are
+\[
+\begin{aligned}
+\ell_{2k}
+ &=1\oplus(0\lor r_{2k})=\neg a_k,&
+\ell_{2k+1}
+ &=0\oplus(1\lor r_{2k+1})=1,\\
+m_{2k}
+ &=1\oplus(\neg a_k\lor0)=a_k,&
+m_{2k+1}
+ &=\neg a_{k+1}\oplus(1\lor1)=a_{k+1},\\
+n_{2k}
+ &=a_{k+1}\oplus(a_k\lor\neg a_k)=\neg a_{k+1},&
+n_{2k+1}
+ &=a_{k+1}\oplus(a_{k+1}\lor1)=\neg a_{k+1},\\
+q_{2k}
+ &=\neg a_{k+1}\oplus(\neg a_{k+1}\lor a_k)
+   =a_k\land a_{k+1},&
+q_{2k+1}
+ &=\neg a_{k+2}\oplus(\neg a_{k+1}\lor a_{k+1})
+   =a_{k+2}.
+\end{aligned}
+\]
+The penultimate identity uses
+\(\neg b\oplus(\neg b\lor a)=a\land b\), checked in the two cases
+\(b=0,1\).
+
+\subsection*{Centre trace \(10\)}
+
+Assume instead \(c_{2k}=1,c_{2k+1}=0\).  The even samples
+\(a_k=r_{2k}\) are still defined, but the reconstruction naturally depends
+on the odd samples
+\[
+ b_k=r_{2k+1}.
+\]
+The first four left blocks are
+\[
+\begin{array}{c|cc}
+ &t=2k&t=2k+1\\ \hline
+x_{-1}^t&1&\neg b_k\\
+x_{-2}^t&b_k&b_k\\
+x_{-3}^t&\neg b_k&\neg b_{k+1}\\
+x_{-4}^t&b_{k+1}&b_k\land b_{k+1}.
+\end{array}
+\tag{10}\label{eq:10-table}
+\]
+Here the intermediate equalities are
+\[
+\begin{aligned}
+\ell_{2k}&=0\oplus(1\lor r_{2k})=1,&
+\ell_{2k+1}&=1\oplus(0\lor b_k)=\neg b_k,\\
+m_{2k}&=\neg b_k\oplus(1\lor1)=b_k,&
+m_{2k+1}&=1\oplus(\neg b_k\lor0)=b_k,\\
+n_{2k}&=b_k\oplus(b_k\lor1)=\neg b_k,&
+n_{2k+1}&=b_{k+1}\oplus(b_k\lor\neg b_k)=\neg b_{k+1},\\
+q_{2k}&=\neg b_{k+1}\oplus(\neg b_k\lor b_k)=b_{k+1},&
+q_{2k+1}
+ &=\neg b_{k+1}\oplus(\neg b_{k+1}\lor b_k)
+   =b_k\land b_{k+1}.
+\end{aligned}
+\]
+
+\paragraph{Independent checks.}
+The script \texttt{experiments/p2\_reconstruction\_check.py} checks:
+(i) all eight truth-table rows of \eqref{eq:left-inverse};
+(ii) all \(2^7\) prescribed finite right columns for each of
+\eqref{eq:01-table} and \eqref{eq:10-table}; and
+(iii) the formulas against literal Rule~30 simulations of finite-support
+initial rows.  These checks audit the displayed identities; the proof above
+does not depend on the computation.

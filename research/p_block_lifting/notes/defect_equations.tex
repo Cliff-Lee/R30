@@ -1,0 +1,109 @@
+% Standalone mathematical note for the p=2 defect stage.
+\section*{Two-shift defects for Rule 30}
+
+Let \(x_i^t=F^t(x)_i\), with
+\[
+ x_i^{t+1}=x_{i-1}^t\oplus(x_i^t\lor x_{i+1}^t),
+\]
+and define
+\[
+ d_i^t=x_i^t\oplus x_i^{t+2}.
+\]
+Products below are Boolean products (equivalently multiplication in
+\(\mathbb F_2\)).
+
+\paragraph{Exact evolution equation (PROVED).}
+For Boolean variables,
+\[
+ a\lor b=a\oplus b\oplus ab.
+\]
+Writing \(a'=a\oplus\delta\) and \(b'=b\oplus\varepsilon\) gives
+\[
+ (a\lor b)\oplus(a'\lor b')
+ =\delta\oplus\varepsilon
+  \oplus a\varepsilon\oplus b\delta\oplus\delta\varepsilon.
+\]
+Apply this with
+\[
+ (a,b,\delta,\varepsilon)
+ =(x_i^t,x_{i+1}^t,d_i^t,d_{i+1}^t).
+\]
+The left input of Rule~30 contributes \(d_{i-1}^t\), so
+\begin{equation}
+\boxed{
+d_i^{t+1}
+=d_{i-1}^{t}\oplus d_i^{t}\oplus d_{i+1}^{t}
+ \oplus x_i^t d_{i+1}^{t}
+ \oplus x_{i+1}^t d_i^{t}
+ \oplus d_i^t d_{i+1}^t .}
+\tag{D}\label{eq:defect}
+\end{equation}
+This is nonlinear and depends on the base orbit \(x\).  The defect field is
+therefore not asserted to follow an elementary cellular automaton by itself.
+
+\paragraph{Even and odd phases (PROVED).}
+Put
+\[
+ D_i^k=d_i^{2k},\quad E_i^k=d_i^{2k+1},\quad
+ u_i^k=x_i^{2k},\quad v_i^k=x_i^{2k+1}.
+\]
+Equation \eqref{eq:defect} is equivalently
+\[
+\begin{aligned}
+E_i^k&=D_{i-1}^k\oplus D_i^k\oplus D_{i+1}^k
+ \oplus u_i^kD_{i+1}^k\oplus u_{i+1}^kD_i^k
+ \oplus D_i^kD_{i+1}^k,\\
+D_i^{k+1}&=E_{i-1}^k\oplus E_i^k\oplus E_{i+1}^k
+ \oplus v_i^kE_{i+1}^k\oplus v_{i+1}^kE_i^k
+ \oplus E_i^kE_{i+1}^k.
+\end{aligned}
+\tag{EO}\label{eq:even-odd}
+\]
+
+If \(d_0^t=0\) for all \(t\), the \(i=0\) instance of
+\eqref{eq:defect} reduces to
+\[
+ d_{-1}^t=d_1^t(1\oplus x_0^t)
+           =d_1^t\land\neg x_0^t.
+\tag{C}\label{eq:centre-defect}
+\]
+For the centre trace \(01\), this says
+\[
+ D_{-1}^k=D_1^k,\qquad E_{-1}^k=0.
+\]
+For the centre trace \(10\), it says
+\[
+ D_{-1}^k=0,\qquad E_{-1}^k=E_1^k.
+\]
+These are constraints across the centre; neither one sets the right defect
+to zero.
+
+\paragraph{Unrestricted lifting candidate (REFUTED).}
+The implication
+\[
+ d_0^t=0\ \hbox{for all \(t\)}
+ \quad\Longrightarrow\quad
+ d_1^t=0\ \hbox{eventually}
+\]
+is false without an infinite-line boundary/orbit hypothesis.  A literal
+seven-site ring orbit has the period-four cycle
+\[
+1111101,\quad0000001,\quad1000011,\quad0100110
+\]
+when each displayed word lists sites from \(0\) upward.  Its centre trace is
+\(1010\), while its site-one trace is \(1001\), so the former has period two
+and the latter does not.  Direct Rule~30 updates verify every transition.
+
+\paragraph{Audit.}
+The script \texttt{experiments/derive\_defect\_eq.py} checks
+\eqref{eq:defect} on all \(8\times8=64\) pairs of Rule~30 neighborhoods and
+checks the centre phase split separately.  The script
+\texttt{experiments/check\_lifting\_candidates.py} reproduces the ring
+counterexample.  The algebra above, not those computations, proves the
+identities.
+
+\paragraph{Open point (CONJECTURED).}
+A useful replacement implication must use more than \(d_0=0\), for example
+an eventually-zero left tail together with the fact that both compared
+configurations lie on the same Rule~30 orbit.  No weakest sufficient
+hypothesis is proved here.
