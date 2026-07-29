@@ -84,12 +84,12 @@ def brute_query(pattern: str, horizon: int, tail_entry: int) -> bool:
 
 
 def test_cone_cnf_accepts_exactly_literal_small_patches() -> None:
-    for pattern, horizon, entry in itertools.product(
-        ("01", "10"), range(1, 4), range(1, 4)
+    for encoding, pattern, horizon, entry in itertools.product(
+        ("prime6", "table8"), ("01", "10"), range(1, 4), range(1, 4)
     ):
         if entry > horizon + 1:
             continue
-        cnf = ConeCNF(pattern, horizon, entry)
+        cnf = ConeCNF(pattern, horizon, entry, encoding)
         accepted = False
         width = 2 * horizon + 1
         for word in itertools.product((0, 1), repeat=width):

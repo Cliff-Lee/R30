@@ -1,0 +1,37 @@
+{
+  "examples": [
+    {
+      "inclusive_horizon": 1434,
+      "left_word_sha256": "0a5615406a1e15901989d0bdf5e16ad019ac2d0002c8c1e8a3b5f3b37b4a2f4c",
+      "local_equations_checked": 1028895,
+      "pattern": "01",
+      "right_half_equations_checked": 1028895,
+      "right_initial_one_sites": [
+        18
+      ],
+      "status": "LOWER_BOUND_ON_ANY_UNIVERSAL_MAXIMUM",
+      "zero_run_length": 15,
+      "zero_run_start_distance": 1419
+    },
+    {
+      "inclusive_horizon": 821,
+      "left_word_sha256": "101879a3c1bdc8b0da5184e7e2cb71f0f30a0b0081045012c10c01774894fc3b",
+      "local_equations_checked": 337431,
+      "pattern": "10",
+      "right_half_equations_checked": 337431,
+      "right_initial_one_sites": [
+        16,
+        28,
+        42,
+        43,
+        56,
+        79,
+        80
+      ],
+      "status": "LOWER_BOUND_ON_ANY_UNIVERSAL_MAXIMUM",
+      "zero_run_length": 17,
+      "zero_run_start_distance": 804
+    }
+  ],
+  "scope": "Exact infinite-line configurations via the completion lemma; the finite computation verifies the displayed factors."
+}

@@ -28,11 +28,20 @@ Every JSON report records:
 
 ## Trust level
 
-`*.cnf` and `*.drat` files here are **OBSERVED exploratory artifacts**.
-CaDiCaL 3.0.0 generates text DRAT with `--checkproof=3`, enabling its
-internal proof checks.  An independent `drat-trim` executable was not
-available in the current environment.  Therefore no bounded UNSAT result is
-labeled **PROVED** solely from these artifacts.
+`*.cnf` and `*.drat` files here are exploratory artifacts.  CaDiCaL 3.0.0
+generates text DRAT with `--checkproof=3`, enabling its internal proof
+checks.  On the Ubuntu continuation machine, `/home/cliff/opt/bin/drat-trim`
+independently returned `s VERIFIED` for all four checked pairs:
+
+| Phase | Horizon | Entry | Encoding | Independent result |
+|---|---:|---:|---|---|
+| `01` | 20 | 15 | table-8 | `s VERIFIED` |
+| `10` | 20 | 15 | table-8 | `s VERIFIED` |
+| `01` | 200 | 50 | prime-6 | `s VERIFIED` |
+| `10` | 200 | 50 | prime-6 | `s VERIFIED` |
+
+**PROVED (bounded instances only).** Each of those four CNFs is UNSAT.  This
+label applies to the exact finite formula, not to an infinite tail.
 
 To independently check an instance when `drat-trim` is available:
 
@@ -45,6 +54,10 @@ The expected result is `s VERIFIED`.  Recompute each hash with:
 ```bash
 shasum -a 256 INSTANCE.cnf INSTANCE.drat
 ```
+
+The depth-200 hashes and run metadata are recorded in
+`../tmp/zero_tail_01_T200_e050.json` and
+`../tmp/zero_tail_10_T200_e050.json`.
 
 ## Scope
 

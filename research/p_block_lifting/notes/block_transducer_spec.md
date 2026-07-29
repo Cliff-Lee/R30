@@ -116,3 +116,46 @@ length seven; the exact definition (1), rather than an infeasible
 
 The unrestricted depth-200 calculation is instead performed by the direct
 finite-cone SAT encoder in `check_eventual_zero_tail.py`.
+
+## CNF profile and reduced local encoding
+
+**PROVED.** The original truth-table encoding uses eight four-literal
+clauses for each transition.  The same Rule 30 relation
+\(y=l\oplus(c\lor r)\) has the following six prime implicates:
+
+\[
+\begin{gathered}
+(\neg l\lor\neg c\lor\neg y),\quad
+(l\lor\neg c\lor y),\\
+(\neg l\lor\neg r\lor\neg y),\quad
+(l\lor\neg r\lor y),\\
+(\neg l\lor c\lor r\lor y),\quad
+(l\lor c\lor r\lor\neg y).
+\end{gathered}
+\]
+
+Exhaustion of all 16 assignments verifies equivalence.  The test suite also
+compares both encodings against literal small spacetime patches.  At
+\(T=200\), this reduces the transition clauses from 320,000 to 240,000
+without adding variables; the cone still has 40,401 variables.
+
+**OBSERVED.** The dominant difficulty is not merely CNF size.  With no fixed
+zero cell (`e=201`) both phases are easy SAT.  Adding the remote unit
+\(x_{-200}^0=0\) (`e=200`) makes search substantially harder, although the
+prime encoding finds and independently replays SAT witnesses for both.
+At `e=50`, proof search is harder but completes and yields independently
+verified DRAT certificates.  Interior short-timeout samples remain UNKNOWN.
+
+**CONJECTURED (structural direction).** Left permutivity makes the initial
+word \(x_{-1}^0,\ldots,x_{-T}^0\) a deterministic Boolean image of the
+centre and right temporal columns.  The bounded question can therefore be
+viewed as avoidance of a terminal zero run in this reconstructed word,
+coupled to right-extendability of the temporal columns.  A finite-state or
+recursive description of those two coupled constraints would be more
+mathematically informative than further quadratic-cone brute force.
+
+The completion lemma in `right_half_completion.md` gives a better
+parameterization: prescribe the initial right half, evolve it with the centre
+as boundary, and reconstruct left.  In that parameterization existence is
+automatic.  No fixed finite-state quotient of the resulting completion map
+has been proved.

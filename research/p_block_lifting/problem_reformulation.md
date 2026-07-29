@@ -97,3 +97,59 @@ unbounded assertion that an eventually-zero left tail is impossible.
 The central open task is to identify a boundary-sensitive invariant that
 survives the branching reconstruction to the left and converts one periodic
 column into a forbidden width-two periodic trace.
+
+## Current bounded frontier
+
+**PROVED (exact finite CNFs).** At inclusive horizon \(T=200\), both phase
+conventions are UNSAT at entry distance \(e=50\).  CaDiCaL 3.0.0 emitted
+DRAT proofs for the six-prime-implicate encoding, and `drat-trim`
+independently verified both.
+
+**OBSERVED.** At the same horizon, short runs at
+\(e=75,100,125,150,175,190\) remain UNKNOWN where sampled.  Both phases are
+SAT at \(e=200\); their saved assignments pass every CNF clause and an
+independent literal Rule 30 replay.  Monotonicity therefore gives only
+
+\[
+  e_{\min}(200)\in[51,200].
+\]
+
+The interval is deliberately not narrowed through UNKNOWN points.
+
+**OBSERVED (lower-depth pattern).** Exact minimum SAT entries are
+
+\[
+\begin{array}{c|rrrr}
+T&20&40&60&80\\ \hline
+01&16&35&52&71\\
+10&16&33&52&67
+\end{array}
+\]
+
+The corresponding maximum permitted zero-interval lengths
+\(T-e_{\min}+1\) are \(5,6,9,10\) for `01` and \(5,8,9,14\) for `10`.
+This suggests studying the reconstructed far-left boundary word as the
+structural object.  It is not evidence for a limiting slope or an infinite
+tail theorem.
+
+## Completion-map reformulation
+
+**PROVED.** Fix any centre word \(c_t\) and any initial right half.  Evolving
+the right half with \(c\) as boundary and then applying the left inverse
+recursively produces a unique genuine bi-infinite Rule 30 orbit.  Therefore
+the alternating-centre problem can be reformulated as the image problem for
+the completion map
+
+\[
+\Phi_c:\{0,1\}^{\mathbb N_{\ge1}}\to\{0,1\}^{\mathbb N_{\ge1}}.
+\]
+
+The original eventual-zero question asks whether an alternating \(c\) can
+make \(\Phi_c(u)\) eventually zero for some right half \(u\).
+
+**CONJECTURED/OPEN.** The image of \(\Phi_c\) might have a uniform zero-run
+bound or a finite-state forbidden-factor description.
+
+**PROVED obstruction.** Any such maximum is at least 17: an exact completed
+phase-`10` configuration contains a flanked \(0^{17}\) factor.  This does not
+show that zero runs are unbounded and does not settle eventual zero tails.

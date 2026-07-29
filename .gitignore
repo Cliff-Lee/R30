@@ -66,3 +66,7 @@ lean/.lake/
 lean/lake-manifest.json
 
 .venv/
+
+# Large local DRAT certificates
+research/p_block_lifting/certs/tail-01-T200-e050.drat
+research/p_block_lifting/certs/tail-10-T200-e050.drat
