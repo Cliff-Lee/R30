@@ -1,0 +1,286 @@
+{
+  "boundary_condition": "periodic spatial boundary",
+  "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+  "command": "python3 research/width2_lifting/scripts/periodic_ring_analysis.py --max-ring 12 --json research/width2_lifting/data/periodic-ring-summary.json --csv research/width2_lifting/data/periodic-ring-mappings.csv --source-commit 4ded0f919d39a7af24af45878da2407e02e5cad5",
+  "content_sha256_without_hash_field": "fac34dc3a94014eebbc6114248c53a01fb56c4feefb69328de82bcd85255cf5d",
+  "independent_local_rules": [
+    "literal set of four output-one neighbourhoods",
+    "left XOR (centre OR right)"
+  ],
+  "independent_validation": [
+    "all eight truth-table rows and unique left inverse",
+    "literal and Boolean ring enumerations agree exactly",
+    "known four-row cycle checked transition by transition",
+    "periodic full-line lift checked over six spatial copies",
+    "least periods computed over divisors of each orbit period"
+  ],
+  "initial_states_enumerated": 8190,
+  "known_cycle_line_lift_checks": 172,
+  "known_cycle_phases": [
+    {
+      "centre_period": 2,
+      "centre_trace": "1010",
+      "left_pair_period": 4,
+      "left_period": 4,
+      "left_trace": "1110",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 0,
+      "right_pair_period": 4,
+      "right_period": 4,
+      "right_trace": "1001",
+      "ring_size": 7
+    },
+    {
+      "centre_period": 4,
+      "centre_trace": "1001",
+      "left_pair_period": 4,
+      "left_period": 2,
+      "left_trace": "1010",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 1,
+      "right_pair_period": 4,
+      "right_period": 4,
+      "right_trace": "1000",
+      "ring_size": 7
+    },
+    {
+      "centre_period": 4,
+      "centre_trace": "1000",
+      "left_pair_period": 4,
+      "left_period": 4,
+      "left_trace": "1001",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 2,
+      "right_pair_period": 4,
+      "right_period": 4,
+      "right_trace": "1000",
+      "ring_size": 7
+    },
+    {
+      "centre_period": 4,
+      "centre_trace": "1000",
+      "left_pair_period": 4,
+      "left_period": 4,
+      "left_trace": "1000",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 3,
+      "right_pair_period": 4,
+      "right_period": 4,
+      "right_trace": "1001",
+      "ring_size": 7
+    },
+    {
+      "centre_period": 4,
+      "centre_trace": "1001",
+      "left_pair_period": 4,
+      "left_period": 4,
+      "left_trace": "1000",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 4,
+      "right_pair_period": 4,
+      "right_period": 4,
+      "right_trace": "0011",
+      "ring_size": 7
+    },
+    {
+      "centre_period": 4,
+      "centre_trace": "0011",
+      "left_pair_period": 4,
+      "left_period": 4,
+      "left_trace": "1001",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 5,
+      "right_pair_period": 4,
+      "right_period": 4,
+      "right_trace": "1110",
+      "ring_size": 7
+    },
+    {
+      "centre_period": 4,
+      "centre_trace": "1110",
+      "left_pair_period": 4,
+      "left_period": 4,
+      "left_trace": "0011",
+      "orbit_period": 4,
+      "representative_cycle": "1111101->0000001->1000011->0100110",
+      "representative_phase": 6,
+      "right_pair_period": 4,
+      "right_period": 2,
+      "right_trace": "1010",
+      "ring_size": 7
+    }
+  ],
+  "known_cycle_words": [
+    "1111101",
+    "0000001",
+    "1000011",
+    "0100110"
+  ],
+  "local_rule_truth_table_checks": 8,
+  "mapping_rows": 30,
+  "minimum_left_same_period_obstruction": {
+    "centre_period": 2,
+    "centre_trace": "0101",
+    "left_pair_period": 4,
+    "left_period": 4,
+    "left_trace": "1101",
+    "orbit_period": 4,
+    "phase_cycle_count": 7,
+    "representative_cycle": "1000000->1100001->0010011->1111110",
+    "representative_phase": 1,
+    "right_pair_period": 4,
+    "right_period": 4,
+    "right_trace": "0011",
+    "ring_size": 7
+  },
+  "minimum_right_same_period_obstruction": {
+    "centre_period": 2,
+    "centre_trace": "0101",
+    "left_pair_period": 4,
+    "left_period": 4,
+    "left_trace": "1101",
+    "orbit_period": 4,
+    "phase_cycle_count": 7,
+    "representative_cycle": "1000000->1100001->0010011->1111110",
+    "representative_phase": 1,
+    "right_pair_period": 4,
+    "right_period": 4,
+    "right_trace": "0011",
+    "ring_size": 7
+  },
+  "model": "spatially periodic Rule 30 rings",
+  "period_mapping_tuples": [
+    [
+      2,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    [
+      4,
+      2,
+      4,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      2,
+      4,
+      4
+    ],
+    [
+      4,
+      4,
+      4,
+      4,
+      4
+    ],
+    [
+      5,
+      5,
+      5,
+      5,
+      5
+    ],
+    [
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    [
+      15,
+      15,
+      15,
+      15,
+      15
+    ],
+    [
+      17,
+      17,
+      17,
+      17,
+      17
+    ],
+    [
+      40,
+      40,
+      40,
+      40,
+      40
+    ],
+    [
+      63,
+      63,
+      63,
+      63,
+      63
+    ],
+    [
+      72,
+      72,
+      72,
+      72,
+      72
+    ],
+    [
+      102,
+      102,
+      102,
+      102,
+      102
+    ],
+    [
+      154,
+      154,
+      154,
+      154,
+      154
+    ],
+    [
+      171,
+      171,
+      171,
+      171,
+      171
+    ]
+  ],
+  "python": "3.12.3",
+  "random_seed": null,
+  "ring_sizes": [
+    1,
+    12
+  ],
+  "source_commit": "4ded0f919d39a7af24af45878da2407e02e5cad5",
+  "temporal_cycles_by_ring": {
+    "1": 1,
+    "10": 6,
+    "11": 13,
+    "12": 12,
+    "2": 3,
+    "3": 1,
+    "4": 4,
+    "5": 2,
+    "6": 3,
+    "7": 9,
+    "8": 5,
+    "9": 3
+  }
+}
