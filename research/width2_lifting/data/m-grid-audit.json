@@ -1,0 +1,799 @@
+{
+  "claim_status": "OBSERVED_AND_PROVED_BOUNDED_COMPONENTS",
+  "command": "python3 research/width2_lifting/scripts/audit_m_grid.py --periods 1-4 --maximum-width 6 --table results/exact_transitions.csv --manifest results/certificate_manifest.csv --source-commit ee4631d --json research/width2_lifting/data/m-grid-audit.json --csv research/width2_lifting/data/m-grid-audit-small.csv",
+  "content_sha256_without_hash_field": "3926eabfce48c25eff213b943798eea5203b2b03348ed736d6aeb5c96f7a1aed",
+  "existing_grid_analysis": {
+    "claim_status": "OBSERVED_REANALYSIS_OF_EXISTING_CERTIFIED_TABLE",
+    "manifest": {
+      "certificate_status_counts": {
+        "certificate-verified": 240
+      },
+      "limitation": "The commit-sized manifest is present, but the ignored raw certificate corpus is not in this checkout; its 240 checks were not rerun in this campaign.",
+      "path": "results/certificate_manifest.csv",
+      "referenced_artifacts": 720,
+      "referenced_artifacts_present_locally": 0,
+      "rows": 240,
+      "sha256": "af7680707a3948a2ce17df0a8ea61cb942c2f46db1a326d3b5281ea6b5552cd8"
+    },
+    "out_of_sample_test": {
+      "claim_status": "OBSERVED",
+      "method": "For each p, fit the smallest c in M<=2W+c on W=1..10 and test unchanged on W=11..20.",
+      "total_failures": 0
+    },
+    "per_period": {
+      "1": {
+        "affine_in_W_on_full_range": true,
+        "first_difference_counts": {
+          "1": 19
+        },
+        "maximum_increment": 1,
+        "minimum_increment": 1,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": -1,
+        "training_c_widths_1_through_10": -1
+      },
+      "10": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 9,
+          "1": 3,
+          "2": 1,
+          "3": 3,
+          "4": 2,
+          "6": 1
+        },
+        "maximum_increment": 6,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 0,
+        "training_c_widths_1_through_10": 0
+      },
+      "11": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 9,
+          "1": 3,
+          "2": 3,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          "6": 1
+        },
+        "maximum_increment": 6,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": -2,
+        "training_c_widths_1_through_10": -2
+      },
+      "12": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 9,
+          "1": 3,
+          "2": 3,
+          "3": 2,
+          "4": 1,
+          "7": 1
+        },
+        "maximum_increment": 7,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 1,
+        "training_c_widths_1_through_10": 1
+      },
+      "2": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 11,
+          "1": 1,
+          "10": 1,
+          "2": 3,
+          "3": 1,
+          "4": 1,
+          "5": 1
+        },
+        "maximum_increment": 10,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 2,
+        "training_c_widths_1_through_10": 2
+      },
+      "3": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 10,
+          "1": 2,
+          "2": 1,
+          "3": 1,
+          "4": 5
+        },
+        "maximum_increment": 4,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 0,
+        "training_c_widths_1_through_10": 0
+      },
+      "4": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 7,
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 1,
+          "6": 1
+        },
+        "maximum_increment": 6,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 0,
+        "training_c_widths_1_through_10": 0
+      },
+      "5": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 11,
+          "1": 2,
+          "2": 4,
+          "3": 1,
+          "7": 1
+        },
+        "maximum_increment": 7,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 3,
+        "training_c_widths_1_through_10": 3
+      },
+      "6": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 9,
+          "1": 2,
+          "2": 4,
+          "3": 1,
+          "4": 2,
+          "7": 1
+        },
+        "maximum_increment": 7,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 1,
+        "training_c_widths_1_through_10": 1
+      },
+      "7": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 12,
+          "1": 2,
+          "2": 1,
+          "3": 1,
+          "4": 2,
+          "5": 1
+        },
+        "maximum_increment": 5,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 1,
+        "training_c_widths_1_through_10": 1
+      },
+      "8": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 12,
+          "1": 1,
+          "2": 1,
+          "4": 2,
+          "5": 3
+        },
+        "maximum_increment": 5,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 1,
+        "training_c_widths_1_through_10": 1
+      },
+      "9": {
+        "affine_in_W_on_full_range": false,
+        "first_difference_counts": {
+          "0": 8,
+          "1": 7,
+          "4": 3,
+          "7": 1
+        },
+        "maximum_increment": 7,
+        "minimum_increment": 0,
+        "out_of_sample_failures": [],
+        "out_of_sample_widths": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20
+        ],
+        "tight_c_for_2W_plus_c_all_widths": 1,
+        "training_c_widths_1_through_10": 1
+      }
+    },
+    "table": {
+      "W_range": [
+        1,
+        20
+      ],
+      "certificate_status_counts": {
+        "certificate-verified": 240
+      },
+      "complete_rows": 240,
+      "p_range": [
+        1,
+        12
+      ],
+      "path": "results/exact_transitions.csv",
+      "rows": 240,
+      "sha256": "fc181c3d70193d927b8d103ca496ef4a8e231b5b17a3ee30d81ead3c8e4679f3"
+    },
+    "tested_uniform_bound": {
+      "claim_status": "OBSERVED_ON_P_1_12_W_1_20",
+      "maximum_M_minus_2W": 3,
+      "statement": "M(p,W) <= 2W+3",
+      "tight_cases": [
+        {
+          "M": 5,
+          "W": 1,
+          "p": 5
+        }
+      ]
+    }
+  },
+  "formula_discipline": {
+    "claim_status": "UNKNOWN_GENERAL_THEOREM",
+    "statement": "The certified finite table and its clean held-out test support M(p,W)<=2W+3 on the tested domain only. They do not prove any formula for arbitrary p or W."
+  },
+  "horizon_convention": "M is the largest inclusive H for which x_0(s)=x_0(s+p) holds for every s=0,...,H",
+  "independent_recomputation": {
+    "W_range": [
+      1,
+      6
+    ],
+    "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+    "implementation": "standalone literal eight-row Rule 30 simulator; every nonzero initial word in [-W,W] enumerated",
+    "mismatches_with_existing_table": [],
+    "p_values": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "rows": 24
+  },
+  "independent_validation": "unit tests compare literal evolution with the repository reference simulator and check known exact small values",
+  "model": "nonzero configurations supported in the symmetric interval [-W,W] on the bi-infinite zero background",
+  "python": "3.12.3",
+  "random_seed": null,
+  "small_grid_rows": [
+    {
+      "W": 1,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 19,
+      "exact_first_unsat_horizon": 2,
+      "exact_maximum_agreement_horizon": 1,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -1,
+        1
+      ],
+      "nonzero_configurations_enumerated": 7,
+      "p": 1,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 2,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 22,
+      "exact_first_unsat_horizon": 3,
+      "exact_maximum_agreement_horizon": 2,
+      "extremizer_count": 4,
+      "lexicographically_first_extremizer": [
+        -2,
+        0
+      ],
+      "nonzero_configurations_enumerated": 31,
+      "p": 1,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 3,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 25,
+      "exact_first_unsat_horizon": 4,
+      "exact_maximum_agreement_horizon": 3,
+      "extremizer_count": 7,
+      "lexicographically_first_extremizer": [
+        -3,
+        -2,
+        2
+      ],
+      "nonzero_configurations_enumerated": 127,
+      "p": 1,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 4,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 28,
+      "exact_first_unsat_horizon": 5,
+      "exact_maximum_agreement_horizon": 4,
+      "extremizer_count": 16,
+      "lexicographically_first_extremizer": [
+        -4,
+        -2,
+        0
+      ],
+      "nonzero_configurations_enumerated": 511,
+      "p": 1,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 5,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 31,
+      "exact_first_unsat_horizon": 6,
+      "exact_maximum_agreement_horizon": 5,
+      "extremizer_count": 31,
+      "lexicographically_first_extremizer": [
+        -5,
+        -4,
+        4
+      ],
+      "nonzero_configurations_enumerated": 2047,
+      "p": 1,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 6,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 34,
+      "exact_first_unsat_horizon": 7,
+      "exact_maximum_agreement_horizon": 6,
+      "extremizer_count": 64,
+      "lexicographically_first_extremizer": [
+        -6,
+        -4,
+        -2,
+        0
+      ],
+      "nonzero_configurations_enumerated": 8191,
+      "p": 1,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 1,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 19,
+      "exact_first_unsat_horizon": 5,
+      "exact_maximum_agreement_horizon": 4,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -1
+      ],
+      "nonzero_configurations_enumerated": 7,
+      "p": 2,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 2,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 22,
+      "exact_first_unsat_horizon": 5,
+      "exact_maximum_agreement_horizon": 4,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -1
+      ],
+      "nonzero_configurations_enumerated": 31,
+      "p": 2,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 3,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 25,
+      "exact_first_unsat_horizon": 5,
+      "exact_maximum_agreement_horizon": 4,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -1
+      ],
+      "nonzero_configurations_enumerated": 127,
+      "p": 2,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 4,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 28,
+      "exact_first_unsat_horizon": 5,
+      "exact_maximum_agreement_horizon": 4,
+      "extremizer_count": 2,
+      "lexicographically_first_extremizer": [
+        -1
+      ],
+      "nonzero_configurations_enumerated": 511,
+      "p": 2,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 5,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 31,
+      "exact_first_unsat_horizon": 7,
+      "exact_maximum_agreement_horizon": 6,
+      "extremizer_count": 7,
+      "lexicographically_first_extremizer": [
+        -5,
+        -3,
+        -2,
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero_configurations_enumerated": 2047,
+      "p": 2,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 6,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 34,
+      "exact_first_unsat_horizon": 8,
+      "exact_maximum_agreement_horizon": 7,
+      "extremizer_count": 11,
+      "lexicographically_first_extremizer": [
+        -6,
+        -3,
+        -2,
+        1,
+        4,
+        5,
+        6
+      ],
+      "nonzero_configurations_enumerated": 8191,
+      "p": 2,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 1,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 19,
+      "exact_first_unsat_horizon": 2,
+      "exact_maximum_agreement_horizon": 1,
+      "extremizer_count": 3,
+      "lexicographically_first_extremizer": [
+        -1,
+        0
+      ],
+      "nonzero_configurations_enumerated": 7,
+      "p": 3,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 2,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 22,
+      "exact_first_unsat_horizon": 3,
+      "exact_maximum_agreement_horizon": 2,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -1,
+        2
+      ],
+      "nonzero_configurations_enumerated": 31,
+      "p": 3,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 3,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 25,
+      "exact_first_unsat_horizon": 7,
+      "exact_maximum_agreement_horizon": 6,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -2,
+        1,
+        2,
+        3
+      ],
+      "nonzero_configurations_enumerated": 127,
+      "p": 3,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 4,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 28,
+      "exact_first_unsat_horizon": 7,
+      "exact_maximum_agreement_horizon": 6,
+      "extremizer_count": 2,
+      "lexicographically_first_extremizer": [
+        -2,
+        1,
+        2,
+        3
+      ],
+      "nonzero_configurations_enumerated": 511,
+      "p": 3,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 5,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 31,
+      "exact_first_unsat_horizon": 7,
+      "exact_maximum_agreement_horizon": 6,
+      "extremizer_count": 8,
+      "lexicographically_first_extremizer": [
+        -5,
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "nonzero_configurations_enumerated": 2047,
+      "p": 3,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 6,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 34,
+      "exact_first_unsat_horizon": 11,
+      "exact_maximum_agreement_horizon": 10,
+      "extremizer_count": 6,
+      "lexicographically_first_extremizer": [
+        -6,
+        -1,
+        2
+      ],
+      "nonzero_configurations_enumerated": 8191,
+      "p": 3,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 1,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 19,
+      "exact_first_unsat_horizon": 3,
+      "exact_maximum_agreement_horizon": 2,
+      "extremizer_count": 3,
+      "lexicographically_first_extremizer": [
+        -1
+      ],
+      "nonzero_configurations_enumerated": 7,
+      "p": 4,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 2,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 22,
+      "exact_first_unsat_horizon": 3,
+      "exact_maximum_agreement_horizon": 2,
+      "extremizer_count": 4,
+      "lexicographically_first_extremizer": [
+        -1
+      ],
+      "nonzero_configurations_enumerated": 31,
+      "p": 4,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 3,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 25,
+      "exact_first_unsat_horizon": 4,
+      "exact_maximum_agreement_horizon": 3,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        0,
+        3
+      ],
+      "nonzero_configurations_enumerated": 127,
+      "p": 4,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 4,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 28,
+      "exact_first_unsat_horizon": 7,
+      "exact_maximum_agreement_horizon": 6,
+      "extremizer_count": 2,
+      "lexicographically_first_extremizer": [
+        -4,
+        3
+      ],
+      "nonzero_configurations_enumerated": 511,
+      "p": 4,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 5,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 31,
+      "exact_first_unsat_horizon": 9,
+      "exact_maximum_agreement_horizon": 8,
+      "extremizer_count": 2,
+      "lexicographically_first_extremizer": [
+        -5,
+        -4,
+        -3,
+        -2,
+        4
+      ],
+      "nonzero_configurations_enumerated": 2047,
+      "p": 4,
+      "unresolved_configurations": 0
+    },
+    {
+      "W": 6,
+      "claim_status": "PROVED_BOUNDED_EXHAUSTIVE",
+      "disagreement_search_limit": 34,
+      "exact_first_unsat_horizon": 10,
+      "exact_maximum_agreement_horizon": 9,
+      "extremizer_count": 1,
+      "lexicographically_first_extremizer": [
+        -6,
+        -4,
+        -2,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "nonzero_configurations_enumerated": 8191,
+      "p": 4,
+      "unresolved_configurations": 0
+    }
+  ],
+  "source_commit": "ee4631d"
+}

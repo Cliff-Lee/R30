@@ -1,0 +1,2365 @@
+{
+  "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+  "command": "python3 research/width2_lifting/scripts/compatibility_prefix_counts.py --periods 2-4 --maximum-length 8 --fixed-radius 3 --ring-size 7 --source-commit 51d130a --json research/width2_lifting/data/compatibility-prefix-counts.json --csv research/width2_lifting/data/compatibility-prefix-counts.csv",
+  "content_sha256_without_hash_field": "a8647ab500eb7ab797faa3903a73fb39024c555948c72eba942d3e745ceb88ea",
+  "independent_validation": "literal Rule 30 line and ring implementations; tests compare line evolution against the repository reference simulator and cross-check selected counts by direct enumeration",
+  "model_comparison": {
+    "fixed_support_radius": "initial support contained in [-3,3]",
+    "full_cone_finite_support": "all assignments in the exact dependency interval; by the light-cone truncation lemma this is also the arbitrary full-shift finite-prefix language",
+    "left_zero_tail_at_origin": "initial sites i<0 fixed zero; right dependency cells free",
+    "right_zero_tail_at_origin": "initial sites i>0 fixed zero; left dependency cells free",
+    "ring_size_7": "periodic spatial boundary"
+  },
+  "parameter_ranges": {
+    "exact_centre_periods": [
+      2,
+      3,
+      4
+    ],
+    "fixed_support_radius": 3,
+    "pair_sides": [
+      "left",
+      "right"
+    ],
+    "prefix_length": [
+      4,
+      8
+    ],
+    "ring_size": 7
+  },
+  "python": "3.12.3",
+  "random_seed": null,
+  "row_counts_by_category": {
+    "fixed_support_radius": 34,
+    "full_cone_finite_support": 80,
+    "left_zero_tail_at_origin": 4,
+    "right_zero_tail_at_origin": 80,
+    "ring_size_7": 60
+  },
+  "rows": [
+    {
+      "N": 3,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 3,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 5,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 5,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 5,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 5,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "fixed_support_radius",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 16,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 4,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 16,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 22,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 4,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 22,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0001",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 18,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0010",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0011",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 18,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0100",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0110",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0111",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 16,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1000",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1001",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1011",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 12,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1100",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 4,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1110",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 5,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 7,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 12,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 5,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 6,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 12,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 13,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 11,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 7,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 11,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 12,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 7,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 11,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 7,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 8,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 13,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0001",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 11,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0010",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 10,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0011",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 14,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0100",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 13,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0110",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 11,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0111",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 13,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1000",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 11,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1001",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 13,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1011",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 12,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1100",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 12,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 9,
+      "category": "full_cone_finite_support",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1110",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "left_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "left_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "left_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "left_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0001",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0010",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0011",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0100",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0110",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0111",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1000",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1001",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1011",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1100",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1110",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "010",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0001",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0010",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0011",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0100",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0110",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0111",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1000",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1001",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1011",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1100",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "right_zero_tail_at_origin",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1110",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 5,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 4
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 5
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0001",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0010",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0011",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0100",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0110",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0111",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1000",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1001",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1011",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1100",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1110",
+      "p": 4,
+      "pair_side": "left",
+      "prefix_length": 8
+    },
+    {
+      "N": 5,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "01",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 5,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 4
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 5
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "10",
+      "p": 2,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "001",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "011",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "100",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "101",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 6
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 7
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "110",
+      "p": 3,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0001",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0010",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0011",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0100",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 4,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0110",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "0111",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 2,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1000",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1001",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1011",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 3,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1100",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1101",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    },
+    {
+      "N": 1,
+      "category": "ring_size_7",
+      "claim_status": "OBSERVED_EXHAUSTIVE_FINITE_ENUMERATION",
+      "exact_centre_word": "1110",
+      "p": 4,
+      "pair_side": "right",
+      "prefix_length": 8
+    }
+  ],
+  "scope_warning": "These are finite-prefix counts N_A,side(n), not counts of infinite traces and not evidence that one configuration continues for all n.",
+  "source_commit": "51d130a"
+}

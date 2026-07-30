@@ -1,0 +1,80 @@
+{
+  "artifacts": {
+    "cnf": {
+      "bytes": 140217,
+      "path": "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.cnf",
+      "sha256": "2301fcfc9727dc1569011920c9683d6dde8bbddfbca59acbc768dcf71084a384"
+    },
+    "core": {
+      "bytes": 22143,
+      "path": "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.core.cnf",
+      "sha256": "3ba0f277ed2f4d29b145f38894a3352059c533b4feadd8cf65df28b1a4a385d7"
+    },
+    "log": {
+      "bytes": 6873,
+      "path": "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.log",
+      "sha256": "6472fa0987bf059025f7afb4e39516d7f851e169e43b98b3b6cf009795a35b27"
+    },
+    "proof": {
+      "bytes": 1287391,
+      "path": "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.drat",
+      "sha256": "4c79e2a954af56fd07d902acb13d96e1070a22927737cfa3b753a0c161619235"
+    }
+  },
+  "boundary_condition": "initial support is contained in [-L,R], with exact zero background",
+  "checker": {
+    "command": [
+      "/home/cliff/opt/src/drat-trim/drat-trim",
+      "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.cnf",
+      "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.drat",
+      "-c",
+      "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.core.cnf"
+    ],
+    "name": "drat-trim",
+    "path": "/home/cliff/opt/src/drat-trim/drat-trim",
+    "reported_verified": true,
+    "returncode": 0,
+    "runtime_seconds": 0.06491,
+    "sha256": "92f0aa9575ed519d66a99b8b1b3dde6ece4618ae4c202a3a4b200265dda0aa7a"
+  },
+  "claim_status": "PROVED_BOUNDED_UNSAT",
+  "encoding": "eight forbidden truth-table rows per Rule 30 transition, equality clauses for the centre, and XOR witnesses for failure of each tested pair period",
+  "independent_validation": "The encoding is exhaustively compared with a literal simulator on all small configurations in test_finite_support_search.py; drat-trim independently checked this saved CNF and DRAT proof.",
+  "model": "finite-support configuration on the bi-infinite zero background",
+  "python": "3.12.3",
+  "query": {
+    "L": 4,
+    "R": 0,
+    "centre_mode": "exact",
+    "clauses": 7492,
+    "excluded_pair_periods": [
+      1,
+      6
+    ],
+    "inclusive_horizon": 26,
+    "p": 6,
+    "pair_side": "right",
+    "transient": 2,
+    "variables": 1164
+  },
+  "scope_warning": "This proves only the stated finite CNF UNSAT; it is not an infinite lifting theorem or a finite-support counterexample result.",
+  "solver": {
+    "command": [
+      "/home/cliff/opt/src/cadical-3.0.0/build/cadical",
+      "--seed=30",
+      "--checkproof=3",
+      "--no-binary",
+      "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.cnf",
+      "research/width2_lifting/certificates/p06-L04-R00-T02-H026-exact-right-q06.drat"
+    ],
+    "name": "CaDiCaL",
+    "path": "/home/cliff/opt/src/cadical-3.0.0/build/cadical",
+    "reported_unsat": true,
+    "returncode": 20,
+    "runtime_seconds": 0.022147,
+    "seed": 30,
+    "sha256": "fc329b0cb2d07e4789d02c82e721d5a6cdb334508e3ec553a8ea4c777b2a3b0d",
+    "version": "3.0.0"
+  },
+  "source_commit": "5ce0ec2"
+}

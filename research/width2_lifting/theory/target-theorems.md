@@ -121,6 +121,17 @@ inverse.
 **Missing implication:** `UNKNOWN.` A bounded state that simultaneously
 certifies the genuine initial row and both eventual-zero spatial tails.
 
+**New obstruction:** `PROVED.` Every finite full-shift trace prefix has a
+finite-support realization by light-cone truncation. Therefore a state based
+only on a bounded temporal prefix cannot certify that all heights come from
+the same finite-support row.
+
+**Smallest local graph:** `PROVED.` The \(2p\)-state graph
+\((t\bmod p,b_t)\) exactly represents the existence of the next right input
+for the column-one update. For every nonzero centre word it has recurrent
+internal branching and supports non-eventually-periodic paths. It is not
+Target C.
+
 **Known counterexamples under weakened hypotheses:** `REFUTED.` A state
 containing only phase modulo \(p\) and a bounded temporal suffix cannot be
 assumed sufficient; prior alternating-centre reconstruction has triangular
@@ -164,6 +175,11 @@ general upper bound such as \(M(p,W)\le C_pW+D_p\).
 fixed support width, arbitrarily long finite prefixes do not by compactness
 yield a finite-support infinite witness; support may escape to infinity.
 Spatial rings always have periodic orbits and are a different model.
+
+`PROVED.` More strongly, every finite prefix of the period-seven obstruction
+is realized by a finite-support truncation whose support radius grows with the
+horizon. Hence any proof of Target D must use its fixed \(W\), not merely the
+existence of two zero tails.
 
 **Period-seven relevance:** `PROVED.` None directly: rings are not included
 in \(M(p,W)\).
@@ -227,4 +243,3 @@ currently established.
 `UNKNOWN.` The best candidate proof mechanism is a zero-tail boundary lemma
 showing that persistent neighbour ambiguity forces a spatially periodic or
 non-eventually-zero tail.
-
