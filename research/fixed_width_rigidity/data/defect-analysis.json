@@ -1,0 +1,3229 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-07-30T06:21:08Z",
+  "python_version": "3.12.3",
+  "source_script": "research/fixed_width_rigidity/scripts/defect_analysis.py",
+  "source_script_sha256": "0e313acd20f2fda25f1212bac204f35e6bf91870561f9715d54213dae43dab49",
+  "core_script_sha256": "43a299f7860c36fc6c3c3f21e011138f9049462bad4304268aa99789e4f8b30f",
+  "command": "/usr/bin/python3 research/fixed_width_rigidity/scripts/defect_analysis.py",
+  "local_transitions": {
+    "all_64_transitions": [
+      {
+        "input": [
+          "00",
+          "00",
+          "00"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "00",
+          "00",
+          "01"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "00",
+          "10"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "00",
+          "11"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "00",
+          "01",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "01",
+          "01"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "01",
+          "10"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "01",
+          "11"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "01"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "10"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "11"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "11",
+          "00"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "00",
+          "11",
+          "01"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "11",
+          "10"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "11",
+          "11"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "01",
+          "00",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "00",
+          "01"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "00",
+          "10"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "00",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "01",
+          "00"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "01",
+          "01"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "01",
+          "10"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "01",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "10",
+          "00"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "10",
+          "01"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "10",
+          "10"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "10",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "11",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "11",
+          "01"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "11",
+          "10"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "11",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "00",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "00",
+          "01"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "00",
+          "10"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "00",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "01",
+          "00"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "01",
+          "01"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "01",
+          "10"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "01",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "10",
+          "00"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "10",
+          "01"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "10",
+          "10"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          -1,
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "10",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "11",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "11",
+          "01"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "11",
+          "10"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "11",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "00",
+          "00"
+        ],
+        "output": "11",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "11",
+          "00",
+          "01"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "00",
+          "10"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "00",
+          "11"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "01"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "10"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "11"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "01"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "10"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "11"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "11",
+          "00"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      },
+      {
+        "input": [
+          "11",
+          "11",
+          "01"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "11",
+          "10"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "11",
+          "11"
+        ],
+        "output": "00",
+        "output_is_defect": false,
+        "defect_parent_offsets": []
+      }
+    ],
+    "defect_output_count": 32,
+    "defect_output_without_any_defect_parent": 0,
+    "positive_side_forced_charge_count": 16,
+    "negative_side_forced_charge_count": 12,
+    "positive_side_forced_charge_transitions": [
+      {
+        "input": [
+          "00",
+          "01",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "00",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "00",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "01",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "10",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "11",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "01",
+          "11",
+          "11"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "00",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "00",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "01",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "10",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1,
+          0
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "11",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "10",
+          "11",
+          "11"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          -1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      }
+    ],
+    "negative_side_forced_charge_transitions": [
+      {
+        "input": [
+          "00",
+          "00",
+          "01"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "00",
+          "10"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "01",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "01",
+          "01"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "00",
+          "10",
+          "10"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "00",
+          "01"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "00",
+          "10"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "00"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "01",
+          "01"
+        ],
+        "output": "10",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "00"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0
+        ]
+      },
+      {
+        "input": [
+          "11",
+          "10",
+          "10"
+        ],
+        "output": "01",
+        "output_is_defect": true,
+        "defect_parent_offsets": [
+          0,
+          1
+        ]
+      }
+    ]
+  },
+  "global_tests": {
+    "claim_status": "PROVED_BOUNDED",
+    "domain": {
+      "p": [
+        1,
+        6
+      ],
+      "W": [
+        1,
+        8
+      ]
+    },
+    "records": [
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 1,
+        "rows_checked": 7,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 0,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 7
+        },
+        "argmax_cost": {
+          "word_integer": 1,
+          "word_left_to_right": "100",
+          "ones": [
+            -1
+          ],
+          "weight": 1,
+          "actual_radius": 1,
+          "first_failure": 0,
+          "path": [
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 1,
+        "rows_checked": 7,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "1": 1,
+          "0": 6
+        },
+        "argmax_cost": {
+          "word_integer": 1,
+          "word_left_to_right": "100",
+          "ones": [
+            -1
+          ],
+          "weight": 1,
+          "actual_radius": 1,
+          "first_failure": 5,
+          "path": [
+            -3,
+            -4,
+            -3,
+            -2,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 1,
+        "rows_checked": 7,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 6,
+          "1": 1
+        },
+        "argmax_cost": {
+          "word_integer": 3,
+          "word_left_to_right": "110",
+          "ones": [
+            -1,
+            0
+          ],
+          "weight": 2,
+          "actual_radius": 1,
+          "first_failure": 2,
+          "path": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 1,
+        "rows_checked": 7,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 0,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 7
+        },
+        "argmax_cost": {
+          "word_integer": 1,
+          "word_left_to_right": "100",
+          "ones": [
+            -1
+          ],
+          "weight": 1,
+          "actual_radius": 1,
+          "first_failure": 3,
+          "path": [
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 1,
+        "rows_checked": 7,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 6,
+          "1": 1
+        },
+        "argmax_cost": {
+          "word_integer": 3,
+          "word_left_to_right": "110",
+          "ones": [
+            -1,
+            0
+          ],
+          "weight": 2,
+          "actual_radius": 1,
+          "first_failure": 6,
+          "path": [
+            5,
+            5,
+            4,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 1,
+        "rows_checked": 7,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 5,
+          "1": 2
+        },
+        "argmax_cost": {
+          "word_integer": 4,
+          "word_left_to_right": "001",
+          "ones": [
+            1
+          ],
+          "weight": 1,
+          "actual_radius": 1,
+          "first_failure": 2,
+          "path": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 2,
+        "rows_checked": 31,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 30,
+          "1": 1
+        },
+        "argmax_cost": {
+          "word_integer": 17,
+          "word_left_to_right": "10001",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 2,
+        "rows_checked": 31,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 30,
+          "1": 1
+        },
+        "argmax_cost": {
+          "word_integer": 2,
+          "word_left_to_right": "01000",
+          "ones": [
+            -1
+          ],
+          "weight": 1,
+          "actual_radius": 1,
+          "first_failure": 5,
+          "path": [
+            -3,
+            -4,
+            -3,
+            -2,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 2,
+        "rows_checked": 31,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 30,
+          "1": 1
+        },
+        "argmax_cost": {
+          "word_integer": 6,
+          "word_left_to_right": "01100",
+          "ones": [
+            -1,
+            0
+          ],
+          "weight": 2,
+          "actual_radius": 1,
+          "first_failure": 2,
+          "path": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 2,
+        "rows_checked": 31,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 0,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 31
+        },
+        "argmax_cost": {
+          "word_integer": 1,
+          "word_left_to_right": "10000",
+          "ones": [
+            -2
+          ],
+          "weight": 1,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 2,
+        "rows_checked": 31,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "2": 1,
+          "0": 29,
+          "1": 1
+        },
+        "argmax_cost": {
+          "word_integer": 1,
+          "word_left_to_right": "10000",
+          "ones": [
+            -2
+          ],
+          "weight": 1,
+          "actual_radius": 2,
+          "first_failure": 5,
+          "path": [
+            2,
+            1,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 2,
+        "rows_checked": 31,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 26,
+          "1": 5
+        },
+        "argmax_cost": {
+          "word_integer": 3,
+          "word_left_to_right": "11000",
+          "ones": [
+            -2,
+            -1
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 3,
+          "path": [
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 3,
+        "rows_checked": 127,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 125,
+          "1": 2
+        },
+        "argmax_cost": {
+          "word_integer": 34,
+          "word_left_to_right": "0100010",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 3,
+        "rows_checked": 127,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 1,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 124,
+          "1": 2,
+          "2": 1
+        },
+        "argmax_cost": {
+          "word_integer": 65,
+          "word_left_to_right": "1000001",
+          "ones": [
+            -3,
+            3
+          ],
+          "weight": 2,
+          "actual_radius": 3,
+          "first_failure": 3,
+          "path": [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 3,
+        "rows_checked": 127,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 117,
+          "1": 9,
+          "2": 1
+        },
+        "argmax_cost": {
+          "word_integer": 114,
+          "word_left_to_right": "0100111",
+          "ones": [
+            -2,
+            1,
+            2,
+            3
+          ],
+          "weight": 4,
+          "actual_radius": 3,
+          "first_failure": 7,
+          "path": [
+            -4,
+            -3,
+            -2,
+            -2,
+            -3,
+            -2,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 3,
+        "rows_checked": 127,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 119,
+          "1": 8
+        },
+        "argmax_cost": {
+          "word_integer": 5,
+          "word_left_to_right": "1010000",
+          "ones": [
+            -3,
+            -1
+          ],
+          "weight": 2,
+          "actual_radius": 3,
+          "first_failure": 2,
+          "path": [
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 3,
+        "rows_checked": 127,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 2,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 120,
+          "2": 3,
+          "1": 4
+        },
+        "argmax_cost": {
+          "word_integer": 2,
+          "word_left_to_right": "0100000",
+          "ones": [
+            -2
+          ],
+          "weight": 1,
+          "actual_radius": 2,
+          "first_failure": 5,
+          "path": [
+            2,
+            1,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 3,
+        "rows_checked": 127,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 1,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 110,
+          "1": 15,
+          "2": 1,
+          "3": 1
+        },
+        "argmax_cost": {
+          "word_integer": 116,
+          "word_left_to_right": "0010111",
+          "ones": [
+            -1,
+            1,
+            2,
+            3
+          ],
+          "weight": 4,
+          "actual_radius": 3,
+          "first_failure": 8,
+          "path": [
+            3,
+            4,
+            3,
+            4,
+            3,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 4,
+        "rows_checked": 511,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 500,
+          "1": 11
+        },
+        "argmax_cost": {
+          "word_integer": 68,
+          "word_left_to_right": "001000100",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 4,
+        "rows_checked": 511,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 2,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 487,
+          "1": 22,
+          "2": 2
+        },
+        "argmax_cost": {
+          "word_integer": 130,
+          "word_left_to_right": "010000010",
+          "ones": [
+            -3,
+            3
+          ],
+          "weight": 2,
+          "actual_radius": 3,
+          "first_failure": 3,
+          "path": [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 4,
+        "rows_checked": 511,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 472,
+          "1": 33,
+          "2": 6
+        },
+        "argmax_cost": {
+          "word_integer": 228,
+          "word_left_to_right": "001001110",
+          "ones": [
+            -2,
+            1,
+            2,
+            3
+          ],
+          "weight": 4,
+          "actual_radius": 3,
+          "first_failure": 7,
+          "path": [
+            -4,
+            -3,
+            -2,
+            -2,
+            -3,
+            -2,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 4,
+        "rows_checked": 511,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 2,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 483,
+          "1": 27,
+          "2": 1
+        },
+        "argmax_cost": {
+          "word_integer": 453,
+          "word_left_to_right": "101000111",
+          "ones": [
+            -4,
+            -2,
+            2,
+            3,
+            4
+          ],
+          "weight": 5,
+          "actual_radius": 4,
+          "first_failure": 6,
+          "path": [
+            2,
+            3,
+            2,
+            3,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 4,
+        "rows_checked": 511,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 6,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 476,
+          "2": 9,
+          "1": 23,
+          "3": 3
+        },
+        "argmax_cost": {
+          "word_integer": 73,
+          "word_left_to_right": "100100100",
+          "ones": [
+            -4,
+            -1,
+            2
+          ],
+          "weight": 3,
+          "actual_radius": 4,
+          "first_failure": 6,
+          "path": [
+            -2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 4,
+        "rows_checked": 511,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 5,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 448,
+          "1": 56,
+          "3": 3,
+          "2": 4
+        },
+        "argmax_cost": {
+          "word_integer": 135,
+          "word_left_to_right": "111000010",
+          "ones": [
+            -4,
+            -3,
+            -2,
+            3
+          ],
+          "weight": 4,
+          "actual_radius": 4,
+          "first_failure": 5,
+          "path": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 5,
+        "rows_checked": 2047,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -4,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 2005,
+          "1": 42
+        },
+        "argmax_cost": {
+          "word_integer": 136,
+          "word_left_to_right": "00010001000",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 5,
+        "rows_checked": 2047,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 13,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 1927,
+          "1": 98,
+          "2": 16,
+          "3": 6
+        },
+        "argmax_cost": {
+          "word_integer": 277,
+          "word_left_to_right": "10101000100",
+          "ones": [
+            -5,
+            -3,
+            -1,
+            3
+          ],
+          "weight": 4,
+          "actual_radius": 5,
+          "first_failure": 7,
+          "path": [
+            2,
+            1,
+            2,
+            2,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 5,
+        "rows_checked": 2047,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 5,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 1883,
+          "1": 136,
+          "2": 26,
+          "3": 2
+        },
+        "argmax_cost": {
+          "word_integer": 515,
+          "word_left_to_right": "11000000010",
+          "ones": [
+            -5,
+            -4,
+            4
+          ],
+          "weight": 3,
+          "actual_radius": 5,
+          "first_failure": 4,
+          "path": [
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 5,
+        "rows_checked": 2047,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 25,
+        "maximum_cost": 5,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 1905,
+          "3": 2,
+          "1": 115,
+          "2": 22,
+          "5": 2,
+          "4": 1
+        },
+        "argmax_cost": {
+          "word_integer": 527,
+          "word_left_to_right": "11110000010",
+          "ones": [
+            -5,
+            -4,
+            -3,
+            -2,
+            4
+          ],
+          "weight": 5,
+          "actual_radius": 5,
+          "first_failure": 9,
+          "path": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 5,
+        "rows_checked": 2047,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 21,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 1846,
+          "1": 155,
+          "2": 39,
+          "3": 7
+        },
+        "argmax_cost": {
+          "word_integer": 146,
+          "word_left_to_right": "01001001000",
+          "ones": [
+            -4,
+            -1,
+            2
+          ],
+          "weight": 3,
+          "actual_radius": 4,
+          "first_failure": 6,
+          "path": [
+            -2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 5,
+        "rows_checked": 2047,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 12,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 1867,
+          "1": 164,
+          "3": 6,
+          "2": 10
+        },
+        "argmax_cost": {
+          "word_integer": 270,
+          "word_left_to_right": "01110000100",
+          "ones": [
+            -4,
+            -3,
+            -2,
+            3
+          ],
+          "weight": 4,
+          "actual_radius": 4,
+          "first_failure": 5,
+          "path": [
+            1,
+            1,
+            2,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 6,
+        "rows_checked": 8191,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -5,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 8020,
+          "1": 171
+        },
+        "argmax_cost": {
+          "word_integer": 272,
+          "word_left_to_right": "0000100010000",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 6,
+        "rows_checked": 8191,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 52,
+        "maximum_cost": 4,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 7704,
+          "1": 396,
+          "2": 51,
+          "3": 38,
+          "4": 2
+        },
+        "argmax_cost": {
+          "word_integer": 3947,
+          "word_left_to_right": "1101011011110",
+          "ones": [
+            -6,
+            -5,
+            -3,
+            -1,
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "weight": 9,
+          "actual_radius": 6,
+          "first_failure": 6,
+          "path": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 6,
+        "rows_checked": 8191,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 46,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 7530,
+          "1": 537,
+          "2": 119,
+          "3": 5
+        },
+        "argmax_cost": {
+          "word_integer": 1030,
+          "word_left_to_right": "0110000000100",
+          "ones": [
+            -5,
+            -4,
+            4
+          ],
+          "weight": 3,
+          "actual_radius": 5,
+          "first_failure": 4,
+          "path": [
+            -1,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 6,
+        "rows_checked": 8191,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 73,
+        "maximum_cost": 5,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 7585,
+          "3": 19,
+          "1": 496,
+          "2": 81,
+          "5": 5,
+          "4": 5
+        },
+        "argmax_cost": {
+          "word_integer": 1054,
+          "word_left_to_right": "0111100000100",
+          "ones": [
+            -5,
+            -4,
+            -3,
+            -2,
+            4
+          ],
+          "weight": 5,
+          "actual_radius": 5,
+          "first_failure": 9,
+          "path": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 6,
+        "rows_checked": 8191,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 58,
+        "maximum_cost": 3,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 7534,
+          "1": 524,
+          "2": 118,
+          "3": 15
+        },
+        "argmax_cost": {
+          "word_integer": 292,
+          "word_left_to_right": "0010010010000",
+          "ones": [
+            -4,
+            -1,
+            2
+          ],
+          "weight": 3,
+          "actual_radius": 4,
+          "first_failure": 6,
+          "path": [
+            -2,
+            -3,
+            -2,
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 6,
+        "rows_checked": 8191,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 48,
+        "maximum_cost": 4,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 7529,
+          "1": 578,
+          "4": 7,
+          "2": 57,
+          "3": 20
+        },
+        "argmax_cost": {
+          "word_integer": 289,
+          "word_left_to_right": "1000010010000",
+          "ones": [
+            -6,
+            -1,
+            2
+          ],
+          "weight": 3,
+          "actual_radius": 6,
+          "first_failure": 8,
+          "path": [
+            -2,
+            -3,
+            -2,
+            -2,
+            -3,
+            -2,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 7,
+        "rows_checked": 32767,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -6,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 32085,
+          "1": 682
+        },
+        "argmax_cost": {
+          "word_integer": 544,
+          "word_left_to_right": "000001000100000",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 7,
+        "rows_checked": 32767,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 194,
+        "maximum_cost": 4,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 30775,
+          "1": 1605,
+          "2": 275,
+          "3": 108,
+          "4": 4
+        },
+        "argmax_cost": {
+          "word_integer": 7894,
+          "word_left_to_right": "011010110111100",
+          "ones": [
+            -6,
+            -5,
+            -3,
+            -1,
+            0,
+            2,
+            3,
+            4,
+            5
+          ],
+          "weight": 9,
+          "actual_radius": 6,
+          "first_failure": 6,
+          "path": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 7,
+        "rows_checked": 32767,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 206,
+        "maximum_cost": 4,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 30261,
+          "1": 2077,
+          "2": 384,
+          "3": 32,
+          "4": 13
+        },
+        "argmax_cost": {
+          "word_integer": 2351,
+          "word_left_to_right": "111101001001000",
+          "ones": [
+            -7,
+            -6,
+            -5,
+            -4,
+            -2,
+            1,
+            4
+          ],
+          "weight": 7,
+          "actual_radius": 7,
+          "first_failure": 6,
+          "path": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 7,
+        "rows_checked": 32767,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 2,
+        "cost_gt_abs_initial_path_coordinate": 232,
+        "maximum_cost": 5,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 30248,
+          "3": 61,
+          "1": 2102,
+          "2": 329,
+          "5": 7,
+          "4": 20
+        },
+        "argmax_cost": {
+          "word_integer": 2108,
+          "word_left_to_right": "001111000001000",
+          "ones": [
+            -5,
+            -4,
+            -3,
+            -2,
+            4
+          ],
+          "weight": 5,
+          "actual_radius": 5,
+          "first_failure": 9,
+          "path": [
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 7,
+        "rows_checked": 32767,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 2,
+        "cost_gt_abs_initial_path_coordinate": 248,
+        "maximum_cost": 6,
+        "maximum_cost_minus_W": -1,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 30206,
+          "1": 2070,
+          "3": 63,
+          "2": 410,
+          "6": 4,
+          "4": 4,
+          "5": 10
+        },
+        "argmax_cost": {
+          "word_integer": 1925,
+          "word_left_to_right": "101000011110000",
+          "ones": [
+            -7,
+            -5,
+            0,
+            1,
+            2,
+            3
+          ],
+          "weight": 6,
+          "actual_radius": 7,
+          "first_failure": 9,
+          "path": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 7,
+        "rows_checked": 32767,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 1,
+        "cost_gt_abs_initial_path_coordinate": 215,
+        "maximum_cost": 4,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 30195,
+          "1": 2148,
+          "3": 96,
+          "2": 317,
+          "4": 11
+        },
+        "argmax_cost": {
+          "word_integer": 578,
+          "word_left_to_right": "010000100100000",
+          "ones": [
+            -6,
+            -1,
+            2
+          ],
+          "weight": 3,
+          "actual_radius": 6,
+          "first_failure": 8,
+          "path": [
+            -2,
+            -3,
+            -2,
+            -2,
+            -3,
+            -2,
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 1,
+        "W": 8,
+        "rows_checked": 131071,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 0,
+        "maximum_cost": 1,
+        "maximum_cost_minus_W": -7,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": -1,
+        "cost_histogram": {
+          "0": 128340,
+          "1": 2731
+        },
+        "argmax_cost": {
+          "word_integer": 1088,
+          "word_left_to_right": "00000010001000000",
+          "ones": [
+            -2,
+            2
+          ],
+          "weight": 2,
+          "actual_radius": 2,
+          "first_failure": 2,
+          "path": [
+            -1,
+            -1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 2,
+        "W": 8,
+        "rows_checked": 131071,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 3,
+        "cost_gt_abs_initial_path_coordinate": 661,
+        "maximum_cost": 6,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 3,
+        "cost_histogram": {
+          "0": 123149,
+          "1": 6507,
+          "2": 1171,
+          "3": 232,
+          "4": 9,
+          "6": 3
+        },
+        "argmax_cost": {
+          "word_integer": 16513,
+          "word_left_to_right": "10000001000000100",
+          "ones": [
+            -8,
+            -1,
+            6
+          ],
+          "weight": 3,
+          "actual_radius": 8,
+          "first_failure": 13,
+          "path": [
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 3,
+        "W": 8,
+        "rows_checked": 131071,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 0,
+        "cost_gt_abs_initial_path_coordinate": 870,
+        "maximum_cost": 4,
+        "maximum_cost_minus_W": -4,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 0,
+        "cost_histogram": {
+          "0": 120903,
+          "1": 8426,
+          "2": 1455,
+          "3": 234,
+          "4": 53
+        },
+        "argmax_cost": {
+          "word_integer": 4702,
+          "word_left_to_right": "01111010010010000",
+          "ones": [
+            -7,
+            -6,
+            -5,
+            -4,
+            -2,
+            1,
+            4
+          ],
+          "weight": 7,
+          "actual_radius": 7,
+          "first_failure": 6,
+          "path": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 4,
+        "W": 8,
+        "rows_checked": 131071,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 2,
+        "cost_gt_abs_initial_path_coordinate": 846,
+        "maximum_cost": 8,
+        "maximum_cost_minus_W": 0,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 121127,
+          "3": 214,
+          "2": 1194,
+          "1": 8449,
+          "4": 66,
+          "5": 12,
+          "7": 5,
+          "8": 4
+        },
+        "argmax_cost": {
+          "word_integer": 19327,
+          "word_left_to_right": "11111110110100100",
+          "ones": [
+            -8,
+            -7,
+            -6,
+            -5,
+            -4,
+            -3,
+            -2,
+            0,
+            1,
+            3,
+            6
+          ],
+          "weight": 11,
+          "actual_radius": 8,
+          "first_failure": 12,
+          "path": [
+            1,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 5,
+        "W": 8,
+        "rows_checked": 131071,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 2,
+        "cost_gt_abs_initial_path_coordinate": 903,
+        "maximum_cost": 6,
+        "maximum_cost_minus_W": -2,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 120886,
+          "1": 8443,
+          "3": 183,
+          "2": 1481,
+          "4": 27,
+          "6": 8,
+          "5": 43
+        },
+        "argmax_cost": {
+          "word_integer": 3850,
+          "word_left_to_right": "01010000111100000",
+          "ones": [
+            -7,
+            -5,
+            0,
+            1,
+            2,
+            3
+          ],
+          "weight": 6,
+          "actual_radius": 7,
+          "first_failure": 9,
+          "path": [
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            0
+          ]
+        }
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "p": 6,
+        "W": 8,
+        "rows_checked": 131071,
+        "no_path": 0,
+        "cost_gt_W": 0,
+        "cost_gt_actual_radius": 0,
+        "cost_gt_weight": 2,
+        "cost_gt_abs_initial_path_coordinate": 674,
+        "maximum_cost": 5,
+        "maximum_cost_minus_W": -3,
+        "maximum_cost_minus_actual_radius": 0,
+        "maximum_cost_minus_weight": 1,
+        "cost_histogram": {
+          "0": 121092,
+          "1": 8190,
+          "3": 319,
+          "2": 1441,
+          "4": 28,
+          "5": 1
+        },
+        "argmax_cost": {
+          "word_integer": 127225,
+          "word_left_to_right": "10011111000011111",
+          "ones": [
+            -8,
+            -5,
+            -4,
+            -3,
+            -2,
+            -1,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "weight": 11,
+          "actual_radius": 8,
+          "first_failure": 10,
+          "path": [
+            3,
+            2,
+            3,
+            3,
+            2,
+            1,
+            1,
+            2,
+            2,
+            1,
+            0
+          ]
+        }
+      }
+    ],
+    "all_paths_exist": true,
+    "actual_radius_bound_violations": 0,
+    "W_bound_violations": 0,
+    "weight_bound_violations": 22,
+    "smallest_weight_bound_counterexample": {
+      "p": 5,
+      "W": 2,
+      "word_integer": 1,
+      "word_left_to_right": "10000",
+      "ones": [
+        -2
+      ],
+      "weight": 1,
+      "actual_radius": 2,
+      "first_failure": 5,
+      "minimum_cost": 2,
+      "path": [
+        2,
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    "smallest_initial_path_radius_counterexample": {
+      "p": 5,
+      "W": 3,
+      "word_integer": 7,
+      "ones": [
+        -3,
+        -2,
+        -1
+      ],
+      "first_failure": 4,
+      "minimum_cost": 2,
+      "path": [
+        1,
+        2,
+        1,
+        1,
+        0
+      ]
+    },
+    "distinct_spatial_charge_counterexample": {
+      "p": 4,
+      "W": 5,
+      "word_integer": 527,
+      "first_failure": 9,
+      "minimum_cost": 5,
+      "minimum_path_count_after_state_deduplication": 2,
+      "maximum_distinct_charged_absolute_locations": 2,
+      "best_path": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1,
+        0
+      ],
+      "charged_absolute_locations": [
+        1,
+        2
+      ]
+    },
+    "elapsed_seconds": 10.4828279880021
+  }
+}

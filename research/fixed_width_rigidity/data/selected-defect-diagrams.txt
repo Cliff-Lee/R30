@@ -1,0 +1,98 @@
+Selected fixed-width product diagrams
+Legend: .=00, #=11, A=10 defect, B=01 defect; lowercase marks the path.
+@ marks a selected path cell if its product state agrees (not expected).
+Initial words are printed from coordinate -W to W.
+
+p=2 W=8 M=12 first_failure=13
+initial=10000001000000100
+ones=[-8, -1, 6]
+centre_trace_0..15=0101010101010100
+minimum_noninward_path=[1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2, 1, 0]
+window=[-10,10]
+  0 BBA.B..BBA.b..BBA.B.. path=  1
+  1 BA##BBBBA##BbBBA##BB. path=  2
+  2 AAB.A..AAB.a..AAB.A.B path=  1
+  3 #B##AAAAB##AaAAB##A#B path=  2
+  4 B.A.B..BBA.b..BBA..BA path=  1
+  5 ##A#BBBBA##BbBBA#AB## path=  2
+  6 A..BA..AAB.a..AAB.BA. path=  1
+  7 AAB##AAAB##AaAAB#.##A path=  2
+  8 BBBA.B.BBA.b..BBA.#.B path=  1
+  9 B.A##B.BA##BbBBA#B#AB path=  2
+ 10 A##B.A.#AB.a..AAB.A.# path=  1
+ 11 AB.A#AB#.##AaAAB##AB# path=  2
+ 12 .###B.BA.#.b..BBA..BA path=  1
+ 13 B#..A.##B#aBBBBA#AB## path=  0
+
+p=3 W=8 M=13 first_failure=14
+initial=10011111000011100
+ones=[-8, -5, -4, -3, -2, -1, 4, 5, 6]
+centre_trace_0..17=011011011011011010
+minimum_noninward_path=[-10, -9, -8, -7, -6, -5, -4, -3, -2, -3, -3, -2, -1, -1, 0]
+window=[-12,12]
+  0 .Bb.#..#####....A#A..B... path=-10
+  1 BB.a####....#..A#BBABBB.. path= -9
+  2 B.##b...#..###A#BAAA#..B. path= -8
+  3 .A#.Ab.#####...B.#.BB#BBB path= -7
+  4 ##BB##a#....#.BBA#ABAAA.. path= -6
+  5 #.AAA..b#..##ABAAB.B#..AB path= -5
+  6 BBA..AB#a###..B#B#.#A#A## path= -4
+  7 AA#AA#BA.b..#B#A.A.#.B.B. path= -3
+  8 ABBBBB.##Bb##.AB.AB#AB.BA path= -2
+  9 A#....A#.aAA.B####BA.#.#A path= -3
+ 10 BB#..A#BBa..##A....#B#.#. path= -3
+ 11 BAA#A#BAA#a##.BA..##.A.#. path= -2
+ 12 .#BB.B.#BB.b.A##A##.BAB#. path= -1
+ 13 ##A..BA#A..b##B..B.A#ABA. path= -1
+ 14 A.BAB#ABBAB#a.ABBB##B.B#B path=  0
+
+p=4 W=5 M=8 first_failure=9
+initial=11110000010
+ones=[-5, -4, -3, -2, 4]
+centre_trace_0..13=00100010001001
+minimum_noninward_path=[2, 1, 1, 2, 2, 1, 1, 2, 1, 0]
+window=[-7,7]
+  0 .B##A#B.Bb.#... path=  2
+  1 .#A..BA.b.A##.B path=  1
+  2 ##BAB###b##B.AB path=  1
+  3 A..ABA...a.A### path=  2
+  4 BAA#B#A.Aa.#B.. path=  2
+  5 .#BB.AB.a.B#ABA path=  1
+  6 ##A.####a##A.B# path=  1
+  7 B.BB#....b.B##A path=  2
+  8 #.BAA#..bB.#A.. path=  1
+  9 .A##BB#bB.A#BAB path=  0
+
+p=5 W=1 M=5 first_failure=6
+initial=110
+ones=[-1, 0]
+centre_trace_0..11=100101001011
+minimum_noninward_path=[5, 5, 4, 3, 2, 1, 0]
+window=[-7,7]
+  0 .BB.BB##.BB.b.. path=  5
+  1 BB..BAA.AB..bB. path=  5
+  2 B.BB##..##BbB.B path=  4
+  3 ..BAA.###.a...B path=  3
+  4 BB##.B#..bAA.BB path=  2
+  5 BAA.A#A#b##.#B. path=  1
+  6 ##..#B.b.A..#AB path=  0
+
+p=6 W=8 M=11 first_failure=12
+initial=11111101001000000
+ones=[-8, -7, -6, -5, -4, -3, -1, 2]
+centre_trace_0..18=0101110101110101111
+minimum_noninward_path=[-10, -9, -9, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0]
+window=[-12,12]
+  0 .BbB#A####BA.BABB...B.... path=-10
+  1 .B.aA.B....###A#.B.BBB... path= -9
+  2 BB#a.#BB..##...BAB.B..B.. path= -9
+  3 .AAbB#A.B##.#.B#A#.BBBBB. path= -9
+  4 #AB#aAB##A..#A#A.BAB....B path= -8
+  5 A.BABbBA.BA##.BB##A#B..BB path= -7
+  6 .##A#.a###AB.ABAA..BABBB. path= -6
+  7 B#..BB#b...###B#.AB#A#..B path= -5
+  8 AA#BBAAAb.##...AB#BA.B#BB path= -4
+  9 BBBAA#.B#a#.#.A#BA.###AA. path= -3
+ 10 #.A#BBA#A.b.#B#B.#B#..B.# path= -2
+ 11 BB#BAAABB#Ba#.AAA#.A#BBA# path= -1
+ 12 BAA.#.B#AA.AbBA.BBB#BAAAB path=  0
