@@ -52,12 +52,14 @@ def source_commit() -> str:
     ).stdout.strip()
 
 
-def closest_side_targets(layer: Iterable[int]) -> tuple[int, int]:
+def closest_side_targets(
+    layer: Iterable[int],
+) -> tuple[int | None, int | None]:
     current = tuple(layer)
     left = max((i for i in current if i < 0), default=None)
     right = min((i for i in current if i > 0), default=None)
-    if left is None or right is None:
-        raise AssertionError("finite-support product lacks an outer-side defect")
+    if left is None and right is None:
+        raise AssertionError("nonempty off-centre defect layer is empty")
     return left, right
 
 
@@ -95,9 +97,25 @@ def analyze_layers(
     layers: Sequence[Iterable[int]], period: int, width: int
 ) -> dict[str, Any]:
     left, right = closest_side_targets(layers[-1])
+    left_result = (
+        None
+        if left is None
+        else target_result(layers, period, width, left)
+    )
+    right_result = (
+        None
+        if right is None
+        else target_result(layers, period, width, right)
+    )
     return {
-        "left": target_result(layers, period, width, left),
-        "right": target_result(layers, period, width, right),
+        "left": left_result,
+        "right": right_result,
+        "left_preferred": (
+            left_result if left_result is not None else right_result
+        ),
+        "right_preferred": (
+            right_result if right_result is not None else left_result
+        ),
     }
 
 
@@ -133,9 +151,10 @@ def run(period: int, width: int, witness_cap: int) -> dict[str, Any]:
     maximum = optimal.maximum_for(maxima, period, width)
     counts = Counter()
     first = {
-        "left_injective_failure": [],
-        "left_minimum_injective_failure": [],
-        "right_injective_failure": [],
+        "left_preferred_injective_failure": [],
+        "left_preferred_minimum_injective_failure": [],
+        "available_left_injective_failure": [],
+        "available_right_injective_failure": [],
         "both_sides_injective_failure": [],
         "left_some_minimum_path_collides": [],
     }
@@ -150,20 +169,40 @@ def run(period: int, width: int, witness_cap: int) -> dict[str, Any]:
             result = analyze_layers(
                 defects[: horizon + 1], period, width
             )
-            left_good = result["left"]["injective_path"] is not None
-            right_good = result["right"]["injective_path"] is not None
+            left_good = (
+                result["left"] is not None
+                and result["left"]["injective_path"] is not None
+            )
+            right_good = (
+                result["right"] is not None
+                and result["right"]["injective_path"] is not None
+            )
+            left_preferred_good = (
+                result["left_preferred"]["injective_path"] is not None
+            )
             flags = {
-                "left_injective_failure": not left_good,
-                "left_minimum_injective_failure": (
-                    result["left"]["injective_minimum_path"] is None
+                "left_preferred_injective_failure": (
+                    not left_preferred_good
                 ),
-                "right_injective_failure": not right_good,
+                "left_preferred_minimum_injective_failure": (
+                    result["left_preferred"]["injective_minimum_path"] is None
+                ),
+                "available_left_injective_failure": (
+                    result["left"] is not None and not left_good
+                ),
+                "available_right_injective_failure": (
+                    result["right"] is not None and not right_good
+                ),
                 "both_sides_injective_failure": (
-                    not left_good and not right_good
+                    result["left"] is not None
+                    and result["right"] is not None
+                    and not left_good
+                    and not right_good
                 ),
-                "left_some_minimum_path_collides": result["left"][
-                    "some_minimum_path_collides"
-                ],
+                "left_some_minimum_path_collides": (
+                    result["left"] is not None
+                    and result["left"]["some_minimum_path_collides"]
+                ),
             }
             for name, flag in flags.items():
                 if not flag:
