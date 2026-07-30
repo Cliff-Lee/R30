@@ -58,6 +58,31 @@ supports non-eventually-periodic paths. Only deterministic functional graphs,
 or a stronger no-branching cycle property on the admissible recurrent part,
 force eventual periodicity.
 
+## Complete SCC classification of the local graph
+
+`PROVED.` If the prescribed periodic word \(a\) is identically zero, every
+local neighbour path is eventually periodic. While \(b=0\), either successor
+is allowed; after the first choice \(b=1\), the rule forces \(b=1\) forever.
+Thus a path is \(0^\infty\), \(1^\infty\), or has a single switch from zero to
+one (with the harmless phase coordinate advancing modulo \(p\)).
+
+`PROVED.` If \(a\) contains at least one 1, the full \(2p\)-state graph is
+strongly connected. From a state with \(b=0\), choosing successor zero can
+advance to any desired phase, and choosing successor one reaches a state with
+\(b=1\). From a state with \(b=1\), the bit remains one at zero phases and is
+forced back to zero upon reaching a phase where \(a=1\). Hence every state
+reaches every other state.
+
+`PROVED.` In the nonzero case, every \(b=0\) state has two successors inside
+that strongly connected component. Concatenating two distinct returning
+walks according to any non-eventually-periodic binary choice sequence produces
+a non-eventually-periodic path. Therefore the local graph supports such a
+path if and only if \(a\) is nonzero.
+
+`REFUTED.` The smallest local \(2p\)-state transducer cannot prove neighbour
+periodicity for any nonzero periodic centre. A successful finite-state proof
+must add boundary information that removes all recurrent branching.
+
 ## Exhaustive local enumeration
 
 `OBSERVED.` `scripts/neighbour_transducer.py` enumerates every binary centre

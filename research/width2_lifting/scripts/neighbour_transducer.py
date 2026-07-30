@@ -204,6 +204,7 @@ def transducer_record(
         for component in recurrent
         if component_has_internal_branch(component, adjacency)
     ]
+    assert bool(branching) == any(centre_word)
     edges = sum(len(successors) for successors in adjacency.values())
     return {
         "centre_word": "".join(map(str, centre_word)),
@@ -282,6 +283,16 @@ def build_report(
                 "An edge b_t -> b_(t+1) exists iff some c_t satisfies "
                 "b_(t+1)=a_t XOR (b_t OR c_t). If b_t=0 both successor "
                 "bits are possible; if b_t=1 the successor is 1-a_t."
+            ),
+        },
+        "proved_general_scc_classification": {
+            "claim_status": "PROVED",
+            "statement": (
+                "The local graph supports a non-eventually-periodic "
+                "neighbour path iff the periodic centre word contains a 1. "
+                "For the all-zero word a path switches from b=0 to b=1 at "
+                "most once. For a nonzero word all 2p states are strongly "
+                "connected and every b=0 state has two internal successors."
             ),
         },
         "graph_warning": {

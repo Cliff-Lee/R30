@@ -97,6 +97,17 @@ def test_sccs_partition_graph_and_detect_internal_branching() -> None:
     )
 
 
+def test_general_branching_classification_on_all_small_words() -> None:
+    for period in range(1, 7):
+        for centre_word in itertools.product((0, 1), repeat=period):
+            record = transducer.transducer_record(
+                centre_word, 2 * period
+            )
+            assert record[
+                "local_graph_supports_non_eventually_periodic_neighbour_paths"
+            ] == any(centre_word)
+
+
 def test_least_cyclic_period() -> None:
     assert transducer.least_cyclic_period((0, 0, 0, 0)) == 1
     assert transducer.least_cyclic_period((1, 0, 1, 0)) == 2
