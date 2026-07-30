@@ -5,7 +5,11 @@ from __future__ import annotations
 from collections.abc import Sequence
 from typing import TypeAlias
 
-from .finite_cone_reconstruction import alternating_centre, completion_prefix
+from .finite_cone_reconstruction import (
+    alternating_centre,
+    completion_prefix,
+    completion_prefix_bitparallel,
+)
 from .rule30_literal import Bit, checked_bit, rule30_formula
 
 BitPair: TypeAlias = tuple[Bit, Bit]
@@ -24,6 +28,18 @@ def finite_alternating_completion(
     phase = checked_bit(epsilon)
     right = tuple(checked_bit(value) for value in right_positive)
     return completion_prefix(alternating_centre(phase, len(right)), right)
+
+
+def finite_alternating_completion_bitparallel(
+    epsilon: int | bool, right_positive: Sequence[int | bool]
+) -> tuple[Bit, ...]:
+    """Independent-storage exact completion for long deterministic probes."""
+
+    phase = checked_bit(epsilon)
+    right = tuple(checked_bit(value) for value in right_positive)
+    return completion_prefix_bitparallel(
+        alternating_centre(phase, len(right)), right
+    )
 
 
 def pair_word(word: Sequence[int | bool]) -> tuple[BitPair, ...]:

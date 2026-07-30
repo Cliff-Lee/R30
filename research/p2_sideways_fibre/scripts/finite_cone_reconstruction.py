@@ -148,3 +148,58 @@ def alternating_centre(epsilon: int | bool, inclusive_depth: int) -> tuple[Bit, 
     if inclusive_depth < 0:
         raise ValueError("inclusive_depth must be nonnegative")
     return tuple(phase ^ (time & 1) for time in range(inclusive_depth + 1))
+
+
+def completion_prefix_bitparallel(
+    centre: Sequence[int | bool],
+    right_positive: Sequence[int | bool],
+) -> tuple[Bit, ...]:
+    """Compute the same finite completion using Python-integer bit columns.
+
+    Bit ``t`` of a temporal column is its value at time ``t``.  This
+    implementation stores only the shrinking positive row, the temporal trace
+    at site ``+1``, and two adjacent temporal columns during left
+    reconstruction.  It is exact and uses ``O(n)`` bits of live state rather
+    than a dictionary for all ``O(n^2)`` cone cells.
+    """
+
+    if len(centre) != len(right_positive) + 1:
+        raise ValueError(
+            "centre must contain one more value than right_positive"
+        )
+    depth = len(right_positive)
+    centre_values = tuple(checked_bit(value) for value in centre)
+    right_values = tuple(
+        checked_bit(value) for value in right_positive
+    )
+    centre_bits = sum(
+        value << time for time, value in enumerate(centre_values)
+    )
+    positive_row = sum(
+        value << index for index, value in enumerate(right_values)
+    )
+
+    # Boundary-driven evolution of the positive half, recording site +1.
+    right_trace = 0
+    for time in range(depth):
+        right_trace |= (positive_row & 1) << time
+        next_length = depth - time - 1
+        if next_length:
+            left_inputs = (positive_row << 1) | centre_values[time]
+            positive_row = (
+                left_inputs ^ (positive_row | (positive_row >> 1))
+            ) & ((1 << next_length) - 1)
+
+    # Sideways inverse, one full temporal column at a time.
+    current_column = centre_bits
+    right_column = right_trace
+    output: list[Bit] = []
+    for distance in range(1, depth + 1):
+        column_length = depth + 1 - distance
+        left_column = (
+            (current_column >> 1) ^ (current_column | right_column)
+        ) & ((1 << column_length) - 1)
+        output.append(left_column & 1)
+        right_column, current_column = current_column, left_column
+    assert len(output) == depth
+    return tuple(output)

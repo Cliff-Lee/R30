@@ -1,0 +1,53 @@
+{
+  "examples": [
+    {
+      "continuation_pair_depth": 1,
+      "cycle_emissions": [
+        "00"
+      ],
+      "cycle_end": 4,
+      "cycle_start": 3,
+      "literal_centre_trace_sha256": "e607d7b97135ee2ce196a095178b4a596bb420316d7ec497abe41d6c3ae50227",
+      "literal_following_outputs": [
+        "00",
+        "11",
+        "01",
+        "00",
+        "10",
+        "01",
+        "10",
+        "10"
+      ],
+      "phase": 0,
+      "prefix": "1101",
+      "prefix_pair_count": 2,
+      "status": "OBSERVED",
+      "warning": "bounded quotient cycle; not an exact infinite residual cycle"
+    },
+    {
+      "continuation_pair_depth": 1,
+      "cycle_emissions": [
+        "00"
+      ],
+      "cycle_end": 4,
+      "cycle_start": 3,
+      "literal_centre_trace_sha256": "b3c79294b5cd9b15de3075c3bca8c556f37b38e4d6fac77f38e0448ff8b9cc82",
+      "literal_following_outputs": [
+        "00",
+        "11",
+        "11",
+        "01",
+        "00",
+        "10",
+        "00",
+        "10"
+      ],
+      "phase": 1,
+      "prefix": "0001",
+      "prefix_pair_count": 2,
+      "status": "OBSERVED",
+      "warning": "bounded quotient cycle; not an exact infinite residual cycle"
+    }
+  ],
+  "status": "OBSERVED"
+}

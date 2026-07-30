@@ -13,3 +13,9 @@ state, a continuation, and unequal future output words. The file SHA-256 is
 
 `UNKNOWN`: These counterexamples refute only the named summaries. They do not
 refute the semantic residual route or an enriched finite/parametric state.
+
+`REFUTED`: `bounded_zero_cycles.json` records one depth-one apparent
+all-`00` self-loop per phase and the subsequent literal nonzero emissions.
+These examples refute interpreting a bounded-signature cycle as an exact
+infinite residual cycle. The file SHA-256 is
+`4e13efb74f087e42b6d037d1302854317275acdcef25c37199d48c8e67a36dba`.

@@ -3,6 +3,8 @@ from __future__ import annotations
 from itertools import product
 
 from research.p2_sideways_fibre.scripts.finite_cone_reconstruction import (
+    completion_prefix,
+    completion_prefix_bitparallel,
     reconstruct_finite_cone,
     verify_cone_equations,
 )
@@ -29,3 +31,12 @@ def test_reconstruction_matches_every_small_literal_complete_row() -> None:
                 radius = depth - time
                 for position in range(-radius, radius + 1):
                     assert cone.value(time, position) == rows[time].get(position, 0)
+
+
+def test_bitparallel_completion_matches_literal_cone_exhaustively() -> None:
+    for depth in range(9):
+        for centre in product((0, 1), repeat=depth + 1):
+            for right in product((0, 1), repeat=depth):
+                assert completion_prefix_bitparallel(centre, right) == (
+                    completion_prefix(centre, right)
+                )

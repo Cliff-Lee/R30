@@ -1,0 +1,245 @@
+{
+  "empty_right_probes": [
+    {
+      "full_output_sha256": "e571076b1a1af5a1d1f970a029c44eb20e13e2f55c280bf23cfac210a3f48e44",
+      "phase": 0,
+      "records": [
+        {
+          "00_pair_run_start_one_based": 2,
+          "bit_horizon": 64,
+          "longest_00_pair_run": 2,
+          "longest_zero_bit_run": 5,
+          "zero_bit_run_start_one_based": 2
+        },
+        {
+          "00_pair_run_start_one_based": 2,
+          "bit_horizon": 128,
+          "longest_00_pair_run": 2,
+          "longest_zero_bit_run": 5,
+          "zero_bit_run_start_one_based": 2
+        },
+        {
+          "00_pair_run_start_one_based": 83,
+          "bit_horizon": 256,
+          "longest_00_pair_run": 3,
+          "longest_zero_bit_run": 7,
+          "zero_bit_run_start_one_based": 164
+        },
+        {
+          "00_pair_run_start_one_based": 83,
+          "bit_horizon": 512,
+          "longest_00_pair_run": 3,
+          "longest_zero_bit_run": 7,
+          "zero_bit_run_start_one_based": 164
+        },
+        {
+          "00_pair_run_start_one_based": 433,
+          "bit_horizon": 1024,
+          "longest_00_pair_run": 4,
+          "longest_zero_bit_run": 10,
+          "zero_bit_run_start_one_based": 864
+        },
+        {
+          "00_pair_run_start_one_based": 433,
+          "bit_horizon": 2048,
+          "longest_00_pair_run": 4,
+          "longest_zero_bit_run": 10,
+          "zero_bit_run_start_one_based": 864
+        },
+        {
+          "00_pair_run_start_one_based": 1068,
+          "bit_horizon": 4096,
+          "longest_00_pair_run": 5,
+          "longest_zero_bit_run": 12,
+          "zero_bit_run_start_one_based": 3698
+        },
+        {
+          "00_pair_run_start_one_based": 1068,
+          "bit_horizon": 8192,
+          "longest_00_pair_run": 5,
+          "longest_zero_bit_run": 12,
+          "zero_bit_run_start_one_based": 3698
+        },
+        {
+          "00_pair_run_start_one_based": 1068,
+          "bit_horizon": 16384,
+          "longest_00_pair_run": 5,
+          "longest_zero_bit_run": 12,
+          "zero_bit_run_start_one_based": 3698
+        },
+        {
+          "00_pair_run_start_one_based": 13180,
+          "bit_horizon": 32768,
+          "longest_00_pair_run": 6,
+          "longest_zero_bit_run": 13,
+          "zero_bit_run_start_one_based": 26359
+        },
+        {
+          "00_pair_run_start_one_based": 13180,
+          "bit_horizon": 65536,
+          "longest_00_pair_run": 6,
+          "longest_zero_bit_run": 13,
+          "zero_bit_run_start_one_based": 26359
+        },
+        {
+          "00_pair_run_start_one_based": 39163,
+          "bit_horizon": 131072,
+          "longest_00_pair_run": 8,
+          "longest_zero_bit_run": 16,
+          "zero_bit_run_start_one_based": 78325
+        },
+        {
+          "00_pair_run_start_one_based": 39163,
+          "bit_horizon": 262144,
+          "longest_00_pair_run": 8,
+          "longest_zero_bit_run": 17,
+          "zero_bit_run_start_one_based": 193423
+        }
+      ],
+      "right_input": "all zero",
+      "runtime_seconds": 3.49100405399804,
+      "status": "OBSERVED"
+    },
+    {
+      "full_output_sha256": "afebc860dacab85e15f8369db893aa5d30552a8d11adc714125ae617346feb20",
+      "phase": 1,
+      "records": [
+        {
+          "00_pair_run_start_one_based": 9,
+          "bit_horizon": 64,
+          "longest_00_pair_run": 2,
+          "longest_zero_bit_run": 5,
+          "zero_bit_run_start_one_based": 17
+        },
+        {
+          "00_pair_run_start_one_based": 9,
+          "bit_horizon": 128,
+          "longest_00_pair_run": 2,
+          "longest_zero_bit_run": 5,
+          "zero_bit_run_start_one_based": 17
+        },
+        {
+          "00_pair_run_start_one_based": 9,
+          "bit_horizon": 256,
+          "longest_00_pair_run": 2,
+          "longest_zero_bit_run": 5,
+          "zero_bit_run_start_one_based": 17
+        },
+        {
+          "00_pair_run_start_one_based": 9,
+          "bit_horizon": 512,
+          "longest_00_pair_run": 2,
+          "longest_zero_bit_run": 5,
+          "zero_bit_run_start_one_based": 17
+        },
+        {
+          "00_pair_run_start_one_based": 280,
+          "bit_horizon": 1024,
+          "longest_00_pair_run": 4,
+          "longest_zero_bit_run": 8,
+          "zero_bit_run_start_one_based": 559
+        },
+        {
+          "00_pair_run_start_one_based": 280,
+          "bit_horizon": 2048,
+          "longest_00_pair_run": 4,
+          "longest_zero_bit_run": 8,
+          "zero_bit_run_start_one_based": 559
+        },
+        {
+          "00_pair_run_start_one_based": 1850,
+          "bit_horizon": 4096,
+          "longest_00_pair_run": 5,
+          "longest_zero_bit_run": 10,
+          "zero_bit_run_start_one_based": 3699
+        },
+        {
+          "00_pair_run_start_one_based": 1850,
+          "bit_horizon": 8192,
+          "longest_00_pair_run": 5,
+          "longest_zero_bit_run": 11,
+          "zero_bit_run_start_one_based": 5896
+        },
+        {
+          "00_pair_run_start_one_based": 1850,
+          "bit_horizon": 16384,
+          "longest_00_pair_run": 5,
+          "longest_zero_bit_run": 11,
+          "zero_bit_run_start_one_based": 5896
+        },
+        {
+          "00_pair_run_start_one_based": 8265,
+          "bit_horizon": 32768,
+          "longest_00_pair_run": 6,
+          "longest_zero_bit_run": 12,
+          "zero_bit_run_start_one_based": 16529
+        },
+        {
+          "00_pair_run_start_one_based": 20536,
+          "bit_horizon": 65536,
+          "longest_00_pair_run": 9,
+          "longest_zero_bit_run": 19,
+          "zero_bit_run_start_one_based": 41071
+        },
+        {
+          "00_pair_run_start_one_based": 20536,
+          "bit_horizon": 131072,
+          "longest_00_pair_run": 9,
+          "longest_zero_bit_run": 19,
+          "zero_bit_run_start_one_based": 41071
+        },
+        {
+          "00_pair_run_start_one_based": 20536,
+          "bit_horizon": 262144,
+          "longest_00_pair_run": 9,
+          "longest_zero_bit_run": 19,
+          "zero_bit_run_start_one_based": 41071
+        }
+      ],
+      "right_input": "all zero",
+      "runtime_seconds": 3.5107433550001588,
+      "status": "OBSERVED"
+    }
+  ],
+  "environment": {
+    "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]"
+  },
+  "prior_long_run_regressions": [
+    {
+      "inclusive_output_depth": 1434,
+      "output_sha256": "0a5615406a1e15901989d0bdf5e16ad019ac2d0002c8c1e8a3b5f3b37b4a2f4c",
+      "phase": 0,
+      "right_one_sites": [
+        18
+      ],
+      "status": "OBSERVED",
+      "zero_run_length_bits": 15,
+      "zero_run_start_one_based": 1419
+    },
+    {
+      "inclusive_output_depth": 821,
+      "output_sha256": "101879a3c1bdc8b0da5184e7e2cb71f0f30a0b0081045012c10c01774894fc3b",
+      "phase": 1,
+      "right_one_sites": [
+        16,
+        28,
+        42,
+        43,
+        56,
+        79,
+        80
+      ],
+      "status": "OBSERVED",
+      "zero_run_length_bits": 17,
+      "zero_run_start_one_based": 804
+    }
+  ],
+  "process_peak_rss_kib": 54256,
+  "scope": {
+    "maximum_power": 18,
+    "minimum_power": 6
+  },
+  "status": "OBSERVED",
+  "total_runtime_seconds": 7.008432728995103
+}
