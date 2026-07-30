@@ -172,7 +172,7 @@ def word_payload(
 
 
 def run_audit(
-    p_max: int, width_max: int, witness_cap: int
+    periods: Sequence[int], widths: Sequence[int], witness_cap: int
 ) -> dict[str, Any]:
     maxima = optimal.load_maxima(optimal.DEFAULT_TABLE)
     counts = Counter()
@@ -185,11 +185,11 @@ def run_audit(
         "unrestricted_injective_failure": [],
     }
     by_period: dict[int, Counter[str]] = {
-        period: Counter() for period in range(1, p_max + 1)
+        period: Counter() for period in periods
     }
     started = time.perf_counter()
-    for width in range(0, width_max + 1):
-        for period in range(1, p_max + 1):
+    for width in widths:
+        for period in periods:
             maximum = optimal.maximum_for(maxima, period, width)
             for word in range(1, 1 << (2 * width + 1)):
                 counts["configuration_periods"] += 1
@@ -248,8 +248,8 @@ def run_audit(
     return {
         "claim_status": "PROVED_BOUNDED",
         "parameter_range": {
-            "p": [1, p_max],
-            "W": [0, width_max],
+            "p_values": list(periods),
+            "W_values": list(widths),
             "H": (
                 "every admissible inclusive cutoff through the inherited "
                 "exact maximum"
@@ -267,13 +267,13 @@ def run_audit(
 
 
 def build_payload(
-    p_max: int,
-    width_max: int,
+    periods: Sequence[int],
+    widths: Sequence[int],
     witness_cap: int,
     command: Sequence[str],
 ) -> dict[str, Any]:
     script = Path(__file__).resolve()
-    result = run_audit(p_max, width_max, witness_cap)
+    result = run_audit(periods, widths, witness_cap)
     return {
         "schema_version": 1,
         "claim_status": "PROVED_BOUNDED",
@@ -300,9 +300,21 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--p-max", type=int, default=6)
     parser.add_argument("--width-max", type=int, default=6)
+    parser.add_argument("--only-p", type=int)
+    parser.add_argument("--only-width", type=int)
     parser.add_argument("--witness-cap", type=int, default=5)
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args(argv)
+    periods = (
+        (args.only_p,)
+        if args.only_p is not None
+        else tuple(range(1, args.p_max + 1))
+    )
+    widths = (
+        (args.only_width,)
+        if args.only_width is not None
+        else tuple(range(0, args.width_max + 1))
+    )
     command = [
         sys.executable,
         str(Path(__file__).resolve()),
@@ -313,10 +325,14 @@ def main(argv: Sequence[str] | None = None) -> int:
         "--witness-cap",
         str(args.witness_cap),
     ]
+    if args.only_p is not None:
+        command.extend(("--only-p", str(args.only_p)))
+    if args.only_width is not None:
+        command.extend(("--only-width", str(args.only_width)))
     if args.output != DEFAULT_OUTPUT:
         command.extend(("--output", str(args.output)))
     payload = build_payload(
-        args.p_max, args.width_max, args.witness_cap, command
+        periods, widths, args.witness_cap, command
     )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(

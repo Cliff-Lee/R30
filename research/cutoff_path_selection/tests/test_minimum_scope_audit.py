@@ -121,3 +121,9 @@ def test_outer_ray_has_no_injective_path_after_phase_repeats() -> None:
         )
         is None
     )
+
+
+def test_targeted_run_records_exact_parameter_lists() -> None:
+    result = audit.run_audit((2,), (1,), witness_cap=1)
+    assert result["parameter_range"]["p_values"] == [2]
+    assert result["parameter_range"]["W_values"] == [1]
