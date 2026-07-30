@@ -71,11 +71,11 @@ displayed finite domain. “Variables” lists all essential input coordinates.
 | 1 | 12 | 1,2,3,4,5,6,7,8,9,10,11,12 | 12 |
 
 `PROVED`: The last variable \(q_k\) is absent whenever
-\(\varepsilon\oplus k=0\), by the final-update masking argument in
+\(\varepsilon\oplus(k\bmod2)=0\), by the final-update masking argument in
 `theory/alternating_completion_map.md`.
 
 `CONJECTURED`: The last variable is essential whenever
-\(\varepsilon\oplus k=1\). This holds in the table through \(k=12\), but no
+\(\varepsilon\oplus(k\bmod2)=1\). This holds in the table through \(k=12\), but no
 unbounded proof is claimed.
 
 `UNKNOWN`: The exceptional drops at phase-zero \(k=4,10\) and phase-one

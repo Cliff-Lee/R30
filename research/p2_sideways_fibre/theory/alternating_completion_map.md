@@ -61,7 +61,7 @@ is independent of its right input. The only forward path from the extreme
 initial site \(q_k\) to the centre at time \(k\) enters that final update as
 the right input. Changing \(q_k\) cannot change the required extreme-left
 input \(y_k\). Consequently the radius is at most \(k-1\) when
-\(\varepsilon\oplus k=0\).
+\(\varepsilon\oplus(k\bmod2)=0\), equivalently when \(b_k=0\).
 
 `UNKNOWN`: A closed unbounded formula for the exact minimal radius in every
 remaining coordinate has not yet been proved. Exact finite values are recorded

@@ -17,9 +17,9 @@ Indeed, restrict the equal depth-\(d\) maps to continuations beginning with
 \(Q\). Their first output pair is the emission on \(Q\), and deleting that
 input/output pair leaves exactly the child depth-\((d-1)\) residual map.
 
-`UNKNOWN`: Equality at depth \(d\) need not imply equality of child residuals
-at the same depth \(d\). Same-depth closure is tested explicitly rather than
-assumed.
+`REFUTED`: Equality at depth \(d\) does not imply equality of child residuals
+at the same depth \(d\). Exact counterexamples occur already at \(d=1\);
+same-depth closure must not be assumed.
 
 `PROVED`: Exact residual equality for all finite continuations is equivalent to
 equality of \(\rho^{(d)}\) for every \(d\). The forward implication is
