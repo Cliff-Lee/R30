@@ -1,0 +1,6086 @@
+{
+  "schema_version": 1,
+  "claim_status": "PROVED_BOUNDED",
+  "generated_utc": "2026-07-30T08:31:04Z",
+  "python_version": "3.12.3",
+  "source_commit": "ce200b80e7373d5bd122ec7b8a445f06373f472a",
+  "source_script": "research/cutoff_path_selection/scripts/optimal_multiplicity.py",
+  "source_script_sha256": "b1c71294631ef2e6b8efadf60f095bb0d99bb29f0106feca3f714f4d97ea59af",
+  "inherited_core_sha256": "43a299f7860c36fc6c3c3f21e011138f9049462bad4304268aa99789e4f8b30f",
+  "input_table": "results/exact_transitions.csv",
+  "input_table_sha256": "fc181c3d70193d927b8d103ca496ef4a8e231b5b17a3ee30d81ead3c8e4679f3",
+  "command": "/home/cliff/R30/.venv/bin/python research/cutoff_path_selection/scripts/optimal_multiplicity.py",
+  "parameter_range": {
+    "p": [
+      1,
+      6
+    ],
+    "W": [
+      0,
+      8
+    ],
+    "H": "every admissible inclusive cutoff through the inherited exact maximum"
+  },
+  "conventions": {
+    "mu": "minimum over all real cutoff paths and all real cutoff targets of maximum charged A-cone/phase multiplicity",
+    "mu_zero": "a path with no charged arrivals exists",
+    "primitive_p": "no proper divisor q of p satisfies all comparisons through the same finite inclusive horizon"
+  },
+  "result": {
+    "claim_status": "PROVED_BOUNDED",
+    "configuration_class": "every nonzero row supported in [-W,W], centre agreement from time zero through inclusive H, period dividing p allowed",
+    "path_scope": "all real causal paths from any time-zero defect to any real layer-H defect; no minimum-charge or nearest-target restriction",
+    "p_range": [
+      1,
+      6
+    ],
+    "W_range": [
+      0,
+      8
+    ],
+    "configuration_periods": 1048518,
+    "admissible_instances": 1043919,
+    "maximum_injective_state_count": 1923,
+    "total_injective_state_count": 14710769,
+    "injective_failure_count": 0,
+    "first_injective_failures": [],
+    "records": [
+      {
+        "p": 1,
+        "W": 0,
+        "H": 0,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 2
+      },
+      {
+        "p": 1,
+        "W": 1,
+        "H": 0,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 3
+      },
+      {
+        "p": 1,
+        "W": 1,
+        "H": 1,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 4
+      },
+      {
+        "p": 1,
+        "W": 2,
+        "H": 0,
+        "admissible_configurations": 15,
+        "primitive_p_configurations": 15,
+        "mu_zero_configurations": 15,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 4
+      },
+      {
+        "p": 1,
+        "W": 2,
+        "H": 1,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 7,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 6
+      },
+      {
+        "p": 1,
+        "W": 2,
+        "H": 2,
+        "admissible_configurations": 4,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 4,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 1,
+        "W": 3,
+        "H": 0,
+        "admissible_configurations": 63,
+        "primitive_p_configurations": 63,
+        "mu_zero_configurations": 63,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 1,
+        "W": 3,
+        "H": 1,
+        "admissible_configurations": 31,
+        "primitive_p_configurations": 31,
+        "mu_zero_configurations": 31,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 1,
+        "W": 3,
+        "H": 2,
+        "admissible_configurations": 15,
+        "primitive_p_configurations": 15,
+        "mu_zero_configurations": 15,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 1,
+        "W": 3,
+        "H": 3,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 7,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 1,
+        "W": 4,
+        "H": 0,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 255,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 1,
+        "W": 4,
+        "H": 1,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 127,
+        "mu_zero_configurations": 127,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 1,
+        "W": 4,
+        "H": 2,
+        "admissible_configurations": 63,
+        "primitive_p_configurations": 63,
+        "mu_zero_configurations": 63,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 11
+      },
+      {
+        "p": 1,
+        "W": 4,
+        "H": 3,
+        "admissible_configurations": 31,
+        "primitive_p_configurations": 31,
+        "mu_zero_configurations": 31,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 1,
+        "W": 4,
+        "H": 4,
+        "admissible_configurations": 16,
+        "primitive_p_configurations": 16,
+        "mu_zero_configurations": 16,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 1,
+        "W": 5,
+        "H": 0,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 1023,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 11
+      },
+      {
+        "p": 1,
+        "W": 5,
+        "H": 1,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 511,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 1,
+        "W": 5,
+        "H": 2,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 255,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 1,
+        "W": 5,
+        "H": 3,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 127,
+        "mu_zero_configurations": 127,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 1,
+        "W": 5,
+        "H": 4,
+        "admissible_configurations": 63,
+        "primitive_p_configurations": 63,
+        "mu_zero_configurations": 63,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 1,
+        "W": 5,
+        "H": 5,
+        "admissible_configurations": 31,
+        "primitive_p_configurations": 31,
+        "mu_zero_configurations": 31,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 0,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 4095,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 1,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 2047,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 2,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 1023,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 3,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 511,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 4,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 255,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 5,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 127,
+        "mu_zero_configurations": 127,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 27
+      },
+      {
+        "p": 1,
+        "W": 6,
+        "H": 6,
+        "admissible_configurations": 64,
+        "primitive_p_configurations": 64,
+        "mu_zero_configurations": 64,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 36
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 0,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 16383,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 1,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 8191,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 2,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 4095,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 3,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 2047,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 34
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 4,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 1023,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 31
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 5,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 511,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 31
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 6,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 255,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 47
+      },
+      {
+        "p": 1,
+        "W": 7,
+        "H": 7,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 127,
+        "mu_zero_configurations": 127,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 56
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 0,
+        "admissible_configurations": 65535,
+        "primitive_p_configurations": 65535,
+        "mu_zero_configurations": 65535,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 1,
+        "admissible_configurations": 32767,
+        "primitive_p_configurations": 32767,
+        "mu_zero_configurations": 32767,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 2,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 16383,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 26
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 3,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 8191,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 35
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 4,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 4095,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 39
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 5,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 2047,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 44
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 6,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 1023,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 60
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 7,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 511,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 78
+      },
+      {
+        "p": 1,
+        "W": 8,
+        "H": 8,
+        "admissible_configurations": 256,
+        "primitive_p_configurations": 256,
+        "mu_zero_configurations": 256,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 79
+      },
+      {
+        "p": 2,
+        "W": 1,
+        "H": 0,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 5
+      },
+      {
+        "p": 2,
+        "W": 1,
+        "H": 1,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 5
+      },
+      {
+        "p": 2,
+        "W": 1,
+        "H": 2,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 2,
+        "W": 1,
+        "H": 3,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 2,
+        "W": 1,
+        "H": 4,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 2,
+        "W": 2,
+        "H": 0,
+        "admissible_configurations": 15,
+        "primitive_p_configurations": 8,
+        "mu_zero_configurations": 15,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 2,
+        "W": 2,
+        "H": 1,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 2,
+        "W": 2,
+        "H": 2,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 11
+      },
+      {
+        "p": 2,
+        "W": 2,
+        "H": 3,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 2,
+        "W": 2,
+        "H": 4,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 2,
+        "W": 3,
+        "H": 0,
+        "admissible_configurations": 63,
+        "primitive_p_configurations": 32,
+        "mu_zero_configurations": 63,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 2,
+        "W": 3,
+        "H": 1,
+        "admissible_configurations": 31,
+        "primitive_p_configurations": 16,
+        "mu_zero_configurations": 31,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 2,
+        "W": 3,
+        "H": 2,
+        "admissible_configurations": 22,
+        "primitive_p_configurations": 15,
+        "mu_zero_configurations": 22,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 2,
+        "W": 3,
+        "H": 3,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 5,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 2,
+        "W": 3,
+        "H": 4,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 2,
+        "W": 4,
+        "H": 0,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 128,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 2,
+        "W": 4,
+        "H": 1,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 64,
+        "mu_zero_configurations": 127,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 2,
+        "W": 4,
+        "H": 2,
+        "admissible_configurations": 63,
+        "primitive_p_configurations": 32,
+        "mu_zero_configurations": 63,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 2,
+        "W": 4,
+        "H": 3,
+        "admissible_configurations": 26,
+        "primitive_p_configurations": 10,
+        "mu_zero_configurations": 22,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 2,
+        "W": 4,
+        "H": 4,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 26
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 0,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 1,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 256,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 2,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 128,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 3,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 64,
+        "mu_zero_configurations": 119,
+        "mu_one_configurations": 8,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 4,
+        "admissible_configurations": 65,
+        "primitive_p_configurations": 34,
+        "mu_zero_configurations": 59,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 33
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 5,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 7,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 43
+      },
+      {
+        "p": 2,
+        "W": 5,
+        "H": 6,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 7,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 87
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 0,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 1,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1024,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 2,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 3,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 256,
+        "mu_zero_configurations": 471,
+        "mu_one_configurations": 40,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 31
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 4,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 128,
+        "mu_zero_configurations": 219,
+        "mu_one_configurations": 36,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 54
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 5,
+        "admissible_configurations": 112,
+        "primitive_p_configurations": 48,
+        "mu_zero_configurations": 82,
+        "mu_one_configurations": 30,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 68
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 6,
+        "admissible_configurations": 30,
+        "primitive_p_configurations": 30,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 30,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 111
+      },
+      {
+        "p": 2,
+        "W": 6,
+        "H": 7,
+        "admissible_configurations": 11,
+        "primitive_p_configurations": 11,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 11,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 135
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 0,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 8192,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 1,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 4096,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 2,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 28
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 3,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1024,
+        "mu_zero_configurations": 1947,
+        "mu_one_configurations": 100,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 37
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 4,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 937,
+        "mu_one_configurations": 86,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 62
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 5,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 256,
+        "mu_zero_configurations": 411,
+        "mu_one_configurations": 100,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 78
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 6,
+        "admissible_configurations": 301,
+        "primitive_p_configurations": 174,
+        "mu_zero_configurations": 208,
+        "mu_one_configurations": 93,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 131
+      },
+      {
+        "p": 2,
+        "W": 7,
+        "H": 7,
+        "admissible_configurations": 67,
+        "primitive_p_configurations": 67,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 67,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 156
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 0,
+        "admissible_configurations": 65535,
+        "primitive_p_configurations": 32768,
+        "mu_zero_configurations": 65535,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 1,
+        "admissible_configurations": 32767,
+        "primitive_p_configurations": 16384,
+        "mu_zero_configurations": 32767,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 2,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 8192,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 30
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 3,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 4096,
+        "mu_zero_configurations": 7936,
+        "mu_one_configurations": 255,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 40
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 4,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 3711,
+        "mu_one_configurations": 384,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 64
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 5,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1024,
+        "mu_zero_configurations": 1633,
+        "mu_one_configurations": 414,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 82
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 6,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 691,
+        "mu_one_configurations": 332,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 142
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 7,
+        "admissible_configurations": 406,
+        "primitive_p_configurations": 150,
+        "mu_zero_configurations": 265,
+        "mu_one_configurations": 141,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 235
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 8,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 440
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 9,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 723
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 10,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 1108
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 11,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 1178
+      },
+      {
+        "p": 2,
+        "W": 8,
+        "H": 12,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 1923
+      },
+      {
+        "p": 3,
+        "W": 0,
+        "H": 0,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 0,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": null,
+        "maximum_injective_state_count": 5
+      },
+      {
+        "p": 3,
+        "W": 0,
+        "H": 1,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 5
+      },
+      {
+        "p": 3,
+        "W": 1,
+        "H": 0,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 5,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 5
+      },
+      {
+        "p": 3,
+        "W": 1,
+        "H": 1,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 6
+      },
+      {
+        "p": 3,
+        "W": 2,
+        "H": 0,
+        "admissible_configurations": 19,
+        "primitive_p_configurations": 10,
+        "mu_zero_configurations": 19,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 3,
+        "W": 2,
+        "H": 1,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 3,
+        "W": 2,
+        "H": 2,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 0,
+        "admissible_configurations": 63,
+        "primitive_p_configurations": 32,
+        "mu_zero_configurations": 63,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 1,
+        "admissible_configurations": 30,
+        "primitive_p_configurations": 23,
+        "mu_zero_configurations": 30,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 2,
+        "admissible_configurations": 11,
+        "primitive_p_configurations": 11,
+        "mu_zero_configurations": 11,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 3,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 4,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 5,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 3,
+        "W": 3,
+        "H": 6,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 0,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 128,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 1,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 96,
+        "mu_zero_configurations": 127,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 2,
+        "admissible_configurations": 57,
+        "primitive_p_configurations": 41,
+        "mu_zero_configurations": 56,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 3,
+        "admissible_configurations": 25,
+        "primitive_p_configurations": 25,
+        "mu_zero_configurations": 24,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 4,
+        "admissible_configurations": 18,
+        "primitive_p_configurations": 18,
+        "mu_zero_configurations": 10,
+        "mu_one_configurations": 8,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 5,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 49
+      },
+      {
+        "p": 3,
+        "W": 4,
+        "H": 6,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 20
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 0,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 1,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 384,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 2,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 192,
+        "mu_zero_configurations": 250,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 3,
+        "admissible_configurations": 137,
+        "primitive_p_configurations": 106,
+        "mu_zero_configurations": 120,
+        "mu_one_configurations": 17,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 4,
+        "admissible_configurations": 65,
+        "primitive_p_configurations": 65,
+        "mu_zero_configurations": 44,
+        "mu_one_configurations": 21,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 29
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 5,
+        "admissible_configurations": 22,
+        "primitive_p_configurations": 22,
+        "mu_zero_configurations": 11,
+        "mu_one_configurations": 11,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 51
+      },
+      {
+        "p": 3,
+        "W": 5,
+        "H": 6,
+        "admissible_configurations": 8,
+        "primitive_p_configurations": 8,
+        "mu_zero_configurations": 5,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 28
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 0,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 1,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1536,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 2,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 768,
+        "mu_zero_configurations": 1012,
+        "mu_one_configurations": 11,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 3,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 384,
+        "mu_zero_configurations": 463,
+        "mu_one_configurations": 48,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 31
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 4,
+        "admissible_configurations": 276,
+        "primitive_p_configurations": 212,
+        "mu_zero_configurations": 180,
+        "mu_one_configurations": 96,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 39
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 5,
+        "admissible_configurations": 81,
+        "primitive_p_configurations": 81,
+        "mu_zero_configurations": 45,
+        "mu_one_configurations": 36,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 58
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 6,
+        "admissible_configurations": 36,
+        "primitive_p_configurations": 36,
+        "mu_zero_configurations": 15,
+        "mu_one_configurations": 21,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 74
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 7,
+        "admissible_configurations": 21,
+        "primitive_p_configurations": 21,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 15,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 143
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 8,
+        "admissible_configurations": 15,
+        "primitive_p_configurations": 15,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 15,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 187
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 9,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 7,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 150
+      },
+      {
+        "p": 3,
+        "W": 6,
+        "H": 10,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 221
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 0,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 8192,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 1,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 6144,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 2,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 3072,
+        "mu_zero_configurations": 4073,
+        "mu_one_configurations": 22,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 23
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 3,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1536,
+        "mu_zero_configurations": 1915,
+        "mu_one_configurations": 132,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 32
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 4,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 768,
+        "mu_zero_configurations": 776,
+        "mu_one_configurations": 247,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 48
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 5,
+        "admissible_configurations": 404,
+        "primitive_p_configurations": 277,
+        "mu_zero_configurations": 296,
+        "mu_one_configurations": 108,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 64
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 6,
+        "admissible_configurations": 157,
+        "primitive_p_configurations": 157,
+        "mu_zero_configurations": 97,
+        "mu_one_configurations": 60,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 125
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 7,
+        "admissible_configurations": 99,
+        "primitive_p_configurations": 99,
+        "mu_zero_configurations": 20,
+        "mu_one_configurations": 79,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 178
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 8,
+        "admissible_configurations": 47,
+        "primitive_p_configurations": 47,
+        "mu_zero_configurations": 5,
+        "mu_one_configurations": 42,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 187
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 9,
+        "admissible_configurations": 24,
+        "primitive_p_configurations": 24,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 24,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 191
+      },
+      {
+        "p": 3,
+        "W": 7,
+        "H": 10,
+        "admissible_configurations": 10,
+        "primitive_p_configurations": 10,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 10,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 236
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 0,
+        "admissible_configurations": 65535,
+        "primitive_p_configurations": 32768,
+        "mu_zero_configurations": 65535,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 1,
+        "admissible_configurations": 32767,
+        "primitive_p_configurations": 24576,
+        "mu_zero_configurations": 32767,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 2,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 12288,
+        "mu_zero_configurations": 16332,
+        "mu_one_configurations": 51,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 26
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 3,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 6144,
+        "mu_zero_configurations": 7718,
+        "mu_one_configurations": 473,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 38
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 4,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 3072,
+        "mu_zero_configurations": 3197,
+        "mu_one_configurations": 898,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 52
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 5,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1536,
+        "mu_zero_configurations": 1327,
+        "mu_one_configurations": 720,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 95
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 6,
+        "admissible_configurations": 1133,
+        "primitive_p_configurations": 877,
+        "mu_zero_configurations": 571,
+        "mu_one_configurations": 562,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 148
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 7,
+        "admissible_configurations": 464,
+        "primitive_p_configurations": 464,
+        "mu_zero_configurations": 86,
+        "mu_one_configurations": 378,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 307
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 8,
+        "admissible_configurations": 151,
+        "primitive_p_configurations": 151,
+        "mu_zero_configurations": 26,
+        "mu_one_configurations": 125,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 405
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 9,
+        "admissible_configurations": 64,
+        "primitive_p_configurations": 64,
+        "mu_zero_configurations": 16,
+        "mu_one_configurations": 48,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 271
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 10,
+        "admissible_configurations": 26,
+        "primitive_p_configurations": 26,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 26,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 292
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 11,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 460
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 12,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 430
+      },
+      {
+        "p": 3,
+        "W": 8,
+        "H": 13,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 5,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 168
+      },
+      {
+        "p": 4,
+        "W": 0,
+        "H": 0,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 0,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": null,
+        "maximum_injective_state_count": 3
+      },
+      {
+        "p": 4,
+        "W": 0,
+        "H": 1,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 6
+      },
+      {
+        "p": 4,
+        "W": 0,
+        "H": 2,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 4,
+        "W": 1,
+        "H": 0,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 6
+      },
+      {
+        "p": 4,
+        "W": 1,
+        "H": 1,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 5,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 4,
+        "W": 1,
+        "H": 2,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 7
+      },
+      {
+        "p": 4,
+        "W": 2,
+        "H": 0,
+        "admissible_configurations": 19,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 19,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 4,
+        "W": 2,
+        "H": 1,
+        "admissible_configurations": 11,
+        "primitive_p_configurations": 9,
+        "mu_zero_configurations": 11,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 4,
+        "W": 2,
+        "H": 2,
+        "admissible_configurations": 4,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 4,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 4,
+        "W": 3,
+        "H": 0,
+        "admissible_configurations": 75,
+        "primitive_p_configurations": 14,
+        "mu_zero_configurations": 75,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 4,
+        "W": 3,
+        "H": 1,
+        "admissible_configurations": 29,
+        "primitive_p_configurations": 24,
+        "mu_zero_configurations": 29,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 11
+      },
+      {
+        "p": 4,
+        "W": 3,
+        "H": 2,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 11
+      },
+      {
+        "p": 4,
+        "W": 3,
+        "H": 3,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 0,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 64,
+        "mu_zero_configurations": 255,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 1,
+        "admissible_configurations": 110,
+        "primitive_p_configurations": 77,
+        "mu_zero_configurations": 110,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 2,
+        "admissible_configurations": 32,
+        "primitive_p_configurations": 30,
+        "mu_zero_configurations": 30,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 3,
+        "admissible_configurations": 8,
+        "primitive_p_configurations": 8,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 4,
+        "admissible_configurations": 4,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 4,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 5,
+        "admissible_configurations": 4,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 4,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 4,
+        "W": 4,
+        "H": 6,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 20
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 0,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 256,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 1,
+        "admissible_configurations": 511,
+        "primitive_p_configurations": 320,
+        "mu_zero_configurations": 511,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 2,
+        "admissible_configurations": 229,
+        "primitive_p_configurations": 164,
+        "mu_zero_configurations": 222,
+        "mu_one_configurations": 7,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 3,
+        "admissible_configurations": 88,
+        "primitive_p_configurations": 81,
+        "mu_zero_configurations": 80,
+        "mu_one_configurations": 8,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 29
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 4,
+        "admissible_configurations": 55,
+        "primitive_p_configurations": 48,
+        "mu_zero_configurations": 51,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 29
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 5,
+        "admissible_configurations": 26,
+        "primitive_p_configurations": 26,
+        "mu_zero_configurations": 22,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 34
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 6,
+        "admissible_configurations": 13,
+        "primitive_p_configurations": 13,
+        "mu_zero_configurations": 9,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 45
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 7,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 4,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 64
+      },
+      {
+        "p": 4,
+        "W": 5,
+        "H": 8,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 39
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 0,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 1024,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 1,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1280,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 2,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 768,
+        "mu_zero_configurations": 1011,
+        "mu_one_configurations": 12,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 23
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 3,
+        "admissible_configurations": 510,
+        "primitive_p_configurations": 398,
+        "mu_zero_configurations": 498,
+        "mu_one_configurations": 12,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 36
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 4,
+        "admissible_configurations": 251,
+        "primitive_p_configurations": 221,
+        "mu_zero_configurations": 190,
+        "mu_one_configurations": 61,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 41
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 5,
+        "admissible_configurations": 142,
+        "primitive_p_configurations": 131,
+        "mu_zero_configurations": 76,
+        "mu_one_configurations": 66,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 99
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 6,
+        "admissible_configurations": 80,
+        "primitive_p_configurations": 80,
+        "mu_zero_configurations": 47,
+        "mu_one_configurations": 33,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 73
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 7,
+        "admissible_configurations": 36,
+        "primitive_p_configurations": 36,
+        "mu_zero_configurations": 24,
+        "mu_one_configurations": 12,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 140
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 8,
+        "admissible_configurations": 18,
+        "primitive_p_configurations": 18,
+        "mu_zero_configurations": 14,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 135
+      },
+      {
+        "p": 4,
+        "W": 6,
+        "H": 9,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 27
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 0,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 4096,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 1,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 5120,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 2,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 3072,
+        "mu_zero_configurations": 4071,
+        "mu_one_configurations": 24,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 3,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1536,
+        "mu_zero_configurations": 2013,
+        "mu_one_configurations": 34,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 37
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 4,
+        "admissible_configurations": 1117,
+        "primitive_p_configurations": 816,
+        "mu_zero_configurations": 910,
+        "mu_one_configurations": 207,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 67
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 5,
+        "admissible_configurations": 594,
+        "primitive_p_configurations": 527,
+        "mu_zero_configurations": 327,
+        "mu_one_configurations": 267,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 119
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 6,
+        "admissible_configurations": 308,
+        "primitive_p_configurations": 308,
+        "mu_zero_configurations": 207,
+        "mu_one_configurations": 101,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 135
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 7,
+        "admissible_configurations": 191,
+        "primitive_p_configurations": 191,
+        "mu_zero_configurations": 141,
+        "mu_one_configurations": 50,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 169
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 8,
+        "admissible_configurations": 95,
+        "primitive_p_configurations": 95,
+        "mu_zero_configurations": 83,
+        "mu_one_configurations": 12,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 217
+      },
+      {
+        "p": 4,
+        "W": 7,
+        "H": 9,
+        "admissible_configurations": 58,
+        "primitive_p_configurations": 58,
+        "mu_zero_configurations": 55,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 380
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 0,
+        "admissible_configurations": 65535,
+        "primitive_p_configurations": 16384,
+        "mu_zero_configurations": 65535,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 20
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 1,
+        "admissible_configurations": 32767,
+        "primitive_p_configurations": 20480,
+        "mu_zero_configurations": 32765,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 2,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 12288,
+        "mu_zero_configurations": 16342,
+        "mu_one_configurations": 41,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 29
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 3,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 6144,
+        "mu_zero_configurations": 8098,
+        "mu_one_configurations": 93,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 51
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 4,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 3072,
+        "mu_zero_configurations": 3299,
+        "mu_one_configurations": 796,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 72
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 5,
+        "admissible_configurations": 2001,
+        "primitive_p_configurations": 1595,
+        "mu_zero_configurations": 1262,
+        "mu_one_configurations": 739,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 158
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 6,
+        "admissible_configurations": 1004,
+        "primitive_p_configurations": 998,
+        "mu_zero_configurations": 625,
+        "mu_one_configurations": 379,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 173
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 7,
+        "admissible_configurations": 602,
+        "primitive_p_configurations": 599,
+        "mu_zero_configurations": 419,
+        "mu_one_configurations": 183,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 403
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 8,
+        "admissible_configurations": 359,
+        "primitive_p_configurations": 356,
+        "mu_zero_configurations": 302,
+        "mu_one_configurations": 57,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 333
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 9,
+        "admissible_configurations": 154,
+        "primitive_p_configurations": 151,
+        "mu_zero_configurations": 113,
+        "mu_one_configurations": 41,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 529
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 10,
+        "admissible_configurations": 39,
+        "primitive_p_configurations": 36,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 36,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 615
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 11,
+        "admissible_configurations": 36,
+        "primitive_p_configurations": 36,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 36,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 812
+      },
+      {
+        "p": 4,
+        "W": 8,
+        "H": 12,
+        "admissible_configurations": 27,
+        "primitive_p_configurations": 27,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 27,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 1438
+      },
+      {
+        "p": 5,
+        "W": 0,
+        "H": 0,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 0,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": null,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 5,
+        "W": 1,
+        "H": 0,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 5,
+        "W": 1,
+        "H": 1,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 5,
+        "W": 1,
+        "H": 2,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 5,
+        "W": 1,
+        "H": 3,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 5,
+        "W": 1,
+        "H": 4,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 5,
+        "W": 1,
+        "H": 5,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 14
+      },
+      {
+        "p": 5,
+        "W": 2,
+        "H": 0,
+        "admissible_configurations": 14,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 14,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 5,
+        "W": 2,
+        "H": 1,
+        "admissible_configurations": 8,
+        "primitive_p_configurations": 8,
+        "mu_zero_configurations": 8,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 9
+      },
+      {
+        "p": 5,
+        "W": 2,
+        "H": 2,
+        "admissible_configurations": 7,
+        "primitive_p_configurations": 7,
+        "mu_zero_configurations": 5,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 10
+      },
+      {
+        "p": 5,
+        "W": 2,
+        "H": 3,
+        "admissible_configurations": 4,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 5,
+        "W": 2,
+        "H": 4,
+        "admissible_configurations": 4,
+        "primitive_p_configurations": 4,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 5,
+        "W": 2,
+        "H": 5,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 5,
+        "W": 3,
+        "H": 0,
+        "admissible_configurations": 59,
+        "primitive_p_configurations": 38,
+        "mu_zero_configurations": 59,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 5,
+        "W": 3,
+        "H": 1,
+        "admissible_configurations": 33,
+        "primitive_p_configurations": 29,
+        "mu_zero_configurations": 33,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 12
+      },
+      {
+        "p": 5,
+        "W": 3,
+        "H": 2,
+        "admissible_configurations": 21,
+        "primitive_p_configurations": 21,
+        "mu_zero_configurations": 19,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 5,
+        "W": 3,
+        "H": 3,
+        "admissible_configurations": 14,
+        "primitive_p_configurations": 14,
+        "mu_zero_configurations": 9,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 5,
+        "W": 3,
+        "H": 4,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 5,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 5,
+        "W": 3,
+        "H": 5,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 5,
+        "W": 4,
+        "H": 0,
+        "admissible_configurations": 239,
+        "primitive_p_configurations": 140,
+        "mu_zero_configurations": 239,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 5,
+        "W": 4,
+        "H": 1,
+        "admissible_configurations": 117,
+        "primitive_p_configurations": 98,
+        "mu_zero_configurations": 117,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 5,
+        "W": 4,
+        "H": 2,
+        "admissible_configurations": 72,
+        "primitive_p_configurations": 72,
+        "mu_zero_configurations": 67,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 5,
+        "W": 4,
+        "H": 3,
+        "admissible_configurations": 40,
+        "primitive_p_configurations": 40,
+        "mu_zero_configurations": 31,
+        "mu_one_configurations": 9,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 5,
+        "W": 4,
+        "H": 4,
+        "admissible_configurations": 18,
+        "primitive_p_configurations": 18,
+        "mu_zero_configurations": 10,
+        "mu_one_configurations": 8,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 26
+      },
+      {
+        "p": 5,
+        "W": 4,
+        "H": 5,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 5,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 0,
+        "admissible_configurations": 1023,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 1023,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 1,
+        "admissible_configurations": 540,
+        "primitive_p_configurations": 391,
+        "mu_zero_configurations": 540,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 2,
+        "admissible_configurations": 272,
+        "primitive_p_configurations": 244,
+        "mu_zero_configurations": 254,
+        "mu_one_configurations": 18,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 3,
+        "admissible_configurations": 153,
+        "primitive_p_configurations": 153,
+        "mu_zero_configurations": 120,
+        "mu_one_configurations": 33,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 4,
+        "admissible_configurations": 82,
+        "primitive_p_configurations": 82,
+        "mu_zero_configurations": 47,
+        "mu_one_configurations": 35,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 34
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 5,
+        "admissible_configurations": 21,
+        "primitive_p_configurations": 21,
+        "mu_zero_configurations": 7,
+        "mu_one_configurations": 14,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 51
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 6,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 58
+      },
+      {
+        "p": 5,
+        "W": 5,
+        "H": 7,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 11
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 0,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 18
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 1,
+        "admissible_configurations": 2047,
+        "primitive_p_configurations": 1536,
+        "mu_zero_configurations": 2047,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 20
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 2,
+        "admissible_configurations": 1104,
+        "primitive_p_configurations": 979,
+        "mu_zero_configurations": 1062,
+        "mu_one_configurations": 42,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 3,
+        "admissible_configurations": 581,
+        "primitive_p_configurations": 581,
+        "mu_zero_configurations": 488,
+        "mu_one_configurations": 93,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 36
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 4,
+        "admissible_configurations": 266,
+        "primitive_p_configurations": 266,
+        "mu_zero_configurations": 167,
+        "mu_one_configurations": 99,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 52
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 5,
+        "admissible_configurations": 87,
+        "primitive_p_configurations": 87,
+        "mu_zero_configurations": 38,
+        "mu_one_configurations": 49,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 80
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 6,
+        "admissible_configurations": 38,
+        "primitive_p_configurations": 38,
+        "mu_zero_configurations": 14,
+        "mu_one_configurations": 24,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 117
+      },
+      {
+        "p": 5,
+        "W": 6,
+        "H": 7,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 79
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 0,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 8192,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 1,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 6144,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 2,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 3584,
+        "mu_zero_configurations": 3985,
+        "mu_one_configurations": 110,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 25
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 3,
+        "admissible_configurations": 2103,
+        "primitive_p_configurations": 1976,
+        "mu_zero_configurations": 1877,
+        "mu_one_configurations": 226,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 40
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 4,
+        "admissible_configurations": 1025,
+        "primitive_p_configurations": 1025,
+        "mu_zero_configurations": 695,
+        "mu_one_configurations": 330,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 61
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 5,
+        "admissible_configurations": 451,
+        "primitive_p_configurations": 451,
+        "mu_zero_configurations": 213,
+        "mu_one_configurations": 238,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 91
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 6,
+        "admissible_configurations": 194,
+        "primitive_p_configurations": 194,
+        "mu_zero_configurations": 97,
+        "mu_one_configurations": 97,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 118
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 7,
+        "admissible_configurations": 106,
+        "primitive_p_configurations": 106,
+        "mu_zero_configurations": 52,
+        "mu_one_configurations": 54,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 171
+      },
+      {
+        "p": 5,
+        "W": 7,
+        "H": 8,
+        "admissible_configurations": 27,
+        "primitive_p_configurations": 27,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 27,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 176
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 0,
+        "admissible_configurations": 65535,
+        "primitive_p_configurations": 32768,
+        "mu_zero_configurations": 65535,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 1,
+        "admissible_configurations": 32767,
+        "primitive_p_configurations": 24576,
+        "mu_zero_configurations": 32767,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 2,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 14336,
+        "mu_zero_configurations": 16097,
+        "mu_one_configurations": 286,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 29
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 3,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 7680,
+        "mu_zero_configurations": 7483,
+        "mu_one_configurations": 708,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 42
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 4,
+        "admissible_configurations": 4030,
+        "primitive_p_configurations": 3774,
+        "mu_zero_configurations": 2900,
+        "mu_one_configurations": 1130,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 76
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 5,
+        "admissible_configurations": 1719,
+        "primitive_p_configurations": 1719,
+        "mu_zero_configurations": 1040,
+        "mu_one_configurations": 679,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 127
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 6,
+        "admissible_configurations": 949,
+        "primitive_p_configurations": 949,
+        "mu_zero_configurations": 538,
+        "mu_one_configurations": 411,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 203
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 7,
+        "admissible_configurations": 439,
+        "primitive_p_configurations": 439,
+        "mu_zero_configurations": 178,
+        "mu_one_configurations": 261,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 328
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 8,
+        "admissible_configurations": 127,
+        "primitive_p_configurations": 127,
+        "mu_zero_configurations": 42,
+        "mu_one_configurations": 85,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 331
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 9,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 251
+      },
+      {
+        "p": 5,
+        "W": 8,
+        "H": 10,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 6,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 326
+      },
+      {
+        "p": 6,
+        "W": 1,
+        "H": 0,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 0,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": null,
+        "maximum_injective_state_count": 8
+      },
+      {
+        "p": 6,
+        "W": 1,
+        "H": 1,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 6,
+        "W": 2,
+        "H": 0,
+        "admissible_configurations": 13,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 13,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 6,
+        "W": 2,
+        "H": 1,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 6,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 6,
+        "W": 2,
+        "H": 2,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 6,
+        "W": 2,
+        "H": 3,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 0,
+        "admissible_configurations": 58,
+        "primitive_p_configurations": 12,
+        "mu_zero_configurations": 58,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 13
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 1,
+        "admissible_configurations": 27,
+        "primitive_p_configurations": 13,
+        "mu_zero_configurations": 27,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 2,
+        "admissible_configurations": 11,
+        "primitive_p_configurations": 9,
+        "mu_zero_configurations": 7,
+        "mu_one_configurations": 4,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 3,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 5,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 23
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 4,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 35
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 5,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 42
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 6,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 61
+      },
+      {
+        "p": 6,
+        "W": 3,
+        "H": 7,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 92
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 0,
+        "admissible_configurations": 265,
+        "primitive_p_configurations": 54,
+        "mu_zero_configurations": 265,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 15
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 1,
+        "admissible_configurations": 139,
+        "primitive_p_configurations": 68,
+        "mu_zero_configurations": 139,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 16
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 2,
+        "admissible_configurations": 43,
+        "primitive_p_configurations": 30,
+        "mu_zero_configurations": 33,
+        "mu_one_configurations": 10,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 3,
+        "admissible_configurations": 22,
+        "primitive_p_configurations": 20,
+        "mu_zero_configurations": 9,
+        "mu_one_configurations": 13,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 28
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 4,
+        "admissible_configurations": 11,
+        "primitive_p_configurations": 11,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 8,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 35
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 5,
+        "admissible_configurations": 6,
+        "primitive_p_configurations": 6,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 53
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 6,
+        "admissible_configurations": 5,
+        "primitive_p_configurations": 5,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 5,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 87
+      },
+      {
+        "p": 6,
+        "W": 4,
+        "H": 7,
+        "admissible_configurations": 2,
+        "primitive_p_configurations": 2,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 2,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 94
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 0,
+        "admissible_configurations": 1057,
+        "primitive_p_configurations": 144,
+        "mu_zero_configurations": 1057,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 17
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 1,
+        "admissible_configurations": 502,
+        "primitive_p_configurations": 228,
+        "mu_zero_configurations": 502,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 19
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 2,
+        "admissible_configurations": 208,
+        "primitive_p_configurations": 127,
+        "mu_zero_configurations": 188,
+        "mu_one_configurations": 20,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 22
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 3,
+        "admissible_configurations": 76,
+        "primitive_p_configurations": 68,
+        "mu_zero_configurations": 49,
+        "mu_one_configurations": 27,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 34
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 4,
+        "admissible_configurations": 36,
+        "primitive_p_configurations": 36,
+        "mu_zero_configurations": 18,
+        "mu_one_configurations": 18,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 40
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 5,
+        "admissible_configurations": 14,
+        "primitive_p_configurations": 14,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 13,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 62
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 6,
+        "admissible_configurations": 8,
+        "primitive_p_configurations": 8,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 8,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 102
+      },
+      {
+        "p": 6,
+        "W": 5,
+        "H": 7,
+        "admissible_configurations": 3,
+        "primitive_p_configurations": 3,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 3,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 112
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 0,
+        "admissible_configurations": 4095,
+        "primitive_p_configurations": 512,
+        "mu_zero_configurations": 4095,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 20
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 1,
+        "admissible_configurations": 2010,
+        "primitive_p_configurations": 880,
+        "mu_zero_configurations": 2010,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 2,
+        "admissible_configurations": 888,
+        "primitive_p_configurations": 605,
+        "mu_zero_configurations": 838,
+        "mu_one_configurations": 50,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 27
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 3,
+        "admissible_configurations": 368,
+        "primitive_p_configurations": 318,
+        "mu_zero_configurations": 305,
+        "mu_one_configurations": 63,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 37
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 4,
+        "admissible_configurations": 179,
+        "primitive_p_configurations": 158,
+        "mu_zero_configurations": 111,
+        "mu_one_configurations": 68,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 62
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 5,
+        "admissible_configurations": 95,
+        "primitive_p_configurations": 80,
+        "mu_zero_configurations": 44,
+        "mu_one_configurations": 51,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 66
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 6,
+        "admissible_configurations": 52,
+        "primitive_p_configurations": 45,
+        "mu_zero_configurations": 3,
+        "mu_one_configurations": 49,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 114
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 7,
+        "admissible_configurations": 35,
+        "primitive_p_configurations": 29,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 34,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 196
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 8,
+        "admissible_configurations": 23,
+        "primitive_p_configurations": 23,
+        "mu_zero_configurations": 1,
+        "mu_one_configurations": 22,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 184
+      },
+      {
+        "p": 6,
+        "W": 6,
+        "H": 9,
+        "admissible_configurations": 1,
+        "primitive_p_configurations": 1,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 1,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 168
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 0,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 16383,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 21
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 1,
+        "admissible_configurations": 8191,
+        "primitive_p_configurations": 3584,
+        "mu_zero_configurations": 8191,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 2,
+        "admissible_configurations": 3780,
+        "primitive_p_configurations": 2679,
+        "mu_zero_configurations": 3641,
+        "mu_one_configurations": 139,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 29
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 3,
+        "admissible_configurations": 1629,
+        "primitive_p_configurations": 1311,
+        "mu_zero_configurations": 1391,
+        "mu_one_configurations": 238,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 42
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 4,
+        "admissible_configurations": 824,
+        "primitive_p_configurations": 725,
+        "mu_zero_configurations": 566,
+        "mu_one_configurations": 258,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 85
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 5,
+        "admissible_configurations": 432,
+        "primitive_p_configurations": 385,
+        "mu_zero_configurations": 225,
+        "mu_one_configurations": 207,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 102
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 6,
+        "admissible_configurations": 253,
+        "primitive_p_configurations": 229,
+        "mu_zero_configurations": 36,
+        "mu_one_configurations": 217,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 134
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 7,
+        "admissible_configurations": 164,
+        "primitive_p_configurations": 154,
+        "mu_zero_configurations": 7,
+        "mu_one_configurations": 157,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 248
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 8,
+        "admissible_configurations": 74,
+        "primitive_p_configurations": 74,
+        "mu_zero_configurations": 2,
+        "mu_one_configurations": 72,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 325
+      },
+      {
+        "p": 6,
+        "W": 7,
+        "H": 9,
+        "admissible_configurations": 13,
+        "primitive_p_configurations": 13,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 13,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 362
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 0,
+        "admissible_configurations": 65535,
+        "primitive_p_configurations": 8192,
+        "mu_zero_configurations": 65535,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 24
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 1,
+        "admissible_configurations": 32767,
+        "primitive_p_configurations": 14336,
+        "mu_zero_configurations": 32767,
+        "mu_one_configurations": 0,
+        "mu_greater_than_one_configurations": 0,
+        "K": 0,
+        "primitive_K": 0,
+        "maximum_injective_state_count": 26
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 2,
+        "admissible_configurations": 16383,
+        "primitive_p_configurations": 11776,
+        "mu_zero_configurations": 15988,
+        "mu_one_configurations": 395,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 32
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 3,
+        "admissible_configurations": 7967,
+        "primitive_p_configurations": 6466,
+        "mu_zero_configurations": 6982,
+        "mu_one_configurations": 985,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 47
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 4,
+        "admissible_configurations": 3993,
+        "primitive_p_configurations": 3523,
+        "mu_zero_configurations": 2903,
+        "mu_one_configurations": 1090,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 86
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 5,
+        "admissible_configurations": 2202,
+        "primitive_p_configurations": 2048,
+        "mu_zero_configurations": 1255,
+        "mu_one_configurations": 947,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 119
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 6,
+        "admissible_configurations": 1200,
+        "primitive_p_configurations": 1133,
+        "mu_zero_configurations": 363,
+        "mu_one_configurations": 837,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 195
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 7,
+        "admissible_configurations": 576,
+        "primitive_p_configurations": 547,
+        "mu_zero_configurations": 100,
+        "mu_one_configurations": 476,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 283
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 8,
+        "admissible_configurations": 255,
+        "primitive_p_configurations": 246,
+        "mu_zero_configurations": 5,
+        "mu_one_configurations": 250,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 379
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 9,
+        "admissible_configurations": 78,
+        "primitive_p_configurations": 72,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 78,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 514
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 10,
+        "admissible_configurations": 46,
+        "primitive_p_configurations": 41,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 46,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 737
+      },
+      {
+        "p": 6,
+        "W": 8,
+        "H": 11,
+        "admissible_configurations": 41,
+        "primitive_p_configurations": 41,
+        "mu_zero_configurations": 0,
+        "mu_one_configurations": 41,
+        "mu_greater_than_one_configurations": 0,
+        "K": 1,
+        "primitive_K": 1,
+        "maximum_injective_state_count": 1496
+      }
+    ],
+    "representative_witnesses": [
+      {
+        "word_integer": 1,
+        "word_left_to_right": "100",
+        "ones": [
+          -1
+        ],
+        "p": 2,
+        "W": 1,
+        "H": 4,
+        "mu": 1,
+        "path": [
+          -3,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            null,
+            1
+          ]
+        ],
+        "witness_sha256": "95bb4b69f90d6fd8f6bcfc60966edf1658b94f79442bfff55b02fa675b2f642c"
+      },
+      {
+        "word_integer": 2,
+        "word_left_to_right": "01000",
+        "ones": [
+          -1
+        ],
+        "p": 2,
+        "W": 2,
+        "H": 4,
+        "mu": 1,
+        "path": [
+          -3,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            null,
+            1
+          ]
+        ],
+        "witness_sha256": "d64c27a4233eea39f936daab155d43a3fd20946e89000d839bc618a209829e3e"
+      },
+      {
+        "word_integer": 4,
+        "word_left_to_right": "0010000",
+        "ones": [
+          -1
+        ],
+        "p": 2,
+        "W": 3,
+        "H": 4,
+        "mu": 1,
+        "path": [
+          -3,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -3,
+              -3
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "ee7c270155213004291743bbb6838730952d12aeda34730d477390969583965f"
+      },
+      {
+        "word_integer": 8,
+        "word_left_to_right": "000100000",
+        "ones": [
+          -1
+        ],
+        "p": 2,
+        "W": 4,
+        "H": 4,
+        "mu": 1,
+        "path": [
+          -3,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -4,
+              -3
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "20366721979b0d15daa360505071d84893e4a058686df16e7beedca7e063ec8c"
+      },
+      {
+        "word_integer": 277,
+        "word_left_to_right": "10101000100",
+        "ones": [
+          -5,
+          -3,
+          -1,
+          3
+        ],
+        "p": 2,
+        "W": 5,
+        "H": 6,
+        "mu": 1,
+        "path": [
+          -7,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            null,
+            1
+          ]
+        ],
+        "witness_sha256": "28d91f5ba5aa9ef19d2789917683c3e58d8a8ecdc41efbbd8326f3f0f4053551"
+      },
+      {
+        "word_integer": 297,
+        "word_left_to_right": "1001010010000",
+        "ones": [
+          -6,
+          -3,
+          -1,
+          2
+        ],
+        "p": 2,
+        "W": 6,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -8,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -5,
+          -4
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            null,
+            1
+          ],
+          [
+            [
+              -6,
+              1
+            ],
+            0
+          ]
+        ],
+        "witness_sha256": "7f7b678a0cfabd94974d8a4630945fc5e688f99bcb030c99ddb6ad90be96ee09"
+      },
+      {
+        "word_integer": 309,
+        "word_left_to_right": "101011001000000",
+        "ones": [
+          -7,
+          -5,
+          -3,
+          -2,
+          1
+        ],
+        "p": 2,
+        "W": 7,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -2
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -7,
+              5
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "4b707bde49320a8932a9dac21ab4191ab7309c3f8ed152a6e72e1f00980c1871"
+      },
+      {
+        "word_integer": 16513,
+        "word_left_to_right": "10000001000000100",
+        "ones": [
+          -8,
+          -1,
+          6
+        ],
+        "p": 2,
+        "W": 8,
+        "H": 12,
+        "mu": 1,
+        "path": [
+          -10,
+          -11,
+          -12,
+          -11,
+          -12,
+          -11,
+          -10,
+          -10,
+          -9,
+          -8,
+          -7,
+          -7,
+          -6
+        ],
+        "path_charge": 5,
+        "labels": [
+          [
+            null,
+            1
+          ],
+          [
+            null,
+            0
+          ],
+          [
+            [
+              -8,
+              -8
+            ],
+            0
+          ],
+          [
+            [
+              -8,
+              -3
+            ],
+            1
+          ],
+          [
+            [
+              -8,
+              4
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "7e580738cad16dad5bfb0168512e813bc93a64fe08f5fe29da0adb43d930f517"
+      },
+      {
+        "word_integer": 114,
+        "word_left_to_right": "0100111",
+        "ones": [
+          -2,
+          1,
+          2,
+          3
+        ],
+        "p": 3,
+        "W": 3,
+        "H": 6,
+        "mu": 1,
+        "path": [
+          -4,
+          -3,
+          -2,
+          -2,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -3,
+              1
+            ],
+            0
+          ],
+          [
+            [
+              -3,
+              1
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "a00c94a05f1b14f428d4ae39c542ac1c389c2a616f044e053ff311944ebbe92a"
+      },
+      {
+        "word_integer": 228,
+        "word_left_to_right": "001001110",
+        "ones": [
+          -2,
+          1,
+          2,
+          3
+        ],
+        "p": 3,
+        "W": 4,
+        "H": 6,
+        "mu": 1,
+        "path": [
+          -4,
+          -3,
+          -2,
+          -2,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -4,
+              1
+            ],
+            0
+          ],
+          [
+            [
+              -4,
+              1
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "4de6b87e1943f349ac54ef09a4f5181fac75446cbd3a9aadd653b8bbd387f7de"
+      },
+      {
+        "word_integer": 456,
+        "word_left_to_right": "00010011100",
+        "ones": [
+          -2,
+          1,
+          2,
+          3
+        ],
+        "p": 3,
+        "W": 5,
+        "H": 6,
+        "mu": 1,
+        "path": [
+          -4,
+          -3,
+          -2,
+          -2,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -5,
+              1
+            ],
+            0
+          ],
+          [
+            [
+              -5,
+              1
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "46d0e03f5104107d5e627d753f09be1d80e050fd691ea65dc19704275a642ed8"
+      },
+      {
+        "word_integer": 289,
+        "word_left_to_right": "1000010010000",
+        "ones": [
+          -6,
+          -1,
+          2
+        ],
+        "p": 3,
+        "W": 6,
+        "H": 10,
+        "mu": 1,
+        "path": [
+          -8,
+          -7,
+          -6,
+          -5,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -6,
+              -2
+            ],
+            1
+          ],
+          [
+            [
+              -6,
+              6
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "89363fc4448a3d615054996d40d660d49d0906690ef057f16291925c4fda6884"
+      },
+      {
+        "word_integer": 578,
+        "word_left_to_right": "010000100100000",
+        "ones": [
+          -6,
+          -1,
+          2
+        ],
+        "p": 3,
+        "W": 7,
+        "H": 10,
+        "mu": 1,
+        "path": [
+          -8,
+          -7,
+          -6,
+          -5,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -7,
+              -2
+            ],
+            1
+          ],
+          [
+            [
+              -7,
+              7
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "bbf18354cde51f9ae39370a4a3275fc40b33cf749c8700798b1a28e13d8a760a"
+      },
+      {
+        "word_integer": 28921,
+        "word_left_to_right": "10011111000011100",
+        "ones": [
+          -8,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          4,
+          5,
+          6
+        ],
+        "p": 3,
+        "W": 8,
+        "H": 13,
+        "mu": 1,
+        "path": [
+          -10,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -3,
+          -2,
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 3,
+        "labels": [
+          [
+            [
+              -8,
+              5
+            ],
+            2
+          ],
+          [
+            [
+              -8,
+              7
+            ],
+            1
+          ],
+          [
+            [
+              -8,
+              8
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "27935d15079407877ef61b5f08c1f3dab73eb4a2dfdb30a653915d87978b4e81"
+      },
+      {
+        "word_integer": 72,
+        "word_left_to_right": "0001001",
+        "ones": [
+          0,
+          3
+        ],
+        "p": 4,
+        "W": 3,
+        "H": 3,
+        "mu": 1,
+        "path": [
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -3,
+              2
+            ],
+            3
+          ]
+        ],
+        "witness_sha256": "a19d8fbb049b88ee6d2eaafd5e292e19130aba3e67e9933375205cd4ab2f0bab"
+      },
+      {
+        "word_integer": 144,
+        "word_left_to_right": "000010010",
+        "ones": [
+          0,
+          3
+        ],
+        "p": 4,
+        "W": 4,
+        "H": 3,
+        "mu": 1,
+        "path": [
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -4,
+              2
+            ],
+            3
+          ]
+        ],
+        "witness_sha256": "ad408d95d0e161ae246cb3fc9710bc060c7d497977a790f05b2166ff16214cbd"
+      },
+      {
+        "word_integer": 527,
+        "word_left_to_right": "11110000010",
+        "ones": [
+          -5,
+          -4,
+          -3,
+          -2,
+          4
+        ],
+        "p": 4,
+        "W": 5,
+        "H": 8,
+        "mu": 1,
+        "path": [
+          -9,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            null,
+            1
+          ],
+          [
+            [
+              -5,
+              1
+            ],
+            2
+          ]
+        ],
+        "witness_sha256": "c08ac10a43717f78d3a3c41fb59ca3a08932fa6eeb3f629873afcfced82cd06f"
+      },
+      {
+        "word_integer": 8085,
+        "word_left_to_right": "1010100111111",
+        "ones": [
+          -6,
+          -4,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "p": 4,
+        "W": 6,
+        "H": 9,
+        "mu": 1,
+        "path": [
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -6,
+              0
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "9efdb8d53092608dae8f2ae0ec0d74c16ddb196845fdeae5f099661cb6d5c033"
+      },
+      {
+        "word_integer": 16170,
+        "word_left_to_right": "010101001111110",
+        "ones": [
+          -6,
+          -4,
+          -2,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "p": 4,
+        "W": 7,
+        "H": 9,
+        "mu": 1,
+        "path": [
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -7,
+              0
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "1d314461e772b96437a5ba2131454ccfac24e9a30ce45dd9eb58ac3fe458e5ae"
+      },
+      {
+        "word_integer": 1919,
+        "word_left_to_right": "11111110111000000",
+        "ones": [
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          0,
+          1,
+          2
+        ],
+        "p": 4,
+        "W": 8,
+        "H": 12,
+        "mu": 1,
+        "path": [
+          -9,
+          -8,
+          -8,
+          -7,
+          -6,
+          -5,
+          -5,
+          -5,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 4,
+        "labels": [
+          [
+            [
+              -8,
+              -6
+            ],
+            2
+          ],
+          [
+            [
+              -8,
+              1
+            ],
+            2
+          ],
+          [
+            [
+              -8,
+              2
+            ],
+            3
+          ],
+          [
+            [
+              -8,
+              3
+            ],
+            0
+          ]
+        ],
+        "witness_sha256": "8a2a754f93f87eba138a2b7e67fd2bb79185228b8eb3421eb7ccd1efc189db47"
+      },
+      {
+        "word_integer": 3,
+        "word_left_to_right": "110",
+        "ones": [
+          -1,
+          0
+        ],
+        "p": 5,
+        "W": 1,
+        "H": 5,
+        "mu": 1,
+        "path": [
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            null,
+            1
+          ]
+        ],
+        "witness_sha256": "08fd652e697b669d3a59b0979cb361b55ccc68db69da0ebc3f87750f85fe4b5a"
+      },
+      {
+        "word_integer": 6,
+        "word_left_to_right": "01100",
+        "ones": [
+          -1,
+          0
+        ],
+        "p": 5,
+        "W": 2,
+        "H": 5,
+        "mu": 1,
+        "path": [
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            null,
+            1
+          ]
+        ],
+        "witness_sha256": "32e650ebbce7330755bb9739b3cea4dcf28703295a2fec189385d60d0c216108"
+      },
+      {
+        "word_integer": 12,
+        "word_left_to_right": "0011000",
+        "ones": [
+          -1,
+          0
+        ],
+        "p": 5,
+        "W": 3,
+        "H": 5,
+        "mu": 1,
+        "path": [
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            null,
+            1
+          ]
+        ],
+        "witness_sha256": "1309751726134417db3c13cc214e8d18bb6e8de97386b98a16c602d2561ac606"
+      },
+      {
+        "word_integer": 24,
+        "word_left_to_right": "000110000",
+        "ones": [
+          -1,
+          0
+        ],
+        "p": 5,
+        "W": 4,
+        "H": 5,
+        "mu": 1,
+        "path": [
+          5,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              4,
+              4
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "c634037417f9fcf863f34c4ae846fdf92c2ce2e13eb7f6a6262829dbde9ec653"
+      },
+      {
+        "word_integer": 13,
+        "word_left_to_right": "10110000000",
+        "ones": [
+          -5,
+          -3,
+          -2
+        ],
+        "p": 5,
+        "W": 5,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -4,
+          -3,
+          -2,
+          -1,
+          -2,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -5,
+              2
+            ],
+            4
+          ],
+          [
+            [
+              -5,
+              2
+            ],
+            0
+          ]
+        ],
+        "witness_sha256": "169fbe96ea9e18fb89b27020be896bea87affc3b9d25c9bf0f65a167031cf83d"
+      },
+      {
+        "word_integer": 26,
+        "word_left_to_right": "0101100000000",
+        "ones": [
+          -5,
+          -3,
+          -2
+        ],
+        "p": 5,
+        "W": 6,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -4,
+          -3,
+          -2,
+          -1,
+          -2,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -6,
+              2
+            ],
+            4
+          ],
+          [
+            [
+              -6,
+              2
+            ],
+            0
+          ]
+        ],
+        "witness_sha256": "19fc4ac1d10363d16e69007e195d0f1351dcb274ff4db7dcff8048f929554e4a"
+      },
+      {
+        "word_integer": 1001,
+        "word_left_to_right": "100101111100000",
+        "ones": [
+          -7,
+          -4,
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "p": 5,
+        "W": 7,
+        "H": 8,
+        "mu": 1,
+        "path": [
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -7,
+              7
+            ],
+            3
+          ]
+        ],
+        "witness_sha256": "074c2a0f4999b1fefb0cac54ead48ece574d97979dc78a5a88fe001a314d6cdc"
+      },
+      {
+        "word_integer": 36549,
+        "word_left_to_right": "10100011011100010",
+        "ones": [
+          -8,
+          -6,
+          -2,
+          -1,
+          1,
+          2,
+          3,
+          7
+        ],
+        "p": 5,
+        "W": 8,
+        "H": 10,
+        "mu": 1,
+        "path": [
+          -9,
+          -8,
+          -7,
+          -6,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -8,
+              -2
+            ],
+            4
+          ],
+          [
+            [
+              -8,
+              1
+            ],
+            1
+          ]
+        ],
+        "witness_sha256": "44dc97aedc2cac90c1ededdbc1b04d72ee8008c049e9c42bdce3d88a3fd60261"
+      },
+      {
+        "word_integer": 31,
+        "word_left_to_right": "11111",
+        "ones": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "p": 6,
+        "W": 2,
+        "H": 3,
+        "mu": 1,
+        "path": [
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        "path_charge": 1,
+        "labels": [
+          [
+            [
+              -2,
+              2
+            ],
+            3
+          ]
+        ],
+        "witness_sha256": "444638e3fdc1bd27b1eb47b1132ebb05a9f895d9ed46231bf4f8694e30667ed6"
+      },
+      {
+        "word_integer": 116,
+        "word_left_to_right": "0010111",
+        "ones": [
+          -1,
+          1,
+          2,
+          3
+        ],
+        "p": 6,
+        "W": 3,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -6,
+          -5,
+          -5,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3
+        ],
+        "path_charge": 3,
+        "labels": [
+          [
+            [
+              -3,
+              -3
+            ],
+            2
+          ],
+          [
+            [
+              -3,
+              -3
+            ],
+            3
+          ],
+          [
+            [
+              -3,
+              0
+            ],
+            5
+          ]
+        ],
+        "witness_sha256": "e0bd6a4a6b2222607241bf294d36f766046f41c3bd53db4ffdafb52e49ca082b"
+      },
+      {
+        "word_integer": 232,
+        "word_left_to_right": "000101110",
+        "ones": [
+          -1,
+          1,
+          2,
+          3
+        ],
+        "p": 6,
+        "W": 4,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -6,
+          -5,
+          -5,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3
+        ],
+        "path_charge": 3,
+        "labels": [
+          [
+            [
+              -4,
+              -3
+            ],
+            2
+          ],
+          [
+            [
+              -4,
+              -3
+            ],
+            3
+          ],
+          [
+            [
+              -4,
+              0
+            ],
+            5
+          ]
+        ],
+        "witness_sha256": "bbd270691279a884dc2d1bcc59ddaef3b4295da529cf2660d16e402791985d3f"
+      },
+      {
+        "word_integer": 464,
+        "word_left_to_right": "00001011100",
+        "ones": [
+          -1,
+          1,
+          2,
+          3
+        ],
+        "p": 6,
+        "W": 5,
+        "H": 7,
+        "mu": 1,
+        "path": [
+          -6,
+          -5,
+          -5,
+          -6,
+          -5,
+          -5,
+          -4,
+          -3
+        ],
+        "path_charge": 3,
+        "labels": [
+          [
+            [
+              -5,
+              -3
+            ],
+            2
+          ],
+          [
+            [
+              -5,
+              -3
+            ],
+            3
+          ],
+          [
+            [
+              -5,
+              0
+            ],
+            5
+          ]
+        ],
+        "witness_sha256": "8a35c0ad2855e34b91fe22ef74aeb0abf56d000e8243d929902749ff47f2fd57"
+      },
+      {
+        "word_integer": 7237,
+        "word_left_to_right": "1010001000111",
+        "ones": [
+          -6,
+          -4,
+          0,
+          4,
+          5,
+          6
+        ],
+        "p": 6,
+        "W": 6,
+        "H": 9,
+        "mu": 1,
+        "path": [
+          -11,
+          -10,
+          -10,
+          -11,
+          -10,
+          -10,
+          -9,
+          -8,
+          -7,
+          -6
+        ],
+        "path_charge": 3,
+        "labels": [
+          [
+            null,
+            2
+          ],
+          [
+            null,
+            3
+          ],
+          [
+            [
+              -6,
+              -5
+            ],
+            5
+          ]
+        ],
+        "witness_sha256": "2035d8600475b2b6bdc8db6723fbd81bba3fd87763dec1da12088d96f5632620"
+      },
+      {
+        "word_integer": 7825,
+        "word_left_to_right": "100010010111100",
+        "ones": [
+          -7,
+          -3,
+          0,
+          2,
+          3,
+          4,
+          5
+        ],
+        "p": 6,
+        "W": 7,
+        "H": 9,
+        "mu": 1,
+        "path": [
+          11,
+          12,
+          11,
+          10,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            null,
+            1
+          ],
+          [
+            [
+              6,
+              7
+            ],
+            4
+          ]
+        ],
+        "witness_sha256": "0c90305ba9b529bde113ec94afe1e0360329d40a2a173f94d0997ca1b9457f28"
+      },
+      {
+        "word_integer": 1215,
+        "word_left_to_right": "11111101001000000",
+        "ones": [
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -1,
+          2
+        ],
+        "p": 6,
+        "W": 8,
+        "H": 11,
+        "mu": 1,
+        "path": [
+          -10,
+          -9,
+          -9,
+          -9,
+          -8,
+          -7,
+          -6,
+          -5,
+          -4,
+          -3,
+          -2,
+          -1
+        ],
+        "path_charge": 2,
+        "labels": [
+          [
+            [
+              -8,
+              -7
+            ],
+            2
+          ],
+          [
+            [
+              -8,
+              -6
+            ],
+            3
+          ]
+        ],
+        "witness_sha256": "8634d91e3ce8e3fa1ec61231327e2797b058463a362e9ff502ac47d07d7c4349"
+      }
+    ],
+    "witness_hashes": [
+      "95bb4b69f90d6fd8f6bcfc60966edf1658b94f79442bfff55b02fa675b2f642c",
+      "d64c27a4233eea39f936daab155d43a3fd20946e89000d839bc618a209829e3e",
+      "ee7c270155213004291743bbb6838730952d12aeda34730d477390969583965f",
+      "20366721979b0d15daa360505071d84893e4a058686df16e7beedca7e063ec8c",
+      "28d91f5ba5aa9ef19d2789917683c3e58d8a8ecdc41efbbd8326f3f0f4053551",
+      "7f7b678a0cfabd94974d8a4630945fc5e688f99bcb030c99ddb6ad90be96ee09",
+      "4b707bde49320a8932a9dac21ab4191ab7309c3f8ed152a6e72e1f00980c1871",
+      "7e580738cad16dad5bfb0168512e813bc93a64fe08f5fe29da0adb43d930f517",
+      "a00c94a05f1b14f428d4ae39c542ac1c389c2a616f044e053ff311944ebbe92a",
+      "4de6b87e1943f349ac54ef09a4f5181fac75446cbd3a9aadd653b8bbd387f7de",
+      "46d0e03f5104107d5e627d753f09be1d80e050fd691ea65dc19704275a642ed8",
+      "89363fc4448a3d615054996d40d660d49d0906690ef057f16291925c4fda6884",
+      "bbf18354cde51f9ae39370a4a3275fc40b33cf749c8700798b1a28e13d8a760a",
+      "27935d15079407877ef61b5f08c1f3dab73eb4a2dfdb30a653915d87978b4e81",
+      "a19d8fbb049b88ee6d2eaafd5e292e19130aba3e67e9933375205cd4ab2f0bab",
+      "ad408d95d0e161ae246cb3fc9710bc060c7d497977a790f05b2166ff16214cbd",
+      "c08ac10a43717f78d3a3c41fb59ca3a08932fa6eeb3f629873afcfced82cd06f",
+      "9efdb8d53092608dae8f2ae0ec0d74c16ddb196845fdeae5f099661cb6d5c033",
+      "1d314461e772b96437a5ba2131454ccfac24e9a30ce45dd9eb58ac3fe458e5ae",
+      "8a2a754f93f87eba138a2b7e67fd2bb79185228b8eb3421eb7ccd1efc189db47",
+      "08fd652e697b669d3a59b0979cb361b55ccc68db69da0ebc3f87750f85fe4b5a",
+      "32e650ebbce7330755bb9739b3cea4dcf28703295a2fec189385d60d0c216108",
+      "1309751726134417db3c13cc214e8d18bb6e8de97386b98a16c602d2561ac606",
+      "c634037417f9fcf863f34c4ae846fdf92c2ce2e13eb7f6a6262829dbde9ec653",
+      "169fbe96ea9e18fb89b27020be896bea87affc3b9d25c9bf0f65a167031cf83d",
+      "19fc4ac1d10363d16e69007e195d0f1351dcb274ff4db7dcff8048f929554e4a",
+      "074c2a0f4999b1fefb0cac54ead48ece574d97979dc78a5a88fe001a314d6cdc",
+      "44dc97aedc2cac90c1ededdbc1b04d72ee8008c049e9c42bdce3d88a3fd60261",
+      "444638e3fdc1bd27b1eb47b1132ebb05a9f895d9ed46231bf4f8694e30667ed6",
+      "e0bd6a4a6b2222607241bf294d36f766046f41c3bd53db4ffdafb52e49ca082b",
+      "bbd270691279a884dc2d1bcc59ddaef3b4295da529cf2660d16e402791985d3f",
+      "8a35c0ad2855e34b91fe22ef74aeb0abf56d000e8243d929902749ff47f2fd57",
+      "2035d8600475b2b6bdc8db6723fbd81bba3fd87763dec1da12088d96f5632620",
+      "0c90305ba9b529bde113ec94afe1e0360329d40a2a173f94d0997ca1b9457f28",
+      "8634d91e3ce8e3fa1ec61231327e2797b058463a362e9ff502ac47d07d7c4349"
+    ]
+  },
+  "result_counts": {
+    "configuration_periods": 1048518,
+    "admissible_instances": 1043919,
+    "injective_failures": 0,
+    "records": 350
+  },
+  "witness_hashes": [
+    "95bb4b69f90d6fd8f6bcfc60966edf1658b94f79442bfff55b02fa675b2f642c",
+    "d64c27a4233eea39f936daab155d43a3fd20946e89000d839bc618a209829e3e",
+    "ee7c270155213004291743bbb6838730952d12aeda34730d477390969583965f",
+    "20366721979b0d15daa360505071d84893e4a058686df16e7beedca7e063ec8c",
+    "28d91f5ba5aa9ef19d2789917683c3e58d8a8ecdc41efbbd8326f3f0f4053551",
+    "7f7b678a0cfabd94974d8a4630945fc5e688f99bcb030c99ddb6ad90be96ee09",
+    "4b707bde49320a8932a9dac21ab4191ab7309c3f8ed152a6e72e1f00980c1871",
+    "7e580738cad16dad5bfb0168512e813bc93a64fe08f5fe29da0adb43d930f517",
+    "a00c94a05f1b14f428d4ae39c542ac1c389c2a616f044e053ff311944ebbe92a",
+    "4de6b87e1943f349ac54ef09a4f5181fac75446cbd3a9aadd653b8bbd387f7de",
+    "46d0e03f5104107d5e627d753f09be1d80e050fd691ea65dc19704275a642ed8",
+    "89363fc4448a3d615054996d40d660d49d0906690ef057f16291925c4fda6884",
+    "bbf18354cde51f9ae39370a4a3275fc40b33cf749c8700798b1a28e13d8a760a",
+    "27935d15079407877ef61b5f08c1f3dab73eb4a2dfdb30a653915d87978b4e81",
+    "a19d8fbb049b88ee6d2eaafd5e292e19130aba3e67e9933375205cd4ab2f0bab",
+    "ad408d95d0e161ae246cb3fc9710bc060c7d497977a790f05b2166ff16214cbd",
+    "c08ac10a43717f78d3a3c41fb59ca3a08932fa6eeb3f629873afcfced82cd06f",
+    "9efdb8d53092608dae8f2ae0ec0d74c16ddb196845fdeae5f099661cb6d5c033",
+    "1d314461e772b96437a5ba2131454ccfac24e9a30ce45dd9eb58ac3fe458e5ae",
+    "8a2a754f93f87eba138a2b7e67fd2bb79185228b8eb3421eb7ccd1efc189db47",
+    "08fd652e697b669d3a59b0979cb361b55ccc68db69da0ebc3f87750f85fe4b5a",
+    "32e650ebbce7330755bb9739b3cea4dcf28703295a2fec189385d60d0c216108",
+    "1309751726134417db3c13cc214e8d18bb6e8de97386b98a16c602d2561ac606",
+    "c634037417f9fcf863f34c4ae846fdf92c2ce2e13eb7f6a6262829dbde9ec653",
+    "169fbe96ea9e18fb89b27020be896bea87affc3b9d25c9bf0f65a167031cf83d",
+    "19fc4ac1d10363d16e69007e195d0f1351dcb274ff4db7dcff8048f929554e4a",
+    "074c2a0f4999b1fefb0cac54ead48ece574d97979dc78a5a88fe001a314d6cdc",
+    "44dc97aedc2cac90c1ededdbc1b04d72ee8008c049e9c42bdce3d88a3fd60261",
+    "444638e3fdc1bd27b1eb47b1132ebb05a9f895d9ed46231bf4f8694e30667ed6",
+    "e0bd6a4a6b2222607241bf294d36f766046f41c3bd53db4ffdafb52e49ca082b",
+    "bbd270691279a884dc2d1bcc59ddaef3b4295da529cf2660d16e402791985d3f",
+    "8a35c0ad2855e34b91fe22ef74aeb0abf56d000e8243d929902749ff47f2fd57",
+    "2035d8600475b2b6bdc8db6723fbd81bba3fd87763dec1da12088d96f5632620",
+    "0c90305ba9b529bde113ec94afe1e0360329d40a2a173f94d0997ca1b9457f28",
+    "8634d91e3ce8e3fa1ec61231327e2797b058463a362e9ff502ac47d07d7c4349"
+  ],
+  "elapsed_seconds": 18.18622848999803
+}
