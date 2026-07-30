@@ -58,15 +58,14 @@ be recorded per output bit; it is not assumed here.
 
 ## Infinite completion map
 
-`CONJECTURED`: If the finite maps are compatible under restriction and every
-output coordinate has finite dependency, their inverse-limit value defines
+`PROVED`: The finite maps are compatible under restriction and every output
+coordinate has finite dependency. Their inverse-limit value defines
 
 \[
 \Phi^\epsilon:\{0,1\}^{\mathbb N}\to\{0,1\}^{\mathbb N}.
 \]
 
-Until the compatibility and dependency proof is supplied, this notation is
-only a target construction, not an assumed object.
+The proof is in `theory/alternating_completion_map.md`.
 
 ## Paired input and output
 
