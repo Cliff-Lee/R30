@@ -111,7 +111,7 @@ The resulting explicit bound is
 
 \[
 H\leq(4p+1)W+5p,\qquad
-M(p,W)\leq(4p+1)W+5p-1.
+M(p,W)\leq(4p+1)W+5p.
 \]
 
 This implication is `CONDITIONAL` on the three exclusions.
