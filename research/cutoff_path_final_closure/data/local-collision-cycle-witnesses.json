@@ -1,12 +1,34 @@
 {
   "claim_status": "PROVED_BOUNDED",
+  "command": "/home/cliff/R30/.venv/bin/python /home/cliff/R30/research/cutoff_path_final_closure/scripts/replay_local_collision_cycles.py",
   "conclusion": "empty, full, negative-proper, and positive-proper charged cone-phase collisions occur on genuine finite-support causal paths, but none of the stored paths is the deterministic closest-target/outward-parent selector",
   "configuration_class": "explicit nonzero configurations supported within [-W,W]",
+  "exact_conventions": {
+    "charged": "|child| >= |parent|",
+    "cone": "[i-t,i+t] intersect [-W,W], with empty as null",
+    "phase": "arrival time modulo p",
+    "selector": "closest negative final defect if present, otherwise closest positive; outward real parent during backtracking"
+  },
+  "parameter_range": {
+    "H": [
+      4,
+      4
+    ],
+    "W_values": [
+      1,
+      10,
+      14
+    ],
+    "p": [
+      2,
+      2
+    ]
+  },
   "python_version": "3.12.3",
   "schema_version": 1,
-  "source_commit": "a8bf370d671492dd81c432d8ec424155a8ad8983",
+  "source_commit": "4b31375fcf139cf29f755f6484b17e898870d59e",
   "source_script": "research/cutoff_path_final_closure/scripts/replay_local_collision_cycles.py",
-  "source_script_sha256": "3195d7b9615c761f3b2115155b2fc005002cd5f200b9a91de46a2e46f1fd5a80",
+  "source_script_sha256": "cafc1c2b24b23c73625b311a8138e62b00abae7192347305eb85b0cfb6e654b5",
   "witness_count": 4,
   "witnesses": [
     {
@@ -198,7 +220,8 @@
         -4
       ],
       "stored_path_is_selector": false,
-      "stored_target": -16
+      "stored_target": -16,
+      "witness_sha256": "d813f618b6ee2582e5f819c22c317dc664c3df85f0b919a94a71823a849d3c9e"
     },
     {
       "H": 4,
@@ -413,7 +436,8 @@
         -4
       ],
       "stored_path_is_selector": false,
-      "stored_target": -16
+      "stored_target": -16,
+      "witness_sha256": "a7ce74c44402a3461bf2961b7c4de037d27e23ebe0a1196c8f89dcc273ce1dec"
     },
     {
       "H": 4,
@@ -628,7 +652,8 @@
         4
       ],
       "stored_path_is_selector": false,
-      "stored_target": 16
+      "stored_target": 16,
+      "witness_sha256": "0b05fee9b52d726f0ab452551312ef56fb3182548ed7247a7b3e2b012146da29"
     },
     {
       "H": 4,
@@ -828,7 +853,8 @@
         -1
       ],
       "stored_path_is_selector": false,
-      "stored_target": 2
+      "stored_target": 2,
+      "witness_sha256": "219b171aace0d757f4f469573592926aff013e148babb743060d1b1e9cf56128"
     }
   ]
 }

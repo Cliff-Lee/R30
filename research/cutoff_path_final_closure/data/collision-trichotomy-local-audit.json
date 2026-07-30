@@ -1,6 +1,14 @@
 {
   "claim_status": "PROVED_BOUNDED",
+  "command": "/home/cliff/R30/.venv/bin/python /home/cliff/R30/research/cutoff_path_final_closure/scripts/verify_collision_trichotomy.py",
   "conclusion": "geometric empty/full/proper trichotomy is exhaustive; proper selector normal form splits into negative 001/00 and positive 100 without forced zero",
+  "exact_conventions": {
+    "charged": "|child| >= |parent|",
+    "collision": "two charged arrivals with equal cone and phase",
+    "cone": "[i-t,i+t] intersect [-W,W], with empty as null",
+    "path_class": "all fixed-sign nearest-neighbour synthetic paths in the stated geometric range; not asserted to be Rule 30 paths",
+    "phase": "arrival time modulo p"
+  },
   "geometric": {
     "claim_status": "PROVED_BOUNDED",
     "counts": {
@@ -73,9 +81,14 @@
         3,
         4
       ]
-    }
+    },
+    "witness_sha256": "ecd43f40d4b7a349306d07492c038cd22be60e539e8ac3a7619e42029435d220"
   },
+  "python_version": "3.12.3",
   "schema_version": 1,
+  "source_commit": "4b31375fcf139cf29f755f6484b17e898870d59e",
+  "source_script": "research/cutoff_path_final_closure/scripts/verify_collision_trichotomy.py",
+  "source_script_sha256": "74944db4b79d76f04fbc0ee5dfa12a948f693e6751a8484883e72913de578be6",
   "truth_table": {
     "negative_001_output_defect_cases": 4,
     "positive_100_output_defect_cases": 8
