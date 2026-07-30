@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import itertools
+import json
 import sys
 from pathlib import Path
 
@@ -115,3 +116,7 @@ def test_synthetic_outer_ray_refutes_abstract_selection() -> None:
         assert all(0 not in layer for layer in layers)
         expected = (horizon + period - 1) // period
         assert exchange.ray_multiplicity(period, width, horizon) == expected
+
+
+def test_complete_payload_is_json_serializable() -> None:
+    json.dumps(exchange.build_payload(("exchange_analysis.py",)))

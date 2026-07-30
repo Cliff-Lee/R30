@@ -395,7 +395,12 @@ def build_payload(command: Sequence[str]) -> dict[str, Any]:
             "p": ray_period,
             "W": ray_width,
             "H": ray_horizon,
-            "layers": ray_layers(ray_period, ray_width, ray_horizon),
+            "layers": tuple(
+                tuple(sorted(layer))
+                for layer in ray_layers(
+                    ray_period, ray_width, ray_horizon
+                )
+            ),
             "unique_path_multiplicity": ray_multiplicity(
                 ray_period, ray_width, ray_horizon
             ),
