@@ -6,24 +6,25 @@
 binary initial row supported in \([-W,W]\) for
 
 \[
-1\leq p\leq6,\qquad 1\leq W\leq8.
+1\leq p\leq6,\qquad 1\leq W\leq9.
 \]
 
 It checks centre comparisons through the inherited first-UNSAT horizon,
-finds no unresolved row, independently recovers all 48 inherited maxima, and
-stores every extremizer on this domain. Evolution uses the campaign's packed
+finds no unresolved row, independently recovers all 54 inherited maxima, and
+stores every extremizer on this domain. This is 699,039 initial rows, each
+tested against all six periods. Evolution uses the campaign's packed
 implementation, which the tests compare exhaustively with a separately
 written literal set-of-cells simulator and with the repository reference
 implementation.
 
 `PROVED_BOUNDED.` On every nonzero row for \(1\leq p\leq6\),
-\(1\leq W\leq7\), the layered disagreement graph contains a path to the first
+\(1\leq W\leq8\), the layered disagreement graph contains a path to the first
 centre defect and its minimum number of non-inward steps is at most \(W\).
-This is 43,681 initial configurations for each of six periods, or 262,086
+This is 174,752 initial configurations for each of six periods, or 1,048,512
 configuration-period tests.
 
-`OBSERVED.` A seeded sample adds 48,000 causal-path tests at
-\(9\leq W\leq12\), with no violation. Seed: `20260730`.
+`OBSERVED.` A seeded sample adds 36,000 causal-path tests at
+\(10\leq W\leq12\), with no violation. Seed: `20260730`.
 
 `PROVED_BOUNDED.` Four asymmetric intervals are exhausted through comparison
 time 48:
@@ -52,3 +53,27 @@ python3 research/fixed_width_rigidity/scripts/phase1.py
 The generator writes through a temporary file and replaces the result only
 after successful completion.
 
+## Label-audit artifacts
+
+`PROVED_BOUNDED.` `causal-label-audit.json` contains 1,048,512 canonical
+minimum-path label tests on \(p\leq6,W\leq8\), all 842 extremizers in that
+domain, exact local transition catalogues, all-path checks for the smallest
+canonical obstructions, and cycle-deletion attempts.
+
+`PROVED_BOUNDED.` `a-cone-phase-independent-small.json` is produced by a
+second literal simulator which imports none of the campaign's other analysis
+modules. It checks every minimum-charge path in 16,338 cases with
+\(p\leq6,W\leq5\).
+
+`PROVED_BOUNDED` / `OBSERVED.` `a-cone-phase-hostile-search.json` contains
+638,374 discriminating tests beyond that domain. It records the first
+\(A\)-cone/phase collision, at \(p=2,W=9\), on one noncanonical minimum path;
+a collision-free minimum path exists for every tested row.
+
+Reproduce these artifacts:
+
+```bash
+python3 research/fixed_width_rigidity/scripts/causal_label_audit.py
+python3 research/fixed_width_rigidity/scripts/verify_a_cone_phase.py
+python3 research/fixed_width_rigidity/scripts/search_a_cone_phase.py
+```

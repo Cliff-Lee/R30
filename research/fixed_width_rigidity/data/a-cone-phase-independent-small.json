@@ -1,0 +1,357 @@
+{
+  "schema_version": 1,
+  "claim_status": "PROVED_BOUNDED",
+  "generated_utc": "2026-07-30T07:30:26Z",
+  "python_version": "3.12.3",
+  "source_script": "research/fixed_width_rigidity/scripts/verify_a_cone_phase.py",
+  "source_script_sha256": "a228d1534a0fabbcc74a055f68ab4bd9e1e08a89f561cce7822764cd6f83dace",
+  "command": "/home/cliff/R30/.venv/bin/python research/fixed_width_rigidity/scripts/verify_a_cone_phase.py",
+  "implementation_independence": "Imports no campaign simulator, path, or label-analysis module; uses literal sparse Rule 30 and an independent all-minimum-path DAG.",
+  "domain": {
+    "p": [
+      1,
+      6
+    ],
+    "W": [
+      1,
+      5
+    ],
+    "path_scope": "every minimum-charge path"
+  },
+  "cases": [
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 1,
+      "W": 1,
+      "rows_checked": 7,
+      "inherited_M_used_as_failure_search_bound": 1,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 0
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 1,
+      "rows_checked": 7,
+      "inherited_M_used_as_failure_search_bound": 4,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 3,
+      "W": 1,
+      "rows_checked": 7,
+      "inherited_M_used_as_failure_search_bound": 1,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 4,
+      "W": 1,
+      "rows_checked": 7,
+      "inherited_M_used_as_failure_search_bound": 2,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 0
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 5,
+      "W": 1,
+      "rows_checked": 7,
+      "inherited_M_used_as_failure_search_bound": 5,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 6,
+      "W": 1,
+      "rows_checked": 7,
+      "inherited_M_used_as_failure_search_bound": 1,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 1,
+      "W": 2,
+      "rows_checked": 31,
+      "inherited_M_used_as_failure_search_bound": 2,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 2,
+      "rows_checked": 31,
+      "inherited_M_used_as_failure_search_bound": 4,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 3,
+      "W": 2,
+      "rows_checked": 31,
+      "inherited_M_used_as_failure_search_bound": 2,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 4,
+      "W": 2,
+      "rows_checked": 31,
+      "inherited_M_used_as_failure_search_bound": 2,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 0
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 5,
+      "W": 2,
+      "rows_checked": 31,
+      "inherited_M_used_as_failure_search_bound": 5,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 6,
+      "W": 2,
+      "rows_checked": 31,
+      "inherited_M_used_as_failure_search_bound": 3,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 1,
+      "W": 3,
+      "rows_checked": 127,
+      "inherited_M_used_as_failure_search_bound": 3,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 3,
+      "rows_checked": 127,
+      "inherited_M_used_as_failure_search_bound": 4,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 3,
+      "W": 3,
+      "rows_checked": 127,
+      "inherited_M_used_as_failure_search_bound": 6,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 4,
+      "W": 3,
+      "rows_checked": 127,
+      "inherited_M_used_as_failure_search_bound": 3,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 5,
+      "W": 3,
+      "rows_checked": 127,
+      "inherited_M_used_as_failure_search_bound": 5,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 6,
+      "W": 3,
+      "rows_checked": 127,
+      "inherited_M_used_as_failure_search_bound": 7,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 1,
+      "W": 4,
+      "rows_checked": 511,
+      "inherited_M_used_as_failure_search_bound": 4,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 4,
+      "rows_checked": 511,
+      "inherited_M_used_as_failure_search_bound": 4,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 3,
+      "W": 4,
+      "rows_checked": 511,
+      "inherited_M_used_as_failure_search_bound": 6,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 4,
+      "W": 4,
+      "rows_checked": 511,
+      "inherited_M_used_as_failure_search_bound": 6,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 2
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 5,
+      "W": 4,
+      "rows_checked": 511,
+      "inherited_M_used_as_failure_search_bound": 5,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 6,
+      "W": 4,
+      "rows_checked": 511,
+      "inherited_M_used_as_failure_search_bound": 7,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 1,
+      "W": 5,
+      "rows_checked": 2047,
+      "inherited_M_used_as_failure_search_bound": 5,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 1
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 5,
+      "rows_checked": 2047,
+      "inherited_M_used_as_failure_search_bound": 6,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 3,
+      "W": 5,
+      "rows_checked": 2047,
+      "inherited_M_used_as_failure_search_bound": 6,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 4,
+      "W": 5,
+      "rows_checked": 2047,
+      "inherited_M_used_as_failure_search_bound": 8,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 5
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 5,
+      "W": 5,
+      "rows_checked": 2047,
+      "inherited_M_used_as_failure_search_bound": 7,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 6,
+      "W": 5,
+      "rows_checked": 2047,
+      "inherited_M_used_as_failure_search_bound": 7,
+      "unresolved_at_inherited_first_unsat": 0,
+      "any_minimum_path_collision_count_capped": 0,
+      "first_collisions": [],
+      "maximum_minimum_charge": 3
+    }
+  ],
+  "total_configuration_period_tests": 16338,
+  "unresolved_total": 0,
+  "colliding_cases": [],
+  "elapsed_seconds": 0.8110191900050268
+}
