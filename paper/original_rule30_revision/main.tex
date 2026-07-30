@@ -1,0 +1,494 @@
+\documentclass[11pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[hidelinks]{hyperref}
+\usepackage[nameinlink,noabbrev]{cleveref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Nzero}{\mathbb N_0}
+
+\hypersetup{
+  pdftitle={Constant finite traces of Rule 30 with asymmetric support},
+  pdfauthor={Cliff Packman}
+}
+
+\title{Constant Finite Traces of Rule 30:\\
+Exact Boundary Reconstruction with Asymmetric Support}
+\author{Cliff Packman\\
+\small Independent researcher\\
+\small Correspondence details supplied separately}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We determine exactly how long a nonzero, finitely supported Rule~30
+configuration can keep one temporal column constant from time zero.  If the
+initial support is contained in the asymmetric interval $[-L,R]$, let
+$M_1(L,R)$ be the greatest inclusive horizon $H$ for which the centre values
+at times $s$ and $s+1$ agree for every $0\leq s\leq H$.  We prove
+\[
+M_1(L,R)=
+\begin{cases}
+L,&R=0\text{ and }L\text{ is even},\\
+L-1,&R=0\text{ and }L\text{ is odd},\\
+\max\{L,R-2\},&R\geq1.
+\end{cases}
+\]
+We also classify and enumerate every extremizer.  The proof evaluates the
+intersection of two constant-trace fibres with both zero support boundaries.
+It uses the classical sideways reconstruction furnished by left permutivity,
+together with an explicit Rule-30-specific formula for the all-zero trace.
+For symmetric support $[-W,W]$ we recover
+$M_1(W,W)=W$, with $2^W$ extremizers for even $W$ and $2^W-1$ for odd $W$.
+The results concern constant finite prefixes only.  They neither establish
+eventual centre-column nonperiodicity nor resolve the corresponding
+finite-support problem for period two.
+\end{abstract}
+
+\section{Introduction}
+
+Rule~30 is the elementary cellular automaton whose local map is
+\[
+f(\ell,c,r)=\ell\mathbin{\mathrm{xor}}(c\mathbin{\mathrm{or}}r).
+\]
+Its space--time diagrams exhibit complicated behaviour even from a single
+occupied cell \citep{wolfram1983statistical}.  Whether the centre column of
+the single-seed diagram is eventually periodic remains open
+\citep{rule30prize,kopra2023rapid}.  We study a narrower quantitative
+question: given a prescribed finite support interval, for how long can the
+centre column be constant from time zero?
+
+This finite-prefix problem separates an exact boundary calculation from the
+unresolved infinite-time question.  Rule~30 is left-permutive, so a temporal
+column and the initial data to its right reconstruct the missing left
+triangle.  This sideways mechanism is classical
+\citep{wolfram1986random,goles2011traced}.  Left permutivity alone, however,
+does not say when the reconstructed initial row also vanishes beyond a
+prescribed left boundary.  Our contribution is an exact calculation of that
+two-boundary compatibility for the two constant trace words.
+
+The principal result, \cref{thm:asymmetric}, treats support in an arbitrary
+interval $[-L,R]$.  Its asymmetry is genuine: Rule~30 is not invariant under
+spatial reflection.  The original symmetric formula and its parity-dependent
+extremizer count become \cref{cor:symmetric}.  The proof has three parts:
+\begin{enumerate}
+  \item finite-cone reconstruction from a trace and a right initial word;
+  \item exact formulas for the reconstructed left row under constant-one and
+  constant-zero traces; and
+  \item identification of the first reconstructed 1 beyond the allowed left
+  boundary.
+\end{enumerate}
+
+Related qualitative theorems of Jen and Kopra exclude two adjacent eventually
+periodic columns for the relevant Rule~30 configurations
+\citep{jen1986global,jen1990aperiodicity,kopra2023rapid}.  They do not give a
+support-dependent bound for a single finite trace.  Conversely, our theorem
+does not imply eventual aperiodicity of one column.  The distinction is
+essential.
+
+\section{Definitions}
+
+A configuration is $x\in\{0,1\}^{\Z}$.  Coordinates increase to the right,
+and the global Rule~30 map is
+\[
+F(x)[i]=f(x[i-1],x[i],x[i+1]).
+\]
+Let $F^0$ be the identity, define the centre trace
+$c_x(t)=F^t(x)[0]$, and put
+$\supp(x)=\{i:x[i]=1\}$.
+
+For $L,R\in\Nzero$, let
+\[
+\mathcal X_{L,R}
+=\{x\ne0:\supp(x)\subseteq[-L,R]\}.
+\]
+Define the inclusive constant-trace horizon
+\[
+M_1(L,R)=
+\sup\left\{
+H\in\Nzero:
+\begin{array}{l}
+\exists x\in\mathcal X_{L,R}\ \text{such that}\\[-2pt]
+c_x(s)=c_x(s+1)\quad(0\leq s\leq H)
+\end{array}
+\right\}.
+\]
+Thus horizon $H$ means that the centre is constant at the $H+2$ times
+$0,\ldots,H+1$.  We use $\sup\varnothing=-1$, although the admissible set in
+our theorem is always nonempty.
+
+For later use define the first even and odd distances strictly beyond $L$:
+\[
+e(L)=\min\{k>L:k\text{ even}\},\qquad
+o(L)=\min\{k>L:k\text{ odd}\}.
+\]
+The unordered pair $\{e(L),o(L)\}$ is $\{L+1,L+2\}$.
+
+\section{Sideways reconstruction}
+
+Write $u_{t,j}=F^t(x)[j]$.  Solving the local rule for its left input gives
+\begin{equation}
+u_{t,j-1}
+=u_{t+1,j}\mathbin{\mathrm{xor}}
+ (u_{t,j}\mathbin{\mathrm{or}}u_{t,j+1}).
+\label{eq:left-inverse}
+\end{equation}
+
+\begin{lemma}[Finite-cone reconstruction]
+\label{lem:reconstruction}
+Fix $T\geq0$, a binary centre word $b_0,\ldots,b_T$, and right initial data
+$r_0,\ldots,r_T$ with $r_0=b_0$.  There is a unique Rule~30 patch on
+\[
+\Delta_T=\{(t,j):0\leq t\leq T,\ |j|\leq T-t\}
+\]
+having $u_{t,0}=b_t$ and $u_{0,j}=r_j$ for $0\leq j\leq T$.  In particular,
+the left initial cells $u_{0,-1},\ldots,u_{0,-T}$ are uniquely determined.
+Every extension of the reconstructed initial interval to a configuration on
+$\Z$ has centre trace $b_0,\ldots,b_T$ through time $T$.
+\end{lemma}
+
+\begin{proof}
+The prescribed initial right word and centre boundary first determine the
+nonnegative half of each shrinking row by forward evolution.  Equation
+\eqref{eq:left-inverse}, applied first at column zero and then successively
+farther left, fills the remaining triangle uniquely.  Each inverse equation
+is equivalent to the corresponding forward Rule~30 equation, so the filled
+array is a genuine patch.
+
+For the extension assertion, use induction on time.  Agreement on
+$[-T,T]$ at time zero implies agreement on $[-(T-1),T-1]$ after one update,
+because every predecessor triple lies in the former interval.  Repeating
+gives agreement on the appropriate row of $\Delta_T$ and hence on the
+centre.
+\end{proof}
+
+The lemma is a finite form of standard one-sided reconstruction for
+permutive cellular automata.  The next proposition is the Rule-30-specific
+boundary calculation used in the main theorem.
+
+\begin{proposition}[The two constant trace fibres]
+\label{prop:constant-fibres}
+Suppose the centre trace is constant through time $T$.
+\begin{enumerate}
+  \item If its value is one, then
+  \[
+  u_{t,-k}=
+  \begin{cases}
+  1,&k\text{ even},\\
+  0,&k\text{ odd},
+  \end{cases}
+  \qquad t+k\leq T.
+  \]
+  \item If its value is zero, define for a right word $r$
+  \[
+  A_k(r)=\bigvee_{i=1}^k r_i,\qquad
+  E_k(r)=r_k\mathbin{\land}\neg A_{k-1}(r),
+  \]
+  with $A_0=E_0=0$.  Then
+  \[
+  u_{t,-k}=
+  \begin{cases}
+  0,&k=0,\\
+  A_k(u_{t,1},\ldots,u_{t,k}),&k\text{ odd},\\
+  E_k(u_{t,1},\ldots,u_{t,k}),&k>0\text{ even},
+  \end{cases}
+  \qquad t+k\leq T.
+  \]
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For a one trace, the centre equation forces column $-1$ to be zero.
+A column that is zero at two consecutive times forces its left and right
+neighbours to agree, while a column that is one at two consecutive times
+forces its left neighbour to be zero.  Induction on $k$ gives the alternating
+formula.
+
+For the zero trace, let $P_0=0$, let $P_k=A_k$ for odd $k$, and let
+$P_k=E_k$ for positive even $k$.  The cases $k=0,1$ follow directly from
+the trace and the centre equation.  Fix a time, put $r_0=0$, and write
+\[
+r'_i=f(r_{i-1},r_i,r_{i+1}).
+\]
+The key prefix identity is
+\begin{equation}
+A_n(r')=A_{n+1}(r).
+\label{eq:prefix}
+\end{equation}
+Indeed, $r'_1,\ldots,r'_n$ are all zero if
+$r_1,\ldots,r_{n+1}$ are all zero.  Conversely,
+$r'_1=f(0,r_1,r_2)=r_1\lor r_2$; if the output prefix vanishes, this forces
+$r_1=r_2=0$, and successive equations force the remaining input prefix to
+vanish.
+
+Using \eqref{eq:left-inverse}, induction reduces the next column to
+\[
+P_{k+1}(r)
+=P_k(r')\mathbin{\mathrm{xor}}
+ \bigl(P_k(r)\mathbin{\mathrm{or}}P_{k-1}(r)\bigr).
+\]
+If $k$ is odd, \eqref{eq:prefix} makes this
+$A_{k+1}\mathbin{\mathrm{xor}}A_k=E_{k+1}$.  If $k$ is even,
+$P_k(r')$ detects a first 1 entering at $k+1$, while
+$P_k(r)\lor P_{k-1}(r)=A_k$; the two disjoint alternatives give
+$A_{k+1}$.  This proves both parity branches.
+\end{proof}
+
+For a zero trace, \cref{prop:constant-fibres} has a useful first-one form.
+If the first positive 1 is at $m$, then the reconstructed negative row is
+zero for $k<m$, is one at $k=m$, and thereafter is one exactly at odd
+distances.  If no positive 1 exists, the whole reconstructed row is zero.
+
+\section{Exact asymmetric support theorem}
+
+\begin{theorem}[Exact asymmetric constant-trace horizon]
+\label{thm:asymmetric}
+For all $L,R\in\Nzero$,
+\[
+M_1(L,R)=
+\begin{cases}
+L,&R=0\text{ and }L\text{ is even},\\
+L-1,&R=0\text{ and }L\text{ is odd},\\
+\max\{L,R-2\},&R\geq1.
+\end{cases}
+\]
+\end{theorem}
+
+\begin{proof}
+Suppose a trace is constant through time $T=H+1$.
+
+For a one trace, \cref{prop:constant-fibres} forces an initial 1 at every
+even negative distance at most $T$.  Since all distances beyond $L$ must be
+zero, necessarily
+\[
+T<e(L),\qquad H\leq e(L)-2.
+\label{eq:one-upper}
+\]
+
+For a zero trace, first consider $T\leq L$.  Then
+$H=T-1\leq L-1$, already no larger than the claimed bound in every case.
+We may therefore assume $T>L$.  The reconstruction now covers every allowed
+negative initial cell.  Nonzeroness requires a first positive 1, say at
+$m\leq R$; otherwise the reconstruction formula makes the centre and every
+allowed negative and positive cell zero.  If
+$m>L$, the first forbidden reconstructed 1 is at distance $m$.  If $m\leq L$,
+the first forbidden reconstructed 1 is at the first odd distance beyond
+$L$, namely $o(L)$.  Therefore a zero trace requires
+\[
+T<
+\begin{cases}
+m,&m>L,\\
+o(L),&m\leq L.
+\end{cases}
+\]
+When $R\geq1$, this yields
+\[
+H\leq\max\{e(L),o(L),R\}-2
+=\max\{L+2,R\}-2
+=\max\{L,R-2\}.
+\label{eq:combined-upper}
+\]
+When $R=0$, the zero branch has only the already separated possibility
+$T\leq L$, hence $H\leq L-1$.  Combining this with
+\eqref{eq:one-upper} gives $L$ for even $L$ and $L-1$ for odd $L$.
+
+It remains to attain these bounds.  For $R=0$, take the alternating
+constant-one negative row truncated at $-L$; it realizes horizon
+$e(L)-2$.  Assume $R\geq1$.  If $L\geq R-2$ and $L$ is even, the same
+constant-one construction realizes horizon $L$.  If $L\geq R-2$ and $L$ is
+odd, prescribe the zero trace and put the first positive 1 at site 1; the
+first forbidden negative 1 is then at $o(L)=L+2$, again giving horizon $L$.
+Finally, if $R-2>L$, use the singleton at site $R$ with zero centre trace.
+Its first positive 1 is at $m=R>L$, so the first forbidden reconstructed
+negative 1 occurs at distance $R$, giving horizon $R-2$.
+\Cref{lem:reconstruction} makes each finite construction a genuine
+Rule~30 orbit through the stated time.  Thus every upper bound is attained.
+\end{proof}
+
+\section{Classification of extremizers}
+
+Let $C(L,R)$ be the number of configurations in $\mathcal X_{L,R}$ attaining
+\cref{thm:asymmetric}.
+
+\begin{theorem}[Asymmetric extremizer count]
+\label{thm:count}
+For all $L,R\geq0$,
+\[
+C(L,R)=
+\begin{cases}
+1,&R=0,\\
+2^R,&0<R<L+2,\ L\text{ even},\\
+2^R-1,&0<R\leq L,\ L\text{ odd},\\
+2^R-2,&R=L+1,\ L\text{ odd},\\
+2^R+1,&R=L+2,\ L\text{ even},\\
+2^R-3,&R=L+2,\ L\text{ odd},\\
+1,&R>L+2.
+\end{cases}
+\]
+\end{theorem}
+
+\begin{proof}
+The one- and zero-trace classes are disjoint.
+
+For a one trace, the negative row and centre are fixed, while all $R$
+positive cells are free.  This contributes $2^R$ extremizers exactly when
+the one-trace horizon $e(L)-2$ equals $M_1(L,R)$.
+
+For a zero trace, let $m$ be the first positive 1.  There are $2^{R-m}$
+right words with this first-one position.  Such a word is extremal exactly
+when its first forbidden negative 1 lies strictly beyond
+$T=M_1(L,R)+1$: equivalently,
+\[
+m\leq L\ \text{and}\ o(L)>T,
+\qquad\text{or}\qquad
+m>L\ \text{and}\ m>T.
+\label{eq:allowed-m}
+\]
+At the maximal horizon, \(T\geq L\), so a zero-trace extremizer with no
+positive 1 would reconstruct the excluded zero configuration.
+If $0<R<L+2$, the maximum is $L$.  For even $L$, only the one trace
+contributes, giving $2^R$.  For odd $L$, \eqref{eq:allowed-m} permits
+$1\leq m\leq\min\{L,R\}$.  Summing $2^{R-m}$ gives $2^R-1$ when $R\leq L$
+and $2^R-2$ when $R=L+1$, since
+\[
+\sum_{m=1}^{R}2^{R-m}=2^R-1,\qquad
+\sum_{m=1}^{L}2^{L+1-m}=2^{L+1}-2.
+\]
+
+If $R=L+2$, the zero branch additionally permits $m=R$.  For even $L$ this
+single zero-trace row joins the $2^R$ one-trace rows.  For odd $L$, summing
+over $m=1,\ldots,L$ and $m=R$ gives
+\[
+\sum_{m=1}^{L}2^{R-m}+1=(2^R-4)+1=2^R-3.
+\]
+
+If $R>L+2$, only $m=R$ satisfies \eqref{eq:allowed-m}, so the unique
+extremizer is the singleton at the right endpoint.  Finally, when $R=0$,
+the unique extremizer is the truncated one-trace pattern.  These cases
+exhaust all rows.
+\end{proof}
+
+\begin{corollary}[Symmetric support]
+\label{cor:symmetric}
+For nonzero configurations supported in $[-W,W]$,
+\[
+M_1(W,W)=W.
+\]
+The number of extremizers is $2^W$ for even $W$ and $2^W-1$ for odd $W$.
+\end{corollary}
+
+\begin{proof}
+Substitute $L=R=W$ in
+\cref{thm:asymmetric,thm:count}.  The case $W=0$ is included.
+\end{proof}
+
+\section{Sharpness and interpretation}
+
+The three regimes have simple extremizers.
+\begin{itemize}
+  \item A left-dominated even interval uses a truncated invariant alternating
+  ray with centre value one.
+  \item A left-dominated odd interval uses a zero centre and a first positive
+  1 near the centre.
+  \item A right-dominated interval has the unique extremizer consisting of a
+  single 1 at the right endpoint.
+\end{itemize}
+The transition at $R=L+2$ is the equality case where the right-end impulse
+and, for even $L$, the entire one-trace fibre attain the same horizon.
+
+The asymmetric formula also shows which assumptions cannot be hidden.
+The two radii are not interchangeable, and reflection is not a Rule~30
+symmetry.  Nonzeroness matters in the zero-trace branch: without it, the zero
+configuration would have an infinite constant trace.  The zero background
+at the left boundary supplies the contradiction, while the right boundary
+limits the possible first-one position.
+
+\section{Relation to known trace results}
+
+Wolfram gave the inverse-in-space identity and described reconstruction from
+two adjacent temporal sequences \citep{wolfram1986random}.  General
+one-sided-permutive finite-trace bijections were later formalized in trace
+language \citep{goles2011traced}.  The reconstruction lemma is therefore
+background rather than a novelty claim.  Wolfram also noted the special
+rigidity of an all-one Rule~30 temporal sequence; our alternating formula is
+an explicit finite-boundary version of that observation.
+
+Jen proved qualitative aperiodicity results for finite Rule~30 seeds,
+notably restrictions on simultaneous periodicity of adjacent columns
+\citep{jen1986global,jen1990aperiodicity}.  Kopra generalized this mechanism
+using rapid left expansivity \citep{kopra2023rapid}.  For Rule~30 the relevant
+published conclusion uses a width-two trace.  None of these results supplies
+the single-column, support-dependent finite cutoff calculated here.
+
+Rowland's one-sided shearing and period propagation concern half-infinite or
+eventually periodic structures \citep{rowland2006local}.  They provide useful
+context but do not determine the intersection of a constant trace fibre with
+two finite-support boundaries.
+
+To the best of our literature audit, the Rule-30-specific constant-zero
+formula, asymmetric cutoff, and extremizer enumeration are not stated in the
+inspected sources.  This is a provisional priority assessment, not a claim
+that the literature search is exhaustive.
+
+\section{Limitations and open questions}
+
+The theorem concerns a constant prefix beginning at time zero.  It does not
+show that an individual centre trace is nonperiodic or not eventually
+periodic.  It does not cover finite perturbations of arbitrary backgrounds.
+
+Blocking time by a period $p>1$ makes a periodic centre trace constant for
+the blocked map, but the blocked local rule has wider dependence.  Extreme
+left permutivity survives; the Rule-30-specific constant-zero formula does
+not automatically survive.  In particular, the complete two-sided
+finite-support problem for an eternally alternating centre remains open.
+Later completion-map calculations provide exact reconstruction and finite
+counterexamples to several naive lifting principles, but no termination or
+nontermination theorem.
+
+The natural open problem suggested by the present paper is to determine
+which nonconstant finite trace words admit a comparably explicit
+two-boundary fibre calculation.  Even the exact period-two problem for
+two-sided finite support is presently unresolved.
+
+\section*{Reproducibility and computational assistance}
+
+The proofs above are independent of computation.  A standalone literal
+Rule~30 implementation exhaustively checks the horizon and count formulas
+for $0\leq L,R\leq5$:
+\begin{verbatim}
+python3 -m pytest -q \
+  research/p_block_lifting/tests/test_reconstructed_left_word.py \
+  -k asymmetric
+\end{verbatim}
+The check is an audit for indexing and case errors, not a premise of the
+theorems.
+
+Computational tools assisted with finite enumeration, symbolic verification,
+counterexample searches, certificate checking in related research, proof
+auditing, and manuscript revision.  Computational observations are
+distinguished from mathematical proofs.  The named author is responsible
+for the definitions, theorem statements, proofs, and final manuscript.
+Automated adversarial checking is not represented as peer review.
+
+\section*{Acknowledgment draft}
+
+An optional acknowledgment of specialist feedback on novelty and exposition
+will be added only after the author has obtained and approved that feedback.
+
+\bibliographystyle{plainnat}
+\bibliography{../references}
+
+\end{document}

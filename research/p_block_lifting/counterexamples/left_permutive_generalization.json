@@ -1,0 +1,15 @@
+{
+  "label": "REFUTED",
+  "claim": "The Rule 30 asymmetric constant-trace formula follows from left permutivity alone.",
+  "counterexample": {
+    "cellular_automaton": "elementary rule 60",
+    "local_rule": "f(left, centre, right) = left XOR centre",
+    "left_permutive": true,
+    "initial_one_sites": [0],
+    "support_interval": [0, 0],
+    "centre_trace": "111111...",
+    "Rule_30_formula_at_L0_R0": 0,
+    "actual_horizon": "infinite"
+  },
+  "proof": "All negative cells remain zero by induction. The centre therefore updates as 0 XOR 1 = 1 forever."
+}

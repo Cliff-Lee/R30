@@ -25,6 +25,12 @@ from finite_support_equivalence import (  # noqa: E402
     triangular_left,
     triangular_solutions,
 )
+from check_asymmetric_p1 import (  # noqa: E402
+    exhaustive_result,
+    exhaustive_horizon,
+    predicted_extremizer_count,
+    predicted_horizon,
+)
 from reconstructed_left_word import (  # noqa: E402
     active_trace_triangle,
     audit_boundary_right_half,
@@ -285,3 +291,26 @@ def test_apparent_termination_counterexamples_revive() -> None:
         word = triangular_left(right, "10", horizon)
         assert word[start - 1 : end] == (0,) * (end - start + 1)
         assert word[revival - 1] == 1
+
+
+def test_asymmetric_period_one_formula_exhaustively() -> None:
+    for left_radius in range(6):
+        for right_radius in range(6):
+            assert exhaustive_horizon(
+                left_radius, right_radius
+            ) == predicted_horizon(left_radius, right_radius)
+            assert exhaustive_result(left_radius, right_radius)[1] == (
+                predicted_extremizer_count(left_radius, right_radius)
+            )
+
+
+def test_left_permutivity_alone_does_not_imply_rule30_formula() -> None:
+    # Elementary rule 60: output = left XOR centre.  It is permutive in
+    # left, but the singleton at the centre has constant trace 1 forever.
+    row = {0: 1}
+    for _ in range(32):
+        assert row.get(0, 0) == 1
+        row = {
+            i: row.get(i - 1, 0) ^ row.get(i, 0)
+            for i in range(-33, 34)
+        }
