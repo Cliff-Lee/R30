@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "claim_discipline": "SOURCE/OBSERVED/CONJECTURED/PROVED/PROVED_BOUNDED/REFUTED/UNKNOWN",
+  "generated_utc": "2026-07-30T07:56:23Z",
+  "python_version": "3.12.3",
+  "source_script": "research/fixed_width_rigidity/scripts/finite_horizon_paths.py",
+  "source_script_sha256": "babede08bd77968da1e45a5004fbdd58ef2cfd911f4d3e154621a1aa4ea2c581",
+  "core_script_sha256": "43a299f7860c36fc6c3c3f21e011138f9049462bad4304268aa99789e4f8b30f",
+  "command": "/home/cliff/R30/.venv/bin/python research/fixed_width_rigidity/scripts/finite_horizon_paths.py",
+  "objective": "finite-horizon causal paths under centre agreement through H, without assuming any later centre defect",
+  "single_seed_family_counterexample": {
+    "p": 3,
+    "H": 5,
+    "W": 10,
+    "initial_ones": [
+      10
+    ],
+    "centre_agrees_through_H": true,
+    "virtual_target_has_real_parent": false,
+    "occupied_boundary_influence_path_to_cutoff": null
+  },
+  "nearest_defect_domains": [
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 1,
+      "W": 3,
+      "configuration_class": "every nonzero row supported in [-W,W]",
+      "path_selection": "nearest layer-H defect, positive sign tie; canonical minimum-charge path with the Phase-1 parent tie rule",
+      "rows_checked": 127,
+      "agreement_cutoffs_checked": 53,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_canonical_collision": null,
+      "first_no_injective_minimum_path": null,
+      "first_canonical_nesting_failure": {
+        "word_integer": 10,
+        "ones": [
+          -2,
+          0
+        ],
+        "earlier_H": 1,
+        "earlier_path": [
+          1,
+          1
+        ],
+        "later_H": 2,
+        "later_path": [
+          -3,
+          -2,
+          -1
+        ]
+      },
+      "charge_bound_violations": [],
+      "virtual_target": {
+        "failure_count": 16,
+        "largest_failure_H": 2,
+        "largest_failure_witness": {
+          "word_integer": 21,
+          "ones": [
+            -3,
+            -1,
+            1
+          ],
+          "H": 2
+        },
+        "first_failure": {
+          "word_integer": 21,
+          "ones": [
+            -3,
+            -1,
+            1
+          ],
+          "H": 1
+        }
+      },
+      "occupied_boundary_influence": {
+        "failure_count": 29,
+        "largest_failure_H": 2,
+        "largest_failure_witness": {
+          "word_integer": 53,
+          "ones": [
+            -3,
+            -1,
+            1,
+            2
+          ],
+          "H": 2
+        },
+        "first_failure": {
+          "word_integer": 1,
+          "ones": [
+            -3
+          ],
+          "H": 1
+        }
+      }
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 3,
+      "configuration_class": "every nonzero row supported in [-W,W]",
+      "path_selection": "nearest layer-H defect, positive sign tie; canonical minimum-charge path with the Phase-1 parent tie rule",
+      "rows_checked": 127,
+      "agreement_cutoffs_checked": 59,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_canonical_collision": null,
+      "first_no_injective_minimum_path": null,
+      "first_canonical_nesting_failure": {
+        "word_integer": 4,
+        "ones": [
+          -1
+        ],
+        "earlier_H": 1,
+        "earlier_path": [
+          1,
+          1
+        ],
+        "later_H": 2,
+        "later_path": [
+          1,
+          2,
+          1
+        ]
+      },
+      "charge_bound_violations": [],
+      "virtual_target": {
+        "failure_count": 13,
+        "largest_failure_H": 2,
+        "largest_failure_witness": {
+          "word_integer": 78,
+          "ones": [
+            -2,
+            -1,
+            0,
+            3
+          ],
+          "H": 2
+        },
+        "first_failure": {
+          "word_integer": 21,
+          "ones": [
+            -3,
+            -1,
+            1
+          ],
+          "H": 1
+        }
+      },
+      "occupied_boundary_influence": {
+        "failure_count": 41,
+        "largest_failure_H": 2,
+        "largest_failure_witness": {
+          "word_integer": 19,
+          "ones": [
+            -3,
+            -2,
+            1
+          ],
+          "H": 2
+        },
+        "first_failure": {
+          "word_integer": 19,
+          "ones": [
+            -3,
+            -2,
+            1
+          ],
+          "H": 2
+        }
+      }
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 4,
+      "W": 5,
+      "configuration_class": "every nonzero row supported in [-W,W]",
+      "path_selection": "nearest layer-H defect, positive sign tie; canonical minimum-charge path with the Phase-1 parent tie rule",
+      "rows_checked": 2047,
+      "agreement_cutoffs_checked": 931,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_canonical_collision": null,
+      "first_no_injective_minimum_path": null,
+      "first_canonical_nesting_failure": {
+        "word_integer": 5,
+        "ones": [
+          -5,
+          -3
+        ],
+        "earlier_H": 1,
+        "earlier_path": [
+          1,
+          1
+        ],
+        "later_H": 2,
+        "later_path": [
+          1,
+          2,
+          1
+        ]
+      },
+      "charge_bound_violations": [],
+      "virtual_target": {
+        "failure_count": 258,
+        "largest_failure_H": 7,
+        "largest_failure_witness": {
+          "word_integer": 527,
+          "ones": [
+            -5,
+            -4,
+            -3,
+            -2,
+            4
+          ],
+          "H": 7
+        },
+        "first_failure": {
+          "word_integer": 16,
+          "ones": [
+            -1
+          ],
+          "H": 1
+        }
+      },
+      "occupied_boundary_influence": {
+        "failure_count": 734,
+        "largest_failure_H": 4,
+        "largest_failure_witness": {
+          "word_integer": 219,
+          "ones": [
+            -5,
+            -4,
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "H": 4
+        },
+        "first_failure": {
+          "word_integer": 5,
+          "ones": [
+            -5,
+            -3
+          ],
+          "H": 1
+        }
+      }
+    },
+    {
+      "claim_status": "PROVED_BOUNDED",
+      "p": 2,
+      "W": 6,
+      "configuration_class": "every nonzero row supported in [-W,W]",
+      "path_selection": "nearest layer-H defect, positive sign tie; canonical minimum-charge path with the Phase-1 parent tie rule",
+      "rows_checked": 8191,
+      "agreement_cutoffs_checked": 3989,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_canonical_collision": null,
+      "first_no_injective_minimum_path": null,
+      "first_canonical_nesting_failure": {
+        "word_integer": 32,
+        "ones": [
+          -1
+        ],
+        "earlier_H": 1,
+        "earlier_path": [
+          1,
+          1
+        ],
+        "later_H": 2,
+        "later_path": [
+          1,
+          2,
+          1
+        ]
+      },
+      "charge_bound_violations": [],
+      "virtual_target": {
+        "failure_count": 1196,
+        "largest_failure_H": 6,
+        "largest_failure_witness": {
+          "word_integer": 297,
+          "ones": [
+            -6,
+            -3,
+            -1,
+            2
+          ],
+          "H": 6
+        },
+        "first_failure": {
+          "word_integer": 1,
+          "ones": [
+            -6
+          ],
+          "H": 1
+        }
+      },
+      "occupied_boundary_influence": {
+        "failure_count": 3754,
+        "largest_failure_H": 5,
+        "largest_failure_witness": {
+          "word_integer": 213,
+          "ones": [
+            -6,
+            -4,
+            -2,
+            0,
+            1
+          ],
+          "H": 5
+        },
+        "first_failure": {
+          "word_integer": 1,
+          "ones": [
+            -6
+          ],
+          "H": 1
+        }
+      }
+    }
+  ],
+  "selected_extremizers": [
+    {
+      "p": 4,
+      "W": 5,
+      "word_integer": 527,
+      "first_failure": 9,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_cutoff_without_injective_minimum_path": null
+    },
+    {
+      "p": 4,
+      "W": 5,
+      "word_integer": 1551,
+      "first_failure": 9,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_cutoff_without_injective_minimum_path": null
+    },
+    {
+      "p": 2,
+      "W": 8,
+      "word_integer": 16513,
+      "first_failure": 13,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_cutoff_without_injective_minimum_path": null
+    },
+    {
+      "p": 2,
+      "W": 8,
+      "word_integer": 49281,
+      "first_failure": 13,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_cutoff_without_injective_minimum_path": null
+    },
+    {
+      "p": 2,
+      "W": 8,
+      "word_integer": 82049,
+      "first_failure": 13,
+      "maximum_canonical_A_cone_phase_multiplicity": 1,
+      "first_cutoff_without_injective_minimum_path": null
+    }
+  ],
+  "outer_ray_example": {
+    "p": 2,
+    "W": 14,
+    "H": 10,
+    "initial_ones": [
+      14
+    ],
+    "centre_agrees_through_H": true,
+    "path": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "charged_label_count": 10,
+    "maximum_A_cone_phase_multiplicity": 5,
+    "labels": [
+      [
+        null,
+        1
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        1
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        1
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        1
+      ],
+      [
+        null,
+        0
+      ],
+      [
+        null,
+        1
+      ],
+      [
+        null,
+        0
+      ]
+    ]
+  },
+  "totals": {
+    "rows_checked": 10492,
+    "agreement_cutoffs_checked": 5032,
+    "charge_bound_violations": 0,
+    "canonical_collision_domains": 0,
+    "no_injective_path_domains": 0
+  },
+  "elapsed_seconds": 0.7164686499963864
+}

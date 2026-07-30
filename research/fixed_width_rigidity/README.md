@@ -14,3 +14,7 @@
 
 `SOURCE.` All research-phase changes remain under this directory. The main
 manuscript is not modified.
+
+`PROVED.` Phase 2 constructs a real finite-horizon disagreement path under
+centre agreement through \(H\), without assuming any later first centre
+defect. See `theory/finite-horizon-causal-paths.md`.

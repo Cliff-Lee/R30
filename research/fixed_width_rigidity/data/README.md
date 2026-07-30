@@ -77,3 +77,30 @@ python3 research/fixed_width_rigidity/scripts/causal_label_audit.py
 python3 research/fixed_width_rigidity/scripts/verify_a_cone_phase.py
 python3 research/fixed_width_rigidity/scripts/search_a_cone_phase.py
 ```
+
+## `finite-horizon-path-audit.json`
+
+`PROVED_BOUNDED.` This Phase-2 artifact compares virtual-target,
+occupied-boundary, real-cutoff, compactness, and nested-path constructions
+without extending the general \(M(p,W)\) grid.
+
+It exhausts 10,492 rows and 5,032 admissible agreement cutoffs only in
+
+\[
+(p,W)=(1,3),(2,3),(4,5),(2,6),
+\]
+
+and replays the five stored extremizers at \((2,8)\) and \((4,5)\).
+
+There were no violations of the proved finite-horizon charge lower bound, no
+canonical nearest-target \(A\)-cone/phase collisions, and no tested
+minimum-path DAG without an injectively labelled path.
+
+`REFUTED.` The artifact also stores admissible counterexamples to the virtual
+target, occupied-boundary, and arbitrary outer-defect constructions.
+
+Reproduce:
+
+```bash
+python3 research/fixed_width_rigidity/scripts/finite_horizon_paths.py
+```
