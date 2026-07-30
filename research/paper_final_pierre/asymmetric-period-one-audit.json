@@ -1,0 +1,273 @@
+{
+  "case_count": 36,
+  "cases": [
+    {
+      "configuration_count": 1,
+      "ell": 0,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 0,
+      "r": 0
+    },
+    {
+      "configuration_count": 3,
+      "ell": 0,
+      "extremizer_count": 2,
+      "maximum_inclusive_horizon": 0,
+      "r": 1
+    },
+    {
+      "configuration_count": 7,
+      "ell": 0,
+      "extremizer_count": 5,
+      "maximum_inclusive_horizon": 0,
+      "r": 2
+    },
+    {
+      "configuration_count": 15,
+      "ell": 0,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 1,
+      "r": 3
+    },
+    {
+      "configuration_count": 31,
+      "ell": 0,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 2,
+      "r": 4
+    },
+    {
+      "configuration_count": 63,
+      "ell": 0,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 3,
+      "r": 5
+    },
+    {
+      "configuration_count": 3,
+      "ell": 1,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 0,
+      "r": 0
+    },
+    {
+      "configuration_count": 7,
+      "ell": 1,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 1,
+      "r": 1
+    },
+    {
+      "configuration_count": 15,
+      "ell": 1,
+      "extremizer_count": 2,
+      "maximum_inclusive_horizon": 1,
+      "r": 2
+    },
+    {
+      "configuration_count": 31,
+      "ell": 1,
+      "extremizer_count": 5,
+      "maximum_inclusive_horizon": 1,
+      "r": 3
+    },
+    {
+      "configuration_count": 63,
+      "ell": 1,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 2,
+      "r": 4
+    },
+    {
+      "configuration_count": 127,
+      "ell": 1,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 3,
+      "r": 5
+    },
+    {
+      "configuration_count": 7,
+      "ell": 2,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 2,
+      "r": 0
+    },
+    {
+      "configuration_count": 15,
+      "ell": 2,
+      "extremizer_count": 2,
+      "maximum_inclusive_horizon": 2,
+      "r": 1
+    },
+    {
+      "configuration_count": 31,
+      "ell": 2,
+      "extremizer_count": 4,
+      "maximum_inclusive_horizon": 2,
+      "r": 2
+    },
+    {
+      "configuration_count": 63,
+      "ell": 2,
+      "extremizer_count": 8,
+      "maximum_inclusive_horizon": 2,
+      "r": 3
+    },
+    {
+      "configuration_count": 127,
+      "ell": 2,
+      "extremizer_count": 17,
+      "maximum_inclusive_horizon": 2,
+      "r": 4
+    },
+    {
+      "configuration_count": 255,
+      "ell": 2,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 3,
+      "r": 5
+    },
+    {
+      "configuration_count": 15,
+      "ell": 3,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 2,
+      "r": 0
+    },
+    {
+      "configuration_count": 31,
+      "ell": 3,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 3,
+      "r": 1
+    },
+    {
+      "configuration_count": 63,
+      "ell": 3,
+      "extremizer_count": 3,
+      "maximum_inclusive_horizon": 3,
+      "r": 2
+    },
+    {
+      "configuration_count": 127,
+      "ell": 3,
+      "extremizer_count": 7,
+      "maximum_inclusive_horizon": 3,
+      "r": 3
+    },
+    {
+      "configuration_count": 255,
+      "ell": 3,
+      "extremizer_count": 14,
+      "maximum_inclusive_horizon": 3,
+      "r": 4
+    },
+    {
+      "configuration_count": 511,
+      "ell": 3,
+      "extremizer_count": 29,
+      "maximum_inclusive_horizon": 3,
+      "r": 5
+    },
+    {
+      "configuration_count": 31,
+      "ell": 4,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 4,
+      "r": 0
+    },
+    {
+      "configuration_count": 63,
+      "ell": 4,
+      "extremizer_count": 2,
+      "maximum_inclusive_horizon": 4,
+      "r": 1
+    },
+    {
+      "configuration_count": 127,
+      "ell": 4,
+      "extremizer_count": 4,
+      "maximum_inclusive_horizon": 4,
+      "r": 2
+    },
+    {
+      "configuration_count": 255,
+      "ell": 4,
+      "extremizer_count": 8,
+      "maximum_inclusive_horizon": 4,
+      "r": 3
+    },
+    {
+      "configuration_count": 511,
+      "ell": 4,
+      "extremizer_count": 16,
+      "maximum_inclusive_horizon": 4,
+      "r": 4
+    },
+    {
+      "configuration_count": 1023,
+      "ell": 4,
+      "extremizer_count": 32,
+      "maximum_inclusive_horizon": 4,
+      "r": 5
+    },
+    {
+      "configuration_count": 63,
+      "ell": 5,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 4,
+      "r": 0
+    },
+    {
+      "configuration_count": 127,
+      "ell": 5,
+      "extremizer_count": 1,
+      "maximum_inclusive_horizon": 5,
+      "r": 1
+    },
+    {
+      "configuration_count": 255,
+      "ell": 5,
+      "extremizer_count": 3,
+      "maximum_inclusive_horizon": 5,
+      "r": 2
+    },
+    {
+      "configuration_count": 511,
+      "ell": 5,
+      "extremizer_count": 7,
+      "maximum_inclusive_horizon": 5,
+      "r": 3
+    },
+    {
+      "configuration_count": 1023,
+      "ell": 5,
+      "extremizer_count": 15,
+      "maximum_inclusive_horizon": 5,
+      "r": 4
+    },
+    {
+      "configuration_count": 2047,
+      "ell": 5,
+      "extremizer_count": 31,
+      "maximum_inclusive_horizon": 5,
+      "r": 5
+    }
+  ],
+  "configuration_count": 7902,
+  "horizon": "inclusive H: c(t)=c(t+1) for 0<=t<=H",
+  "range": {
+    "ell": [
+      0,
+      5
+    ],
+    "r": [
+      0,
+      5
+    ]
+  },
+  "rule": "left XOR (centre OR right)",
+  "source_script_sha256": "06238af07d0aa58d4bb3892bddbaa668d220877eaffafa480ba24bfb37a459f0",
+  "status": "PROVED_BOUNDED",
+  "support": "nonzero configurations supported within [-ell,r]"
+}
