@@ -1,0 +1,32 @@
+{
+  "campaign_commit_checked": "6c12779208b3f42757c70436d3cce01699f1e621",
+  "checker": "independent literal Rule 30 truth-table enumeration",
+  "coordinate_convention": "word sites 0,...,n-1 increase rightward; neighbours are modulo n",
+  "counts_by_ring_size": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 7
+  },
+  "minimum_ring_size": 7,
+  "property": "on the eventual cycle, site 0 has least temporal period 2 and site 1 is not invariant under temporal shift 2",
+  "status": "PASS",
+  "width_two_inverse_truth_table_checks": 8,
+  "witness": {
+    "centre_least_period": 2,
+    "centre_site": 0,
+    "centre_trace": "1010",
+    "cycle": [
+      "1111101",
+      "0000001",
+      "1000011",
+      "0100110"
+    ],
+    "right_least_period": 4,
+    "right_neighbour_site": 1,
+    "right_trace": "1001"
+  }
+}

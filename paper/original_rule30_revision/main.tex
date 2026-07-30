@@ -53,9 +53,12 @@ It uses the classical sideways reconstruction furnished by left permutivity,
 together with an explicit Rule-30-specific formula for the all-zero trace.
 For symmetric support $[-W,W]$ we recover
 $M_1(W,W)=W$, with $2^W$ extremizers for even $W$ and $2^W-1$ for odd $W$.
-The results concern constant finite prefixes only.  They neither establish
-eventual centre-column nonperiodicity nor resolve the corresponding
-finite-support problem for period two.
+We also identify the precise limitation of a natural period-two extension:
+an explicit spatially period-seven orbit has an exact period-two centre
+trace but an adjacent trace of exact period four.  Thus width-one periodic
+data alone does not provide the width-two periodicity required by existing
+propagation arguments.  The witness is not finite support, and the
+finite-support period-two question remains open.
 \end{abstract}
 
 \section{Introduction}
@@ -92,6 +95,14 @@ extremizer count become \cref{cor:symmetric}.  The proof has three parts:
   boundary.
 \end{enumerate}
 
+Known Rule~30 aperiodicity machinery acts on width-two traces.  A tempting
+route to period two is therefore to lift a periodic centre column to a
+periodic adjacent column and then propagate left.  We show in
+\cref{sec:p2-obstruction} that this lift fails on the unrestricted full
+shift: a spatially period-seven orbit has an alternating centre but a
+right-neighbour trace of exact period four.  Thus any successful lift for
+finite seeds would need an additional finite-support or boundary hypothesis.
+
 Related qualitative theorems of Jen and Kopra exclude two adjacent eventually
 periodic columns for the relevant Rule~30 configurations
 \citep{jen1986global,jen1990aperiodicity,kopra2023rapid}.  They do not give a
@@ -109,6 +120,13 @@ F(x)[i]=f(x[i-1],x[i],x[i+1]).
 Let $F^0$ be the identity, define the centre trace
 $c_x(t)=F^t(x)[0]$, and put
 $\supp(x)=\{i:x[i]=1\}$.
+
+We call $\{0,1\}^{\Z}$ the \emph{full shift}.  A spatially periodic
+configuration is a full-shift configuration obtained by repeating a finite
+ring word.  It has \emph{finite support} only when all but finitely many
+cells are zero.  An \emph{eventual-zero tail} is a one-sided tail that is
+zero beyond some finite site.  A finite-height patch, such as the triangle
+below, is a bounded spacetime object and is not by itself an infinite orbit.
 
 For $L,R\in\Nzero$, let
 \[
@@ -395,6 +413,122 @@ Substitute $L=R=W$ in
 \cref{thm:asymmetric,thm:count}.  The case $W=0$ is included.
 \end{proof}
 
+\section{Why width-one period-two lifting fails}
+\label{sec:p2-obstruction}
+
+The exact inverse used above also marks a positive boundary: two genuine
+adjacent temporal traces determine everything to their left, whereas one
+trace does not determine the missing neighbour.
+
+\begin{proposition}[Left reconstruction from a width-two trace]
+\label{prop:width-two-reconstruction}
+Let $(x_i^t)_{i\in\Z,t\geq0}$ be a genuine Rule~30 spacetime.  The complete
+centre and right-neighbour traces
+$(x_i^t)_{t\geq0}$ and $(x_{i+1}^t)_{t\geq0}$ uniquely determine every
+column strictly to their left.  Explicitly,
+\begin{equation}
+x_{i-1}^t=x_i^{t+1}\mathbin{\mathrm{xor}}
+  (x_i^t\mathbin{\mathrm{or}}x_{i+1}^t).
+\label{eq:width-two-inverse}
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+For each $t$, \eqref{eq:width-two-inverse} is the literal inverse of
+$x_i^{t+1}=f(x_{i-1}^t,x_i^t,x_{i+1}^t)$ in its left input, so the two
+given columns determine column $i-1$.  The newly known adjacent pair
+$(i-1,i)$ then determines column $i-2$ by the same identity.  Induction
+reconstructs columns $i-3,i-4,\ldots$.  This is a uniqueness theorem for a
+genuine compatible width-two trace; it makes no existence claim for an
+arbitrary pair of binary sequences and determines nothing to the right.
+\end{proof}
+
+This inverse mechanism is classical \citep{wolfram1986random} and is not a
+novelty claim.  The contrast with width one can be stated exactly.
+
+\begin{proposition}[Width-one completion ambiguity]
+\label{prop:width-one-ambiguity}
+Every prescribed infinite binary centre trace has exactly
+$2^{\aleph_0}$ full-shift Rule~30 completions.
+\end{proposition}
+
+\begin{proof}
+Fix the centre trace and choose an arbitrary initial right half
+$(x_j^0)_{j\geq1}$.  Evolve that half-line using the prescribed centre as
+its left boundary, and then apply \eqref{eq:width-two-inverse} successively
+to construct columns $-1,-2,\ldots$.  Every local Rule~30 equation now
+holds, so the time-zero row and determinism give a genuine full-shift orbit.
+Distinct initial right halves give distinct configurations.  There are
+$2^{\aleph_0}$ such halves and at most $2^{\aleph_0}$ full-shift
+configurations, proving the assertion.  No finite-support conclusion is
+implied.
+\end{proof}
+
+\begin{proposition}[A width-one period-two obstruction]
+\label{prop:period-two-obstruction}
+There is a spatially period-seven Rule~30 orbit on the full shift whose
+centre trace has least temporal period two and whose right-neighbour trace
+has least temporal period four.  Consequently, period-two width-one data
+does not force its adjacent trace to be eventually period two on the
+unrestricted full shift.
+\end{proposition}
+
+\begin{proof}
+Let the seven symbols in each displayed word occupy residues
+$0,1,\ldots,6$ from left to right, and repeat the word periodically on
+$\Z$.  At time zero take $w^0=1111101$.  Applying the literal Rule~30 table
+to cyclic triples gives
+\[
+1111101\longmapsto0000001\longmapsto1000011
+\longmapsto0100110\longmapsto1111101.
+\]
+Because reduction modulo seven preserves every radius-one neighbourhood,
+these ring transitions are exact transitions of the spatially periodic
+full-shift configurations.  We call residue $0$ the centre and residue $1$
+its right neighbour.  Reading those two coordinates gives
+\[
+\begin{array}{c|cccc}
+t\bmod4&0&1&2&3\\ \hline
+x_0^t&1&0&1&0\\
+x_1^t&1&0&0&1
+\end{array}
+\]
+The centre word $1010$ alternates and is not constant, so its least period
+is exactly two.  The neighbour word $1001$ repeats after four steps.  It is
+not constant, and it does not have period two because
+$x_1^0=1\ne0=x_1^2$ (also $x_1^1=0\ne1=x_1^3$).  Its least period is
+therefore exactly four.  Moreover these disagreements recur every four
+steps, so the neighbour is not eventually period two.
+\end{proof}
+
+\paragraph{Scope.}
+The witness is a spatially periodic, exact infinite full-shift orbit.  Since
+its nonzero seven-bit word repeats in both directions, it is not finite
+support and has no eventual-zero tail on either side.  It therefore does
+not settle the finite-support $p=2$ question.  Whether a finite-support
+Rule~30 configuration can have an eternal alternating centre remains open.
+
+\begin{proposition}[Finite exhaustive minimality]
+\label{prop:ring-minimality}
+Seven is the least ring size having the following property: on an eventual
+temporal cycle, site $0$ has least period two while site $1$ is not invariant
+under temporal shift two.
+\end{proposition}
+
+\begin{proof}[Computer-assisted finite proof]
+All $2^n$ binary ring states were exhaustively enumerated for each
+$1\leq n\leq6$, and each state was followed to its eventual cycle.  None
+has the stated property; the displayed size-seven cycle does.  The campaign
+used two independently written local-rule implementations---the literal
+eight-row table and $\ell\mathbin{\mathrm{xor}}(c\mathbin{\mathrm{or}}r)$---
+which agreed, and it checked exact temporal least periods rather than only
+nonminimal periods.  An independently written literal-table checker, its
+tests, and a machine-readable report are archived with the manuscript in
+\texttt{support/}.  This is a finite exhaustive minimality result for the
+stated ring property, not an analytic classification of smaller rings or a
+finite-support theorem.
+\end{proof}
+
 \section{Sharpness and interpretation}
 
 The three regimes have simple extremizers.
@@ -430,8 +564,10 @@ Jen proved qualitative aperiodicity results for finite Rule~30 seeds,
 notably restrictions on simultaneous periodicity of adjacent columns
 \citep{jen1986global,jen1990aperiodicity}.  Kopra generalized this mechanism
 using rapid left expansivity \citep{kopra2023rapid}.  For Rule~30 the relevant
-published conclusion uses a width-two trace.  None of these results supplies
-the single-column, support-dependent finite cutoff calculated here.
+published conclusion uses a width-two trace, precisely the data in
+\cref{prop:width-two-reconstruction}.  None of these results supplies the
+single-column, support-dependent finite cutoff calculated here or a theorem
+lifting one periodic column to two.
 
 Rowland's one-sided shearing and period propagation concern half-infinite or
 eventually periodic structures \citep{rowland2006local}.  They provide useful
@@ -439,9 +575,13 @@ context but do not determine the intersection of a constant trace fibre with
 two finite-support boundaries.
 
 To the best of our literature audit, the Rule-30-specific constant-zero
-formula, asymmetric cutoff, and extremizer enumeration are not stated in the
-inspected sources.  This is a provisional priority assessment, not a claim
-that the literature search is exhaustive.
+formula, asymmetric cutoff, extremizer enumeration, and minimal finite-ring
+property in \cref{prop:ring-minimality} are not stated in the inspected
+sources.  The contribution is an exact asymmetric finite-support period-one
+theorem, subject to specialist novelty confirmation, together with a sharply
+scoped obstruction to unrestricted width-one-to-width-two period-two
+lifting.  These are provisional priority assessments, not unconditional
+claims that the literature search is exhaustive.
 
 \section{Limitations and open questions}
 
@@ -452,11 +592,12 @@ periodic.  It does not cover finite perturbations of arbitrary backgrounds.
 Blocking time by a period $p>1$ makes a periodic centre trace constant for
 the blocked map, but the blocked local rule has wider dependence.  Extreme
 left permutivity survives; the Rule-30-specific constant-zero formula does
-not automatically survive.  In particular, the complete two-sided
-finite-support problem for an eternally alternating centre remains open.
-Later completion-map calculations provide exact reconstruction and finite
-counterexamples to several naive lifting principles, but no termination or
-nontermination theorem.
+not automatically survive.  The obstruction in
+\cref{prop:period-two-obstruction} rules out an unrestricted full-shift
+theorem asserting that a period-two centre forces an eventually-period-two
+neighbour.  Its spatially periodic configuration has neither finite support
+nor eventual-zero tails, so the complete two-sided finite-support problem
+for an eternally alternating centre remains open.
 
 The natural open problem suggested by the present paper is to determine
 which nonconstant finite trace words admit a comparably explicit
@@ -465,9 +606,10 @@ two-sided finite support is presently unresolved.
 
 \section*{Reproducibility and computational assistance}
 
-The proofs above are independent of computation.  A standalone literal
-Rule~30 implementation exhaustively checks the horizon and count formulas
-for $0\leq L,R\leq5$:
+The analytic period-one, reconstruction, completion, and explicit-witness
+proofs above are independent of computation.  A standalone literal Rule~30
+implementation exhaustively checks the horizon and count formulas for
+$0\leq L,R\leq5$:
 \begin{verbatim}
 python3 -m pytest -q \
   research/p_block_lifting/tests/test_reconstructed_left_word.py \
@@ -475,6 +617,16 @@ python3 -m pytest -q \
 \end{verbatim}
 The check is an audit for indexing and case errors, not a premise of the
 theorems.
+
+The finite minimality assertion in \cref{prop:ring-minimality} is the one
+computer-assisted proposition.  Its independent manuscript checker is run
+with
+\begin{verbatim}
+python3 -m pytest -q \
+  paper/original_rule30_revision/support/tests
+\end{verbatim}
+The adjacent JSON report records the exact property, orbit, least periods,
+and per-size enumeration counts.
 
 Computational tools assisted with finite enumeration, symbolic verification,
 counterexample searches, certificate checking in related research, proof
