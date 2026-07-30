@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "claim_status": "PROVED_BOUNDED",
+  "generated_utc": "2026-07-30T08:18:59Z",
+  "python_version": "3.12.3",
+  "source_commit": "48f06d4c98327b7c68ba681c3e53a7447d20f8f9",
+  "source_script": "research/cutoff_path_selection/scripts/audit_inherited.py",
+  "source_script_sha256": "499fc5f712d3b29d23efb9258b26e844df4b0fdf41c43e7aa2cbfb83990dfdd6",
+  "inherited_script_sha256": "babede08bd77968da1e45a5004fbdd58ef2cfd911f4d3e154621a1aa4ea2c581",
+  "inherited_artifact_sha256": "4e86b13477bf2243fe1242ff5ef81b1f255e11e0ac4173d90dea0c6109197fd9",
+  "command": "/home/cliff/R30/.venv/bin/python research/cutoff_path_selection/scripts/audit_inherited.py",
+  "conventions": {
+    "finite_support": "nonzero row identically zero outside [-W,W]",
+    "inclusive_horizon": "d_0(t)=0 for every integer 0<=t<=H",
+    "defect_parent": "(j,t-1) with d_j(t-1)=1 and |i-j|<=1; no active-derivative condition is imposed",
+    "off_centre_path": "d_{i_t}(t)=1, i_t!=0, |i_t-i_{t-1}|<=1",
+    "charged_arrival": "|i_t|>=|i_{t-1}| for t>=1",
+    "minimum_charge": "minimum number of charged arrivals",
+    "nearest_target": "minimum |i| among layer-H defects, positive coordinate tie",
+    "cone_phase_label": "([i_t-t,i_t+t] intersect [-W,W], t mod p), charged arrivals only"
+  },
+  "parameter_range": {
+    "rule30": {
+      "W": [
+        0,
+        4
+      ],
+      "p": [
+        1,
+        4
+      ],
+      "H": [
+        0,
+        12
+      ]
+    },
+    "synthetic_level": "standard",
+    "nested_cones": {
+      "W": [
+        0,
+        3
+      ],
+      "p": [
+        1,
+        4
+      ],
+      "H": [
+        0,
+        6
+      ]
+    }
+  },
+  "rule30_audit": {
+    "claim_status": "PROVED_BOUNDED",
+    "maximum_width": 4,
+    "maximum_period": 4,
+    "inclusive_horizon_cap": 12,
+    "nonzero_configurations": 677,
+    "configuration_periods": 2708,
+    "agreement_cutoffs": 2482,
+    "child_vertices_checked": 14070,
+    "cutoffs_with_positive_charge_lower_bound": 1,
+    "failure_count": 0,
+    "first_failures": []
+  },
+  "synthetic_dag_audit": {
+    "claim_status": "PROVED_BOUNDED",
+    "level": "standard",
+    "families": [
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "coordinates": [
+          -1,
+          0,
+          1
+        ],
+        "final_time": 3,
+        "periods": [
+          1,
+          2
+        ],
+        "layered_graphs": 2401,
+        "reachable_targets": 3404,
+        "paths_compared": 10496,
+        "injectivity_comparisons": 6808,
+        "failure_count": 0,
+        "first_failures": []
+      },
+      {
+        "claim_status": "PROVED_BOUNDED",
+        "coordinates": [
+          -2,
+          -1,
+          0,
+          1,
+          2
+        ],
+        "final_time": 2,
+        "periods": [
+          1,
+          2
+        ],
+        "layered_graphs": 29791,
+        "reachable_targets": 59008,
+        "paths_compared": 143360,
+        "injectivity_comparisons": 118016,
+        "failure_count": 0,
+        "first_failures": []
+      }
+    ],
+    "layered_graphs": 32192,
+    "reachable_targets": 62412,
+    "paths_compared": 153856,
+    "injectivity_comparisons": 124824,
+    "failure_count": 0
+  },
+  "nested_cone_audit": {
+    "claim_status": "PROVED_BOUNDED",
+    "maximum_width": 3,
+    "maximum_period": 4,
+    "maximum_horizon": 6,
+    "nearest_neighbour_paths": 34976,
+    "charged_label_occurrences": 544840,
+    "failure_count": 0,
+    "first_failures": []
+  },
+  "result_counts": {
+    "total_failures": 0,
+    "agreement_cutoffs": 2482,
+    "synthetic_paths_compared": 153856,
+    "geometric_paths_checked": 34976
+  },
+  "witness_hashes": [],
+  "elapsed_seconds": 2.795081009011483
+}
