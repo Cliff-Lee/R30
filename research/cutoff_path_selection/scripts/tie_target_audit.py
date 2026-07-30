@@ -91,9 +91,35 @@ def analyze_layers(
     layers: Sequence[Iterable[int]], period: int, width: int
 ) -> dict[str, Any]:
     targets = nearest_radius_targets(layers[-1])
-    results = tuple(
-        target_paths(layers, period, width, target) for target in targets
+    nearest_radius = abs(targets[0])
+    ordered_targets = tuple(
+        sorted(layers[-1], key=lambda coordinate: (abs(coordinate), coordinate))
     )
+    cached: dict[int, dict[str, Any]] = {}
+    least_injective_radius: int | None = None
+    least_minimum_injective_radius: int | None = None
+    for target in ordered_targets:
+        result = target_paths(layers, period, width, target)
+        cached[target] = result
+        if (
+            least_injective_radius is None
+            and result["injective_path"] is not None
+        ):
+            least_injective_radius = abs(target)
+        if (
+            least_minimum_injective_radius is None
+            and result["injective_minimum_path"] is not None
+        ):
+            least_minimum_injective_radius = abs(target)
+        if (
+            least_injective_radius is not None
+            and least_minimum_injective_radius is not None
+            and abs(target) > max(
+                least_injective_radius, least_minimum_injective_radius
+            )
+        ):
+            break
+    results = tuple(cached[target] for target in targets)
     return {
         "targets": targets,
         "target_results": results,
@@ -112,6 +138,21 @@ def analyze_layers(
             ),
             False,
         ),
+        "least_injective_target_radius": least_injective_radius,
+        "least_minimum_injective_target_radius": (
+            least_minimum_injective_radius
+        ),
+        "injective_radius_overhead": (
+            None
+            if least_injective_radius is None
+            else least_injective_radius - nearest_radius
+        ),
+        "minimum_injective_radius_overhead": (
+            None
+            if least_minimum_injective_radius is None
+            else least_minimum_injective_radius - nearest_radius
+        ),
+        "searched_target_results": tuple(cached.values()),
     }
 
 
@@ -135,6 +176,11 @@ def witness(
         "H": horizon,
         "targets": result["targets"],
         "target_results": result["target_results"],
+        "injective_radius_overhead": result["injective_radius_overhead"],
+        "minimum_injective_radius_overhead": result[
+            "minimum_injective_radius_overhead"
+        ],
+        "searched_target_results": result["searched_target_results"],
     }
     payload["witness_sha256"] = hashlib.sha256(
         json.dumps(payload, sort_keys=True).encode()
@@ -163,6 +209,12 @@ def run(period: int, width: int, witness_cap: int) -> dict[str, Any]:
             result = analyze_layers(
                 defects[: horizon + 1], period, width
             )
+            for metric in (
+                "injective_radius_overhead",
+                "minimum_injective_radius_overhead",
+            ):
+                value = result[metric]
+                counts[f"{metric}_{value}"] += 1
             flags = {
                 "positive_preference_failure": (
                     not result["positive_preference_injective"]

@@ -38,6 +38,27 @@ def test_first_hostile_target_failure_is_rescued_by_other_sign() -> None:
     assert by_target[-2]["injective_minimum_path"] is not None
     assert result["some_nearest_target_injective"]
     assert result["some_nearest_target_minimum_injective"]
+    assert result["injective_radius_overhead"] == 0
+    assert result["minimum_injective_radius_overhead"] == 0
+
+
+def test_unique_nearest_failure_needs_radius_overhead_one() -> None:
+    word, period, width, horizon = 295170, 2, 9, 12
+    maximum = optimal.maximum_for(
+        optimal.load_maxima(optimal.DEFAULT_TABLE), period, width
+    )
+    _trace, defects, _failure = optimal.packed_instance(
+        word, width, period, maximum
+    )
+    result = audit.analyze_layers(
+        defects[: horizon + 1], period, width
+    )
+    assert result["targets"] == (2,)
+    assert not result["some_nearest_target_injective"]
+    assert result["least_injective_target_radius"] == 3
+    assert result["least_minimum_injective_target_radius"] == 3
+    assert result["injective_radius_overhead"] == 1
+    assert result["minimum_injective_radius_overhead"] == 1
 
 
 def test_small_targeted_run_has_no_all_target_failure() -> None:
