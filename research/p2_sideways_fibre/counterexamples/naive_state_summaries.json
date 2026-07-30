@@ -1,0 +1,87 @@
+{
+  "counterexamples": [
+    {
+      "claim": "last_input_pair determines the future alternating completion residual",
+      "continuation_pair_depth": 1,
+      "distinguishing_continuation": "00",
+      "future_output_a": "00",
+      "future_output_b": "01",
+      "phase": 0,
+      "prefix_a": "0000",
+      "prefix_b": "0100",
+      "prefix_pair_count": 2,
+      "status": "REFUTED",
+      "summary_value": "(0, 0)"
+    },
+    {
+      "claim": "last_input_pair determines the future alternating completion residual",
+      "continuation_pair_depth": 1,
+      "distinguishing_continuation": "00",
+      "future_output_a": "01",
+      "future_output_b": "11",
+      "phase": 1,
+      "prefix_a": "0000",
+      "prefix_b": "0100",
+      "prefix_pair_count": 2,
+      "status": "REFUTED",
+      "summary_value": "(0, 0)"
+    },
+    {
+      "claim": "last_output_pair determines the future alternating completion residual",
+      "continuation_pair_depth": 1,
+      "distinguishing_continuation": "00",
+      "future_output_a": "00",
+      "future_output_b": "10",
+      "phase": 0,
+      "prefix_a": "00",
+      "prefix_b": "01",
+      "prefix_pair_count": 1,
+      "status": "REFUTED",
+      "summary_value": "(1, 0)"
+    },
+    {
+      "claim": "last_output_pair determines the future alternating completion residual",
+      "continuation_pair_depth": 1,
+      "distinguishing_continuation": "10",
+      "future_output_a": "10",
+      "future_output_b": "11",
+      "phase": 1,
+      "prefix_a": "01",
+      "prefix_b": "11",
+      "prefix_pair_count": 1,
+      "status": "REFUTED",
+      "summary_value": "(1, 0)"
+    },
+    {
+      "claim": "last_input_and_output_pair determines the future alternating completion residual",
+      "continuation_pair_depth": 1,
+      "distinguishing_continuation": "00",
+      "future_output_a": "10",
+      "future_output_b": "01",
+      "phase": 0,
+      "prefix_a": "0010",
+      "prefix_b": "0110",
+      "prefix_pair_count": 2,
+      "status": "REFUTED",
+      "summary_value": "((1, 0), (1, 0))"
+    },
+    {
+      "claim": "last_input_and_output_pair determines the future alternating completion residual",
+      "continuation_pair_depth": 1,
+      "distinguishing_continuation": "10",
+      "future_output_a": "10",
+      "future_output_b": "11",
+      "phase": 1,
+      "prefix_a": "0100",
+      "prefix_b": "1000",
+      "prefix_pair_count": 2,
+      "status": "REFUTED",
+      "summary_value": "((0, 0), (1, 0))"
+    }
+  ],
+  "scope": {
+    "max_continuation_pair_depth": 3,
+    "max_pair_count": 4
+  },
+  "status": "REFUTED"
+}

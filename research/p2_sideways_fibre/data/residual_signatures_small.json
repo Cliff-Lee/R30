@@ -1,0 +1,3048 @@
+{
+  "environment": {
+    "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]"
+  },
+  "records": [
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 4,
+      "mtbdd_internal_nodes": {
+        "maximum": 1,
+        "minimum": 1,
+        "sum": 1
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 2,
+        "sum": 2
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 1,
+      "prefix_pair_count": 0,
+      "process_peak_rss_kib": 19032,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.00016102399968076497,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 1,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "30ace33963fd17c4816fce834fd7f47ea5ffb8235734f58e2ed78422bb24436f"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 4,
+      "mtbdd_internal_nodes": {
+        "maximum": 3,
+        "minimum": 3,
+        "sum": 3
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 3,
+        "minimum": 3,
+        "sum": 3
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 1,
+      "prefix_pair_count": 0,
+      "process_peak_rss_kib": 19032,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.0006628109986195341,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 1,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "cc47d0a617742a3c4765cfe44e0efdcf437745a60c228560e1a8026204d87fb1"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 4,
+      "mtbdd_internal_nodes": {
+        "maximum": 10,
+        "minimum": 10,
+        "sum": 10
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 5,
+        "minimum": 5,
+        "sum": 5
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 1,
+      "prefix_pair_count": 0,
+      "process_peak_rss_kib": 19256,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.0044787680089939386,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 1,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "",
+          "mtbdd_internal_nodes": 10,
+          "mtbdd_terminal_nodes": 5,
+          "signature_sha256": "f8789753e4c08ac0dce55d8c24a6e7d5804125d8f90782856adf75fc95a10d62"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": {
+        "child_output_a": "01",
+        "child_output_b": "10",
+        "depth": 1,
+        "distinguishing_child_continuation": "00",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 1,
+        "phase": 0,
+        "prefix_a": "01",
+        "prefix_b": "10"
+      },
+      "lower_depth_transition_checks": 16,
+      "mtbdd_internal_nodes": {
+        "maximum": 1,
+        "minimum": 0,
+        "sum": 1
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 3
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 4,
+      "prefix_pair_count": 1,
+      "process_peak_rss_kib": 19480,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.0011889040033565834,
+      "same_depth_transition_conflict_count": 1,
+      "signature_count": 2,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "00",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "76cc5805dab9b4eacefdb477f498020fd82bccdbc9c6a2d9ce10586ac85512b4"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "01",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 16,
+      "mtbdd_internal_nodes": {
+        "maximum": 3,
+        "minimum": 0,
+        "sum": 7
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 7
+      },
+      "new_classes_from_depth_minus_one": 2,
+      "phase": 0,
+      "prefix_count": 4,
+      "prefix_pair_count": 1,
+      "process_peak_rss_kib": 19704,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.004747637998661958,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 4,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "00",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "7d865fd9a6ce27dccd767e90cb4f941db5cd86099b08bd689066b38e1034539e"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "01",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "141149272240578816b96b067c331dcc46a3cfc9cef74869fb9223a6b594ee4b"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "10",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "364b2d91459c237363ae4815cfc607c23327622e043c7d3e04afc136d7f25e29"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "11",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f98a594c16784dbe52b14cf75c8ba4c41c51eb5f6212d866f683499c2d0bc593"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 16,
+      "mtbdd_internal_nodes": {
+        "maximum": 5,
+        "minimum": 3,
+        "sum": 14
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 3,
+        "minimum": 2,
+        "sum": 9
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 4,
+      "prefix_pair_count": 1,
+      "process_peak_rss_kib": 20376,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.029293269995832816,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 4,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "00",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "d020293fc2d0c67625957ca250aec077bc13b179fe43c9d59381f57631ad3598"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "01",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "76a94bb940744aa647666c7df09216d843215b1d15657519135955ebd5d35751"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "10",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "bf6a14cd634cf37628a96261d5d367c11c1605324736fe3fd7c963b28f03da09"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "11",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "dad79722066843e6d4055fc599825f3d3efa70fbb1b305dce3648ef349bc4e07"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": {
+        "child_output_a": "01",
+        "child_output_b": "10",
+        "depth": 1,
+        "distinguishing_child_continuation": "10",
+        "emission_a": "00",
+        "emission_b": "00",
+        "input_pair": "00",
+        "pair_count": 2,
+        "phase": 0,
+        "prefix_a": "0000",
+        "prefix_b": "0001"
+      },
+      "lower_depth_transition_checks": 64,
+      "mtbdd_internal_nodes": {
+        "maximum": 1,
+        "minimum": 0,
+        "sum": 2
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 7
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 16,
+      "prefix_pair_count": 2,
+      "process_peak_rss_kib": 20376,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.010270091996062547,
+      "same_depth_transition_conflict_count": 2,
+      "signature_count": 5,
+      "state_catalogue": [
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "class_size": 9,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0100",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "bb72b4e4eb29dc59328668f32e0511e3ac0e5ce4026b1591965216e49ca1f5d7"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "dad73aa1552084283562e422da0663a94f6084a46fdeeb793cd16bd11872cc97"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "1000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "30ace33963fd17c4816fce834fd7f47ea5ffb8235734f58e2ed78422bb24436f"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": {
+        "child_output_a": "0001",
+        "child_output_b": "0011",
+        "depth": 2,
+        "distinguishing_child_continuation": "0000",
+        "emission_a": "01",
+        "emission_b": "01",
+        "input_pair": "00",
+        "pair_count": 2,
+        "phase": 0,
+        "prefix_a": "0100",
+        "prefix_b": "1001"
+      },
+      "lower_depth_transition_checks": 64,
+      "mtbdd_internal_nodes": {
+        "maximum": 3,
+        "minimum": 0,
+        "sum": 6
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 12
+      },
+      "new_classes_from_depth_minus_one": 3,
+      "phase": 0,
+      "prefix_count": 16,
+      "prefix_pair_count": 2,
+      "process_peak_rss_kib": 20376,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.05409751301340293,
+      "same_depth_transition_conflict_count": 2,
+      "signature_count": 8,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0000",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c17a8343fa36be5e9af82423eae87ac8583b9df6c417ad096b5d7e6565d261d5"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "99558a881f0b229e74335d164eeef7152b7116ecc8bbe8e29c9b673b8ee9d669"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "cc8cd41cef907c4d216069122c4b89936211361f9050a717a1e37ad1862e952f"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0100",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "292afde3b64e6636d68f1120d9242f1f85e38ef7bf306e4407c2303eb63791ef"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "e85e002b3aecc2c45db69b76b903d1cd3314d2288a1b9d11eed06501a0e52c6f"
+        },
+        {
+          "class_size": 5,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0111",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f98a594c16784dbe52b14cf75c8ba4c41c51eb5f6212d866f683499c2d0bc593"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "1000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c72bcdc23b819ba694a59b112bb8b02dbcbdd8fa71acd08b8db7356d61904025"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "af3b930aae1102bd9f7bfd3bde664d50b24a623af368495882410cedc1e77f69"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": {
+        "child_output_a": "001000",
+        "child_output_b": "001011",
+        "depth": 3,
+        "distinguishing_child_continuation": "000100",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 2,
+        "phase": 0,
+        "prefix_a": "0010",
+        "prefix_b": "0011"
+      },
+      "lower_depth_transition_checks": 64,
+      "mtbdd_internal_nodes": {
+        "maximum": 5,
+        "minimum": 0,
+        "sum": 18
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 18
+      },
+      "new_classes_from_depth_minus_one": 3,
+      "phase": 0,
+      "prefix_count": 16,
+      "prefix_pair_count": 2,
+      "process_peak_rss_kib": 21048,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.3038998309930321,
+      "same_depth_transition_conflict_count": 1,
+      "signature_count": 11,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0000",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "16a71f2277f328189d1b614bb7c881fe3867fa2db7f79fef75b2b6fbc3382697"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0001",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "87b9d8b18132906bcca27b7f9d53d38c0715ac2292c16902272befe4f9bd0670"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "9aed5fce4bb60c40cb8a2983b43540adb4c8ac8aa1ef1f20de57526f9ed86e38"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0100",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c2d026a2e4067456285ee4c861ceb609cb86a1cee957a4519891a9f7322e724e"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "8ee761a656179c3820b26df70074f86f945e9cbe128cb38639e62c911b07f33b"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d49136a00aa69e9fa23d2ad4fd9dd9e4af599d1bb5f8a043fba0c3ffcbba2391"
+        },
+        {
+          "class_size": 4,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0111",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "616283272904b03b9062ccff9b1dce350e77db438fa9a19158ef8949f544e267"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "1000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "69dabc3312e4b59a2e54b86bcb72a3bae9b395f5c846c9f2441730d2fee00ec1"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "1001",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "dd838bde8ededc2d34ee10c7e9972af1e4f31934c497812f91806bbed177a431"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "00514f7b576e0bc2ad98d369c5c5d55c31d6ce1f2a377e0da23768f5db349b1d"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "4b5c753e6e4b1e35800a996793bb76117a6b1b20708701ecfdee121a0518abe8"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": {
+        "child_output_a": "10",
+        "child_output_b": "01",
+        "depth": 1,
+        "distinguishing_child_continuation": "00",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 3,
+        "phase": 0,
+        "prefix_a": "000010",
+        "prefix_b": "000111"
+      },
+      "lower_depth_transition_checks": 256,
+      "mtbdd_internal_nodes": {
+        "maximum": 1,
+        "minimum": 0,
+        "sum": 1
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 5
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 0,
+      "prefix_count": 64,
+      "prefix_pair_count": 3,
+      "process_peak_rss_kib": 21048,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.050036194996209815,
+      "same_depth_transition_conflict_count": 2,
+      "signature_count": 4,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "000000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "30ace33963fd17c4816fce834fd7f47ea5ffb8235734f58e2ed78422bb24436f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "000001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "bb72b4e4eb29dc59328668f32e0511e3ac0e5ce4026b1591965216e49ca1f5d7"
+        },
+        {
+          "class_size": 32,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        },
+        {
+          "class_size": 30,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": {
+        "child_output_a": "1000",
+        "child_output_b": "1010",
+        "depth": 2,
+        "distinguishing_child_continuation": "0000",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 3,
+        "phase": 0,
+        "prefix_a": "000010",
+        "prefix_b": "000100"
+      },
+      "lower_depth_transition_checks": 256,
+      "mtbdd_internal_nodes": {
+        "maximum": 3,
+        "minimum": 0,
+        "sum": 6
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 14
+      },
+      "new_classes_from_depth_minus_one": 6,
+      "phase": 0,
+      "prefix_count": 64,
+      "prefix_pair_count": 3,
+      "process_peak_rss_kib": 21048,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.4090854600071907,
+      "same_depth_transition_conflict_count": 3,
+      "signature_count": 10,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "000000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c72bcdc23b819ba694a59b112bb8b02dbcbdd8fa71acd08b8db7356d61904025"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "000001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "292afde3b64e6636d68f1120d9242f1f85e38ef7bf306e4407c2303eb63791ef"
+        },
+        {
+          "class_size": 10,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f98a594c16784dbe52b14cf75c8ba4c41c51eb5f6212d866f683499c2d0bc593"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "64742f558c8153a1a880fa0863cac49dd0a6b7cb773e2c45d50ef7e2e6867978"
+        },
+        {
+          "class_size": 21,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000111",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "06232b08dabb5a4fdb466598179349c845b0dc3436324794e270257b4e0fdbce"
+        },
+        {
+          "class_size": 14,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "99558a881f0b229e74335d164eeef7152b7116ecc8bbe8e29c9b673b8ee9d669"
+        },
+        {
+          "class_size": 11,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "07942d5f6ddd9f547de37fb792a8f81ac5a90ccfea094b17293b099996540879"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010010",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "afc13ffdbce29039502569d8c6380d503a43b57c6e0289848d13d67a006e9ba6"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010011",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "c7f9034fd448868f927dcf94fe314df53b524af244a01203ee2bad12dddc8386"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "100100",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "f65e8743be9e8496a538bcab54e5154d46aea4fe2ce6d0353684cd3b54381934"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": {
+        "child_output_a": "011001",
+        "child_output_b": "011011",
+        "depth": 3,
+        "distinguishing_child_continuation": "000000",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 3,
+        "phase": 0,
+        "prefix_a": "000111",
+        "prefix_b": "011101"
+      },
+      "lower_depth_transition_checks": 256,
+      "mtbdd_internal_nodes": {
+        "maximum": 6,
+        "minimum": 0,
+        "sum": 33
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 31
+      },
+      "new_classes_from_depth_minus_one": 9,
+      "phase": 0,
+      "prefix_count": 64,
+      "prefix_pair_count": 3,
+      "process_peak_rss_kib": 21720,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 1.8555993560003117,
+      "same_depth_transition_conflict_count": 5,
+      "signature_count": 19,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "000000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "2c325abce110a0df43ea2cf1f19ea87e3d923d3fea27ec4ca6f9fea2a5d371eb"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "000001",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "bc59c7d49b160a2f3e20b4a793ea07e9e48dbebb203b0c23566c2ab17976dbb4"
+        },
+        {
+          "class_size": 8,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "b1bcccf15ed0a0bd63635ae686af9f75e522ab057c928e39f65ee83048d72c75"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000100",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "00514f7b576e0bc2ad98d369c5c5d55c31d6ce1f2a377e0da23768f5db349b1d"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "a8b9b4196e371208544b27d9e601e7e0a3e653b12a04c073b905b2e22ef20484"
+        },
+        {
+          "class_size": 21,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000111",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "6fae118b25551b9cda50aee0ea60673861e25c6ce241af9b2727173abad4c7d2"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001000",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "b32d7e13cb760ff7278f14abcc1d21e71b8cf50bcd81f339bd5366600742a4b1"
+        },
+        {
+          "class_size": 8,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "cb4cdf1351c7b7812e52b873640ab20bd748a7142ffec144b18439bc8b833924"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001010",
+          "mtbdd_internal_nodes": 6,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "b7de02ba1975bb1cee223428dcba2f63dc3aecd3dcee7947e42d27293c9e405b"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001011",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f435f2420b50c70ec80865cf8e20b169874165fb8576b48633caf2a8176d2e4a"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "001100",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d1b0418870ae1f7cdfad73440d60875c6c094eeb3525f6f4bd053a4c163db8ee"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "9fea67feced2cf12543ae5c7c88cf19cca0e62fa12515d4bc6615058778c0faf"
+        },
+        {
+          "class_size": 7,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "783dc32b90be8d9afd57e1754398568f95b2176047ec9bd63c8651862b499963"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010010",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "595eb2d29ed346fd1b1139e1da0f88fa23999a5e6b45fbe209d8a3fec2f67070"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010011",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "858b73d63eb2439f5d3755fe6002d941fcc99e9a5fdb06fb568a21ff2599262f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "010111",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "942330cca1f1eb9508c86120391c2c4bb11cd7191c4daef1d0fad361f739b3aa"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "011000",
+          "mtbdd_internal_nodes": 3,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "13b7e3b72a17c76b97bb453a1f2ea5db4d4f9fcb54e64826128d76c21a2b949e"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "100100",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "6053e49f2b6a9300766201e9a4386df1cace4fe2dde74d0c66fdf7faf185de1e"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "111110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "b44dd02855f85c7909950c4b310e8087a9b868303543537ae02e61d6a58ffa22"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 4,
+      "mtbdd_internal_nodes": {
+        "maximum": 2,
+        "minimum": 2,
+        "sum": 2
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 2,
+        "sum": 2
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 1,
+      "prefix_pair_count": 0,
+      "process_peak_rss_kib": 21720,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.00013983898679725826,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 1,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c41bc9367f94d3959844963722ea409171e5acfde1c27d245c4f8936a134efc7"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 4,
+      "mtbdd_internal_nodes": {
+        "maximum": 5,
+        "minimum": 5,
+        "sum": 5
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 3,
+        "minimum": 3,
+        "sum": 3
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 1,
+      "prefix_pair_count": 0,
+      "process_peak_rss_kib": 21720,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.0006683609972242266,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 1,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "2a35f2811049adaa516f90da78a51949719e39a655b35b4038ddd0798cf84c17"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 4,
+      "mtbdd_internal_nodes": {
+        "maximum": 15,
+        "minimum": 15,
+        "sum": 15
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 5,
+        "minimum": 5,
+        "sum": 5
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 1,
+      "prefix_pair_count": 0,
+      "process_peak_rss_kib": 21720,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.004496857000049204,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 1,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "",
+          "mtbdd_internal_nodes": 15,
+          "mtbdd_terminal_nodes": 5,
+          "signature_sha256": "1ef5da9f9bce1bcd64e887d18cf03e4bd254e4a3824f4723534c6660652e58b5"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": {
+        "child_output_a": "10",
+        "child_output_b": "11",
+        "depth": 1,
+        "distinguishing_child_continuation": "10",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 1,
+        "phase": 1,
+        "prefix_a": "01",
+        "prefix_b": "10"
+      },
+      "lower_depth_transition_checks": 16,
+      "mtbdd_internal_nodes": {
+        "maximum": 2,
+        "minimum": 0,
+        "sum": 2
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 4
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 4,
+      "prefix_pair_count": 1,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.001164589004474692,
+      "same_depth_transition_conflict_count": 1,
+      "signature_count": 3,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "00",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "01",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "11",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "49e23c7a93552d66eb8356e2a84a69e4651a0067a96d3a986957116683779d08"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 16,
+      "mtbdd_internal_nodes": {
+        "maximum": 4,
+        "minimum": 2,
+        "sum": 12
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 2,
+        "sum": 8
+      },
+      "new_classes_from_depth_minus_one": 1,
+      "phase": 1,
+      "prefix_count": 4,
+      "prefix_pair_count": 1,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.004742832999909297,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 4,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "00",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d1abce6cc215f685ca30f0aef972bec00232ebe2b345fd6da177cd6e9bc5b79f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "01",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "a8b8d3684652bc5872fefabf2f242f350afb9ecd2898fd0eca743a57836952b9"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "10",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "f1059cd2390d6601e9e553a9b4c251ec01d72bc7b778c16d0a0880171f0dcdca"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "11",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "7bb732af042e1b724900684134d4071fb6d9707a6cd6d7663f21b36130d7ce5d"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": null,
+      "lower_depth_transition_checks": 16,
+      "mtbdd_internal_nodes": {
+        "maximum": 8,
+        "minimum": 2,
+        "sum": 21
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 3,
+        "minimum": 2,
+        "sum": 11
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 4,
+      "prefix_pair_count": 1,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.029371861994150095,
+      "same_depth_transition_conflict_count": 0,
+      "signature_count": 4,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "00",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "00",
+          "mtbdd_internal_nodes": 7,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "915fbfa125be01353a8af3fca343a659408c3d68456bf259609f224a90168f9d"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "01",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "6f6975e56840bc0acaf7d3170898e698166d35402783479c377e6caf30081b3b"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "10",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "907297325a0c35b89dd85df964a0e10555773862d108bc0bed08a2f30f26cbf3"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "11",
+          "mtbdd_internal_nodes": 8,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "f9e13d3cf0973d4ae9d84f3c0ec205afdc2c5ae16ce2676ac74554234ec68a53"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": {
+        "child_output_a": "10",
+        "child_output_b": "11",
+        "depth": 1,
+        "distinguishing_child_continuation": "00",
+        "emission_a": "01",
+        "emission_b": "01",
+        "input_pair": "00",
+        "pair_count": 2,
+        "phase": 1,
+        "prefix_a": "0001",
+        "prefix_b": "0010"
+      },
+      "lower_depth_transition_checks": 64,
+      "mtbdd_internal_nodes": {
+        "maximum": 2,
+        "minimum": 0,
+        "sum": 4
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 7
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 16,
+      "prefix_pair_count": 2,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.008233381988247856,
+      "same_depth_transition_conflict_count": 3,
+      "signature_count": 5,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0000",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "bb72b4e4eb29dc59328668f32e0511e3ac0e5ce4026b1591965216e49ca1f5d7"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0100",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c41bc9367f94d3959844963722ea409171e5acfde1c27d245c4f8936a134efc7"
+        },
+        {
+          "class_size": 7,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "0101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "5d7c2f3d9613121977266f80ec7258fa83cb534f57aadebdf4e41b8dfd8aaa53"
+        },
+        {
+          "class_size": 4,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": {
+        "child_output_a": "0111",
+        "child_output_b": "0110",
+        "depth": 2,
+        "distinguishing_child_continuation": "0000",
+        "emission_a": "11",
+        "emission_b": "11",
+        "input_pair": "00",
+        "pair_count": 2,
+        "phase": 1,
+        "prefix_a": "0101",
+        "prefix_b": "0111"
+      },
+      "lower_depth_transition_checks": 64,
+      "mtbdd_internal_nodes": {
+        "maximum": 5,
+        "minimum": 0,
+        "sum": 11
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 14
+      },
+      "new_classes_from_depth_minus_one": 5,
+      "phase": 1,
+      "prefix_count": 16,
+      "prefix_pair_count": 2,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.05301717499969527,
+      "same_depth_transition_conflict_count": 2,
+      "signature_count": 10,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0000",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "cd76c2fd336d60e5615092d55b5082d397c542f2b84be42fa3661ffa2396ce6a"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "344676f277e8e49a34ac18103730d1627b621a68c87f0f0556a7640f03e4a44a"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "ce7bb7137cf54c7072cac59e628ab1d20b38ce7e625ffc295625b1e2bdda5bba"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0011",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "91869bf6d7215f2951d4f6c1c4dcf76ef1c946064b4006b86819c3c7ae96cf74"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0100",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "7a4df116452f2b42188257c043c2503f279daf91fb1e0a07bff4c38627bc516a"
+        },
+        {
+          "class_size": 4,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "0101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "12f6f6aeb1e1e8588450d4d26f7130d7d78892cb7efb0787f46fcb12061be31f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f98a594c16784dbe52b14cf75c8ba4c41c51eb5f6212d866f683499c2d0bc593"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "b2c1c297067c3b4f2cef083683cebbbc414516ed26d448e03bd56a619e129412"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "1101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "d761d406af2a4a5a15f67c924378ed88d1f85c13f1a37fc7366f59789b3bcd65"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "1111",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "77a0ffe62f41323e1bcd4c7db835dc1eb2c91092e5d8eba5313ce8445bcd5312"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": {
+        "child_output_a": "111011",
+        "child_output_b": "111010",
+        "depth": 3,
+        "distinguishing_child_continuation": "100000",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 2,
+        "phase": 1,
+        "prefix_a": "1010",
+        "prefix_b": "1011"
+      },
+      "lower_depth_transition_checks": 64,
+      "mtbdd_internal_nodes": {
+        "maximum": 7,
+        "minimum": 0,
+        "sum": 35
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 3,
+        "minimum": 1,
+        "sum": 24
+      },
+      "new_classes_from_depth_minus_one": 4,
+      "phase": 1,
+      "prefix_count": 16,
+      "prefix_pair_count": 2,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.19245735999720637,
+      "same_depth_transition_conflict_count": 1,
+      "signature_count": 14,
+      "state_catalogue": [
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "00",
+            "10": "00",
+            "11": "00"
+          },
+          "minimal_prefix_representative": "0000",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 3,
+          "signature_sha256": "49eacc7160b02c829e43a00b29528caaabeea955725d8b0416c3b55ccd2dad43"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "e72bbd4d429ac914a8a6c5bd49632ff6b00d4fef42afb443f0b8047df06c85d2"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "999b533a76b2e3cb95952f6adffd271d46389dcfb91dc58e614531fe3615d478"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "0011",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "62882a4e90680ab17acec108fb909ebc0ca7c8ac805928239f5282c696373c85"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "0100",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d6d5055c3f7b2e4ee14406fcf1fff3f4a31dd0e4aa0384f07fa0676adb6909e4"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "0101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "fca5a22c6052dca8cf0abc76cc26ec9e84144800702ef744eb022fc16b350594"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "0110",
+          "mtbdd_internal_nodes": 7,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "233ca7386287cf4123a5863f23e81c13ce56ad4edd2aa89db85df79f41fe6ba6"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "0111",
+          "mtbdd_internal_nodes": 6,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "fe71789827aa51188c0ea86d6a899d76feb464ba8536f5fe5cc9a20ae357e180"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "1000",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "40367b9f6e57ee8237cac888d6a66a7c17c3e7e17b283ee3b3e30a36a414e939"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "911878b1ff94a6daecaba1d7ef6fda0b97116a16291389427b402a013a2ae79f"
+        },
+        {
+          "class_size": 3,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "1010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "7d072ff7fed185542ada002ab3ad56e0153f317324ddfc916167cdf2ca828d7f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "1101",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "e028919be12b7b43b919a84cb342ed72ad45606551ed26892cb56b20b768ffc5"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "1110",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c30ea49e1064f4810eb3f13ec567f2316bba0991bc71c647d2a5f7b3a248e937"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "1111",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "94090c83c0090347a8c0bc40f3672d4c28d05fdee508249d845740df7ab47825"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    },
+    {
+      "continuation_pair_depth": 1,
+      "first_same_depth_conflict": {
+        "child_output_a": "11",
+        "child_output_b": "10",
+        "depth": 1,
+        "distinguishing_child_continuation": "00",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 3,
+        "phase": 1,
+        "prefix_a": "000000",
+        "prefix_b": "001101"
+      },
+      "lower_depth_transition_checks": 256,
+      "mtbdd_internal_nodes": {
+        "maximum": 2,
+        "minimum": 0,
+        "sum": 2
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 5
+      },
+      "new_classes_from_depth_minus_one": 0,
+      "phase": 1,
+      "prefix_count": 64,
+      "prefix_pair_count": 3,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.04994716298824642,
+      "same_depth_transition_conflict_count": 3,
+      "signature_count": 4,
+      "state_catalogue": [
+        {
+          "class_size": 24,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "27ecd0a598e76f8a2fd264d427df0a119903e8eae384e478902541756f089dd1"
+        },
+        {
+          "class_size": 22,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "000001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "5d7c2f3d9613121977266f80ec7258fa83cb534f57aadebdf4e41b8dfd8aaa53"
+        },
+        {
+          "class_size": 17,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "010000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "bb72b4e4eb29dc59328668f32e0511e3ac0e5ce4026b1591965216e49ca1f5d7"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "111111",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "c41bc9367f94d3959844963722ea409171e5acfde1c27d245c4f8936a134efc7"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2"
+      ]
+    },
+    {
+      "continuation_pair_depth": 2,
+      "first_same_depth_conflict": {
+        "child_output_a": "1011",
+        "child_output_b": "1010",
+        "depth": 2,
+        "distinguishing_child_continuation": "0000",
+        "emission_a": "11",
+        "emission_b": "11",
+        "input_pair": "00",
+        "pair_count": 3,
+        "phase": 1,
+        "prefix_a": "001000",
+        "prefix_b": "101000"
+      },
+      "lower_depth_transition_checks": 256,
+      "mtbdd_internal_nodes": {
+        "maximum": 5,
+        "minimum": 0,
+        "sum": 15
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 17
+      },
+      "new_classes_from_depth_minus_one": 8,
+      "phase": 1,
+      "prefix_count": 64,
+      "prefix_pair_count": 3,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 0.3696925489930436,
+      "same_depth_transition_conflict_count": 4,
+      "signature_count": 12,
+      "state_catalogue": [
+        {
+          "class_size": 13,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "b2c1c297067c3b4f2cef083683cebbbc414516ed26d448e03bd56a619e129412"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "000001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f2313832568921041b9c7fc1983c5d89aa10246b67deb7784669452492bc14b4"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "000011",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "9908c1f4453f77b1d7aff343932033ca152f6b8e4e8296c6048c3065d093f1de"
+        },
+        {
+          "class_size": 17,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "001000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "d761d406af2a4a5a15f67c924378ed88d1f85c13f1a37fc7366f59789b3bcd65"
+        },
+        {
+          "class_size": 10,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "001101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "f98a594c16784dbe52b14cf75c8ba4c41c51eb5f6212d866f683499c2d0bc593"
+        },
+        {
+          "class_size": 13,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "010000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "ce7bb7137cf54c7072cac59e628ab1d20b38ce7e625ffc295625b1e2bdda5bba"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "344676f277e8e49a34ac18103730d1627b621a68c87f0f0556a7640f03e4a44a"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011011",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "1eb0bbbfe4b9bc3da97337f85efd4c199a960504a27addc056bcdcbfd3fc0c01"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011100",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "4f7d635cdbe131c54c132e03562c2ab0f9481109a3a4013ef33eb26a89aafc1c"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "110100",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "58fc5becdf1bbb12492a244127bd8499b2caf58154f82a22383c95997d1ccecd"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "111101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "12f6f6aeb1e1e8588450d4d26f7130d7d78892cb7efb0787f46fcb12061be31f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "111111",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "7a4df116452f2b42188257c043c2503f279daf91fb1e0a07bff4c38627bc516a"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4"
+      ]
+    },
+    {
+      "continuation_pair_depth": 3,
+      "first_same_depth_conflict": {
+        "child_output_a": "110001",
+        "child_output_b": "110000",
+        "depth": 3,
+        "distinguishing_child_continuation": "000000",
+        "emission_a": "10",
+        "emission_b": "10",
+        "input_pair": "00",
+        "pair_count": 3,
+        "phase": 1,
+        "prefix_a": "000000",
+        "prefix_b": "000100"
+      },
+      "lower_depth_transition_checks": 256,
+      "mtbdd_internal_nodes": {
+        "maximum": 11,
+        "minimum": 0,
+        "sum": 76
+      },
+      "mtbdd_terminal_nodes": {
+        "maximum": 2,
+        "minimum": 1,
+        "sum": 48
+      },
+      "new_classes_from_depth_minus_one": 16,
+      "phase": 1,
+      "prefix_count": 64,
+      "prefix_pair_count": 3,
+      "process_peak_rss_kib": 21944,
+      "refines_depth_minus_one": true,
+      "representation": "canonical truth table plus reduced ordered MTBDD",
+      "runtime_seconds": 1.7816832950047683,
+      "same_depth_transition_conflict_count": 5,
+      "signature_count": 28,
+      "state_catalogue": [
+        {
+          "class_size": 13,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "000000",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "d7659e736405aff65a1b07649b7ffc16075fc1c43827ae547c5261aaa2ce5553"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "000001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "119b68ac8957f9dfe365f0494103f781d6152a4223375fad851c22d41b590878"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "000011",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "529b01c07a1fb25ebd0c8753b52e94c7a2ef6a0bf6c6ace791e8ee5d38b52b5f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "001000",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "49e18d186ae4e2882a5551979a0c64533315ed7b694b002543756bf52dbac253"
+        },
+        {
+          "class_size": 9,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "001001",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "c0b6304bd6ce9b3e65150392c91a3aa76803a59c29e46f9fb2b9aac235e58386"
+        },
+        {
+          "class_size": 6,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "001101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "911878b1ff94a6daecaba1d7ef6fda0b97116a16291389427b402a013a2ae79f"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "010000",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "21043be1fd23407159197ea85ccd299275aa7f5406609052823b81e7e50a5116"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "010100",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "44591f7ba61e94f9e497ce362caed003583f219fa5bccc75d6d10aaf2f815b3c"
+        },
+        {
+          "class_size": 5,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "010101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "ca03e7605b1a83c16af45ee83280f86cba4a16b48618e9790205fe74ff530048"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011001",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "4cb93513ec54bdb7e281c7c499e0213a7a428dc89d65f73fe54d6bd043f6ebe2"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "1352286f7dddf65efce52c789476c7e917ecdd98d1c1ca9ab2dde1e4964caefe"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011011",
+          "mtbdd_internal_nodes": 5,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d41341bc7f9e244f3c71af6cce1a185258428968f22996003f406fe042796134"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011100",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "ffd203334e6aa3525614895a6af28f2fdf85daecd0ca2d5dd4635cc68904b6e7"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011110",
+          "mtbdd_internal_nodes": 1,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "7432fc23aea1ac9f2bc80226e871e16b138fb1da1579816447fa9668a71c4d99"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "011111",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "09c35e72c1c2db6e18063d20eef79ebe61a2192fb9c61c3f77616a81b8d7c0cf"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "100000",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d2faf0d8077f29aea99a53903ee36d37cc3f12b82eedee618853a2de46f88cd7"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "01",
+            "01": "01",
+            "10": "01",
+            "11": "01"
+          },
+          "minimal_prefix_representative": "100010",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "d5ae614fbb3a7b1ba6f1fa21172857faf0814743fe3c9375c833e960f773d773"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "101000",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "515854df14a5248e6033c8a2a2a99892dac314989c19251c49488d0a0fa57799"
+        },
+        {
+          "class_size": 2,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "101010",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "abcdecff683b516f2810f913cabd5989c2c20dafee471f66febd1384499de1c5"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "101011",
+          "mtbdd_internal_nodes": 11,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "b86bddc11acdec099972acdc858b0afd1bd1be45a781825c3ac0b2fec4cf7a6d"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "101100",
+          "mtbdd_internal_nodes": 7,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "92a894f8a92e030e775b18a89ed78ae58d1a3b3929b04a9d0c49904a5dd30ff6"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "101111",
+          "mtbdd_internal_nodes": 8,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "70f6d2117872310447a25dca5167abc871eb4648c27d51f71cf3fdb233c63ff9"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "110000",
+          "mtbdd_internal_nodes": 6,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "603dfe30d2c2b899a9e8216ee6b886f04b52a459af502ed3a883b907a54f17dc"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "110100",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "9ac7c6d24479af347016a524ab89698c59303577a402f05d3e1bb25de3e89f6c"
+        },
+        {
+          "class_size": 4,
+          "emissions": {
+            "00": "10",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "110101",
+          "mtbdd_internal_nodes": 0,
+          "mtbdd_terminal_nodes": 1,
+          "signature_sha256": "00514f7b576e0bc2ad98d369c5c5d55c31d6ce1f2a377e0da23768f5db349b1d"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "111101",
+          "mtbdd_internal_nodes": 4,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "2fbbf91031a64f9e65bffe26046a0c1122e23c1a056f9378d0a67ef30d677c48"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "11",
+            "10": "11",
+            "11": "11"
+          },
+          "minimal_prefix_representative": "111110",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "cc1624bc1aaa4b268a8778daa477e9f350bec285b4cf960649ac5dad17a9e226"
+        },
+        {
+          "class_size": 1,
+          "emissions": {
+            "00": "11",
+            "01": "10",
+            "10": "10",
+            "11": "10"
+          },
+          "minimal_prefix_representative": "111111",
+          "mtbdd_internal_nodes": 2,
+          "mtbdd_terminal_nodes": 2,
+          "signature_sha256": "b6686c6c06d1f9dac3022228491e2826750cf4755f8707a72c7581f8273b0566"
+        }
+      ],
+      "status": "OBSERVED",
+      "variable_order": [
+        "z_1",
+        "z_2",
+        "z_3",
+        "z_4",
+        "z_5",
+        "z_6"
+      ]
+    }
+  ],
+  "scope": {
+    "continuation_pair_depth": [
+      1,
+      3
+    ],
+    "phases": [
+      0,
+      1
+    ],
+    "prefix_pair_count": [
+      0,
+      3
+    ]
+  },
+  "status": "OBSERVED"
+}
