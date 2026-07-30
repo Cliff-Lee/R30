@@ -1,0 +1,722 @@
+{
+  "claim_status": "PROVED_BOUNDED",
+  "command": "/home/cliff/R30/.venv/bin/python /home/cliff/R30/research/cutoff_path_selection/scripts/side_target_audit.py --period 2 --width 9 --witness-cap 5",
+  "conventions": {
+    "injective": "charged A-cone/phase colours are pairwise distinct",
+    "left_target": "greatest negative cutoff defect",
+    "right_target": "least positive cutoff defect"
+  },
+  "input_table": "results/exact_transitions.csv",
+  "input_table_sha256": "fc181c3d70193d927b8d103ca496ef4a8e231b5b17a3ee30d81ead3c8e4679f3",
+  "python_version": "3.12.3",
+  "result": {
+    "claim_status": "PROVED_BOUNDED",
+    "counts": {
+      "admissible_instances": 523945,
+      "available_right_injective_failure": 391,
+      "configuration_periods": 524287,
+      "left_some_minimum_path_collides": 171
+    },
+    "elapsed_seconds": 149.94389124700683,
+    "first_witnesses": {
+      "available_left_injective_failure": [],
+      "available_right_injective_failure": [
+        {
+          "H": 6,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2
+            ],
+            "injective_path": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2
+            ],
+            "minimum_charge": 0,
+            "some_minimum_path_collides": false,
+            "target": -2
+          },
+          "ones": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": null,
+            "injective_path": null,
+            "minimum_charge": 6,
+            "some_minimum_path_collides": true,
+            "target": 8
+          },
+          "witness_sha256": "70f8c4f5963eadaf2ce0ca1737f26b431da90303a4e726a9eed5da167038bd22",
+          "word_integer": 682,
+          "word_left_to_right": "0101010101000000000"
+        },
+        {
+          "H": 7,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "injective_path": [
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "minimum_charge": 0,
+            "some_minimum_path_collides": false,
+            "target": -1
+          },
+          "ones": [
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": null,
+            "injective_path": null,
+            "minimum_charge": 6,
+            "some_minimum_path_collides": true,
+            "target": 7
+          },
+          "witness_sha256": "4c266f23d1d7806750dd46e4f3a8cdb9ca5cc4ba5c9aa2a88004a4f2658ffa00",
+          "word_integer": 682,
+          "word_left_to_right": "0101010101000000000"
+        },
+        {
+          "H": 6,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "injective_path": [
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "minimum_charge": 0,
+            "some_minimum_path_collides": false,
+            "target": -1
+          },
+          "ones": [
+            -9,
+            -8,
+            -6,
+            -4,
+            -2,
+            0
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": null,
+            "injective_path": null,
+            "minimum_charge": 6,
+            "some_minimum_path_collides": true,
+            "target": 8
+          },
+          "witness_sha256": "1b4867aa9dabef06416629f8ef9464c3a15c2f3b6f579cd03bfa0b235c73b4f2",
+          "word_integer": 683,
+          "word_left_to_right": "1101010101000000000"
+        },
+        {
+          "H": 6,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "injective_path": [
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -2,
+              -1
+            ],
+            "minimum_charge": 0,
+            "some_minimum_path_collides": false,
+            "target": -1
+          },
+          "ones": [
+            -7,
+            -5,
+            -3,
+            -1,
+            1
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": null,
+            "injective_path": null,
+            "minimum_charge": 6,
+            "some_minimum_path_collides": true,
+            "target": 9
+          },
+          "witness_sha256": "382dfab47030ed0f38f946b1ee05b29191decceb1159e2bfa5d6d0a1580a072f",
+          "word_integer": 1364,
+          "word_left_to_right": "0010101010100000000"
+        },
+        {
+          "H": 6,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3
+            ],
+            "injective_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3
+            ],
+            "minimum_charge": 0,
+            "some_minimum_path_collides": false,
+            "target": -3
+          },
+          "ones": [
+            -9,
+            -7,
+            -5,
+            -3,
+            -1,
+            1
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": null,
+            "injective_path": null,
+            "minimum_charge": 6,
+            "some_minimum_path_collides": true,
+            "target": 9
+          },
+          "witness_sha256": "d419e42a2b65e4cd0face282385f92f546293b0f002d322314cb6dde607b118f",
+          "word_integer": 1365,
+          "word_left_to_right": "1010101010100000000"
+        }
+      ],
+      "both_sides_injective_failure": [],
+      "left_preferred_injective_failure": [],
+      "left_preferred_minimum_injective_failure": [],
+      "left_some_minimum_path_collides": [
+        {
+          "H": 11,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3
+            ],
+            "injective_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3
+            ],
+            "minimum_charge": 3,
+            "some_minimum_path_collides": true,
+            "target": -3
+          },
+          "ones": [
+            -9,
+            -7,
+            -1
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": [
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "injective_path": [
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "minimum_charge": 7,
+            "some_minimum_path_collides": false,
+            "target": 1
+          },
+          "witness_sha256": "dac7529248bb7fb65d4c652d75aca78f71e3bc80a17d415295cf0ec503de1df6",
+          "word_integer": 261,
+          "word_left_to_right": "1010000010000000000"
+        },
+        {
+          "H": 12,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3,
+              -2
+            ],
+            "injective_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3,
+              -2
+            ],
+            "minimum_charge": 3,
+            "some_minimum_path_collides": true,
+            "target": -2
+          },
+          "ones": [
+            -9,
+            -7,
+            -1
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": [
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1
+            ],
+            "injective_path": [
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1
+            ],
+            "minimum_charge": 7,
+            "some_minimum_path_collides": false,
+            "target": 1
+          },
+          "witness_sha256": "5c99a3f04f3342a8b2136aad8ce209a066a038f8592b2444a8cfcd9a511b75b9",
+          "word_integer": 261,
+          "word_left_to_right": "1010000010000000000"
+        },
+        {
+          "H": 11,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3
+            ],
+            "injective_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3
+            ],
+            "minimum_charge": 3,
+            "some_minimum_path_collides": true,
+            "target": -3
+          },
+          "ones": [
+            -9,
+            -7,
+            -5,
+            -3,
+            -2,
+            1,
+            2,
+            3
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": [
+              5,
+              4,
+              4,
+              3,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "injective_path": [
+              5,
+              4,
+              4,
+              3,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "minimum_charge": 5,
+            "some_minimum_path_collides": false,
+            "target": 1
+          },
+          "witness_sha256": "5832516218e758c99796345c177c82e722299d11fb0d86ca5216d6326275cfdc",
+          "word_integer": 7381,
+          "word_left_to_right": "1010101100111000000"
+        },
+        {
+          "H": 12,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3,
+              -2
+            ],
+            "injective_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3,
+              -2
+            ],
+            "minimum_charge": 3,
+            "some_minimum_path_collides": true,
+            "target": -2
+          },
+          "ones": [
+            -9,
+            -7,
+            -5,
+            -3,
+            -2,
+            1,
+            2,
+            3
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": [
+              5,
+              4,
+              4,
+              3,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1
+            ],
+            "injective_path": [
+              5,
+              4,
+              4,
+              3,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              2,
+              1
+            ],
+            "minimum_charge": 5,
+            "some_minimum_path_collides": false,
+            "target": 1
+          },
+          "witness_sha256": "8c8ef6d55b709812a94adb1ab85b695385b664ee30c3dcbe635ab50b247ca231",
+          "word_integer": 7381,
+          "word_left_to_right": "1010101100111000000"
+        },
+        {
+          "H": 11,
+          "W": 9,
+          "left": {
+            "injective_minimum_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3
+            ],
+            "injective_path": [
+              -9,
+              -8,
+              -7,
+              -6,
+              -5,
+              -4,
+              -3,
+              -4,
+              -3,
+              -3,
+              -4,
+              -3
+            ],
+            "minimum_charge": 3,
+            "some_minimum_path_collides": true,
+            "target": -3
+          },
+          "ones": [
+            -9,
+            -7,
+            -5,
+            -3,
+            -2,
+            1,
+            2,
+            4
+          ],
+          "p": 2,
+          "right": {
+            "injective_minimum_path": [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "injective_path": [
+              6,
+              5,
+              4,
+              3,
+              2,
+              1,
+              2,
+              1,
+              1,
+              2,
+              1,
+              1
+            ],
+            "minimum_charge": 4,
+            "some_minimum_path_collides": false,
+            "target": 1
+          },
+          "witness_sha256": "051c1862ad3025da5e206b73f3fdf0001398c37b67523d973245dfcef78a59b1",
+          "word_integer": 11477,
+          "word_left_to_right": "1010101100110100000"
+        }
+      ]
+    },
+    "parameter_range": {
+      "H": "every admissible inclusive cutoff through the inherited exact maximum",
+      "W_values": [
+        9
+      ],
+      "p_values": [
+        2
+      ]
+    },
+    "witness_hashes": [
+      "70f8c4f5963eadaf2ce0ca1737f26b431da90303a4e726a9eed5da167038bd22",
+      "4c266f23d1d7806750dd46e4f3a8cdb9ca5cc4ba5c9aa2a88004a4f2658ffa00",
+      "1b4867aa9dabef06416629f8ef9464c3a15c2f3b6f579cd03bfa0b235c73b4f2",
+      "382dfab47030ed0f38f946b1ee05b29191decceb1159e2bfa5d6d0a1580a072f",
+      "d419e42a2b65e4cd0face282385f92f546293b0f002d322314cb6dde607b118f",
+      "dac7529248bb7fb65d4c652d75aca78f71e3bc80a17d415295cf0ec503de1df6",
+      "5c99a3f04f3342a8b2136aad8ce209a066a038f8592b2444a8cfcd9a511b75b9",
+      "5832516218e758c99796345c177c82e722299d11fb0d86ca5216d6326275cfdc",
+      "8c8ef6d55b709812a94adb1ab85b695385b664ee30c3dcbe635ab50b247ca231",
+      "051c1862ad3025da5e206b73f3fdf0001398c37b67523d973245dfcef78a59b1"
+    ]
+  },
+  "result_counts": {
+    "admissible_instances": 523945,
+    "available_right_injective_failure": 391,
+    "configuration_periods": 524287,
+    "left_some_minimum_path_collides": 171
+  },
+  "schema_version": 1,
+  "source_commit": "a624960a6a8083a24f2a85352ccc9e8c4444d18a",
+  "source_script": "research/cutoff_path_selection/scripts/side_target_audit.py",
+  "source_script_sha256": "712232320c1a03d0ffa14a1a7cf6fa47de4d23bf235103775b2e265fc139c5a3",
+  "witness_hashes": [
+    "70f8c4f5963eadaf2ce0ca1737f26b431da90303a4e726a9eed5da167038bd22",
+    "4c266f23d1d7806750dd46e4f3a8cdb9ca5cc4ba5c9aa2a88004a4f2658ffa00",
+    "1b4867aa9dabef06416629f8ef9464c3a15c2f3b6f579cd03bfa0b235c73b4f2",
+    "382dfab47030ed0f38f946b1ee05b29191decceb1159e2bfa5d6d0a1580a072f",
+    "d419e42a2b65e4cd0face282385f92f546293b0f002d322314cb6dde607b118f",
+    "dac7529248bb7fb65d4c652d75aca78f71e3bc80a17d415295cf0ec503de1df6",
+    "5c99a3f04f3342a8b2136aad8ce209a066a038f8592b2444a8cfcd9a511b75b9",
+    "5832516218e758c99796345c177c82e722299d11fb0d86ca5216d6326275cfdc",
+    "8c8ef6d55b709812a94adb1ab85b695385b664ee30c3dcbe635ab50b247ca231",
+    "051c1862ad3025da5e206b73f3fdf0001398c37b67523d973245dfcef78a59b1"
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "claim_status": "PROVED_BOUNDED",
+  "command": "/home/cliff/R30/.venv/bin/python /home/cliff/R30/research/cutoff_path_selection/scripts/exchange_analysis.py",
+  "conventions": {
+    "charged": "arrival child satisfies abs(child) >= abs(parent)",
+    "colour": "(A-cone intersected with [-W,W], arrival time mod p)",
+    "path_scope": "real adjacent defect vertices in every layer"
+  },
+  "known_rule30_exchange": {
+    "H": 13,
+    "W": 9,
+    "all_replacement_segments": [
+      [
+        -3,
+        -4,
+        -3,
+        -3,
+        -4,
+        -3
+      ],
+      [
+        -3,
+        -4,
+        -3,
+        -3,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -4,
+        -3,
+        -2,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -3,
+        -3,
+        -3,
+        -4,
+        -3
+      ],
+      [
+        -3,
+        -3,
+        -3,
+        -3,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -3,
+        -3,
+        -2,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -3,
+        -2,
+        -3,
+        -4,
+        -3
+      ],
+      [
+        -3,
+        -3,
+        -2,
+        -3,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -3,
+        -2,
+        -2,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -3,
+        -3,
+        -4,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -3,
+        -3,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -3,
+        -2,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -2,
+        -3,
+        -4,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -2,
+        -3,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -2,
+        -2,
+        -2,
+        -3
+      ],
+      [
+        -3,
+        -2,
+        -1,
+        -2,
+        -2,
+        -3
+      ]
+    ],
+    "colliding_minimum_path_count": 1,
+    "colliding_objective": [
+      1,
+      1,
+      2,
+      3,
+      [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -2,
+        -2,
+        -3,
+        -4,
+        -3,
+        -2,
+        -1
+      ]
+    ],
+    "colliding_path": [
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -2,
+      -2,
+      -3,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "colliding_segment": [
+      -3,
+      -2,
+      -2,
+      -3,
+      -4,
+      -3
+    ],
+    "collision_geometry": {
+      "collision_interval_unique_geodesic": true,
+      "cone": [
+        -9,
+        6
+      ],
+      "cone_kind": "left_clipped",
+      "coordinates": [
+        -2,
+        -3,
+        -4
+      ],
+      "earlier_time": 8,
+      "gap": 2,
+      "later_time": 10,
+      "phase_gap_multiple": 1,
+      "same_side_clipped_ballistic": true,
+      "side": "left"
+    },
+    "collision_vertex_records": [
+      {
+        "A_cone": [
+          -9,
+          6
+        ],
+        "A_neighbourhood": "101",
+        "B_neighbourhood": "011",
+        "actual_left_edge_distance": 7,
+        "actual_right_edge_distance": 7,
+        "coordinate": -2,
+        "declared_left_edge_distance": 7,
+        "declared_right_edge_distance": 11,
+        "distance_from_centre": 2,
+        "incoming_charged_by_parent": [
+          [
+            -3,
+            false
+          ],
+          [
+            -2,
+            true
+          ]
+        ],
+        "key": [
+          8,
+          -2
+        ],
+        "minimum_charge_to_reach": 1,
+        "minimum_remaining_charge_to_target": 2,
+        "on_minimum_charge_route_to_target": true,
+        "phase": 0,
+        "product_state": "01",
+        "time": 8,
+        "valid_child_coordinates": [
+          -3,
+          -2
+        ],
+        "valid_parent_coordinates": [
+          -3,
+          -2
+        ]
+      },
+      {
+        "A_cone": [
+          -9,
+          6
+        ],
+        "A_neighbourhood": "000",
+        "B_neighbourhood": "001",
+        "actual_left_edge_distance": 5,
+        "actual_right_edge_distance": 9,
+        "coordinate": -4,
+        "declared_left_edge_distance": 5,
+        "declared_right_edge_distance": 13,
+        "distance_from_centre": 4,
+        "incoming_charged_by_parent": [
+          [
+            -3,
+            true
+          ]
+        ],
+        "key": [
+          10,
+          -4
+        ],
+        "minimum_charge_to_reach": 3,
+        "minimum_remaining_charge_to_target": 0,
+        "on_minimum_charge_route_to_target": true,
+        "phase": 0,
+        "product_state": "01",
+        "time": 10,
+        "valid_child_coordinates": [
+          -5,
+          -4,
+          -3
+        ],
+        "valid_parent_coordinates": [
+          -3
+        ]
+      }
+    ],
+    "first_common_time_after_collision": 11,
+    "first_common_time_before_collision": 6,
+    "initial": [
+      -9,
+      -7,
+      -1,
+      5
+    ],
+    "initial_word_left_to_right": "1010000010000010000",
+    "minimum_path_count": 16,
+    "minimum_target_charge": 3,
+    "p": 2,
+    "repairing_objective": [
+      0,
+      0,
+      0,
+      3,
+      [
+        -9,
+        -8,
+        -7,
+        -6,
+        -5,
+        -4,
+        -3,
+        -4,
+        -3,
+        -3,
+        -4,
+        -3,
+        -2,
+        -1
+      ]
+    ],
+    "repairing_path": [
+      -9,
+      -8,
+      -7,
+      -6,
+      -5,
+      -4,
+      -3,
+      -4,
+      -3,
+      -3,
+      -4,
+      -3,
+      -2,
+      -1
+    ],
+    "repairing_segment": [
+      -3,
+      -4,
+      -3,
+      -3,
+      -4,
+      -3
+    ],
+    "replacement_segment_count": 16,
+    "target": -1
+  },
+  "python_version": "3.12.3",
+  "result_counts": {
+    "replacement_segments": 16,
+    "rule30_colliding_minimum_paths": 1,
+    "rule30_minimum_paths": 16,
+    "synthetic_obstructions": 1
+  },
+  "schema_version": 1,
+  "source_commit": "bb9a9c88b530f8082f542e53b1b814f09a0c73b6",
+  "source_script": "research/cutoff_path_selection/scripts/exchange_analysis.py",
+  "source_script_sha256": "f8b9f6bba8b7b698e68b7b0850ea36fd55d779a00791da6e4726888536beb215",
+  "synthetic_outer_ray_obstruction": {
+    "H": 5,
+    "W": 1,
+    "claim_status": "REFUTED",
+    "explanation": "the unique path is the outward ray; every A-cone is empty and each phase repeats",
+    "layers": [
+      [
+        3
+      ],
+      [
+        4
+      ],
+      [
+        5
+      ],
+      [
+        6
+      ],
+      [
+        7
+      ],
+      [
+        8
+      ]
+    ],
+    "p": 2,
+    "refuted_statement": "the Phase-2 geometric/path-DAG axioms alone imply S1",
+    "unique_path_multiplicity": 3
+  }
+}

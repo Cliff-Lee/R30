@@ -1,0 +1,54 @@
+{
+  "claim_status": "PROVED_BOUNDED",
+  "command": "/home/cliff/R30/.venv/bin/python /home/cliff/R30/research/cutoff_path_selection/scripts/minimum_scope_audit.py --p-max 6 --width-max 6 --witness-cap 5 --only-p 2 --only-width 8 --output research/cutoff_path_selection/data/minimum-scope-p2-w8.json",
+  "conventions": {
+    "centre_agreement": "period dividing p allowed, from time zero through inclusive H",
+    "injective": "charged A-cone/phase colours are pairwise distinct",
+    "minimum": "minimum charged-arrival count to that target",
+    "target": "least absolute coordinate at H, positive on a tie"
+  },
+  "input_table": "results/exact_transitions.csv",
+  "input_table_sha256": "fc181c3d70193d927b8d103ca496ef4a8e231b5b17a3ee30d81ead3c8e4679f3",
+  "python_version": "3.12.3",
+  "result": {
+    "by_period": {
+      "2": {
+        "admissible_instances": 130465,
+        "configuration_periods": 131071
+      }
+    },
+    "claim_status": "PROVED_BOUNDED",
+    "counts": {
+      "admissible_instances": 130465,
+      "configuration_periods": 131071
+    },
+    "elapsed_seconds": 26.316980912000872,
+    "first_witnesses": {
+      "canonical_collides_but_minimum_injective": [],
+      "minimum_failure_but_target_injective": [],
+      "minimum_injective_failure": [],
+      "some_minimum_path_collides": [],
+      "target_failure_but_unrestricted_injective": [],
+      "unrestricted_injective_failure": []
+    },
+    "parameter_range": {
+      "H": "every admissible inclusive cutoff through the inherited exact maximum",
+      "W_values": [
+        8
+      ],
+      "p_values": [
+        2
+      ]
+    },
+    "witness_hashes": []
+  },
+  "result_counts": {
+    "admissible_instances": 130465,
+    "configuration_periods": 131071
+  },
+  "schema_version": 1,
+  "source_commit": "97077f7a238a64361e90b8b53c97d6e09a9ab5e4",
+  "source_script": "research/cutoff_path_selection/scripts/minimum_scope_audit.py",
+  "source_script_sha256": "81d2b3409e5b32cd19545c2eb4d0b22850900bc72de2e4c249476893ff337e19",
+  "witness_hashes": []
+}
