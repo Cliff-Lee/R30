@@ -1,0 +1,39 @@
+{
+  "claim_status": "PROVED_BOUNDED",
+  "command": "/home/cliff/R30/.venv/bin/python /home/cliff/R30/research/cutoff_path_selection/scripts/outward_selector.py",
+  "conventions": {
+    "injective": "charged A-cone/phase colours are pairwise distinct",
+    "parent": "minimum-coordinate valid parent for a negative target, maximum-coordinate valid parent for a positive target",
+    "target": "closest negative cutoff defect if present, otherwise closest positive defect"
+  },
+  "input_table": "results/exact_transitions.csv",
+  "input_table_sha256": "fc181c3d70193d927b8d103ca496ef4a8e231b5b17a3ee30d81ead3c8e4679f3",
+  "python_version": "3.12.3",
+  "result": {
+    "claim_status": "PROVED_BOUNDED",
+    "domains": {
+      "approved_grid": {
+        "admissible_instances": 1043919,
+        "configuration_periods": 1048518
+      },
+      "hostile_p2_w9": {
+        "admissible_instances": 523945,
+        "configuration_periods": 524287
+      }
+    },
+    "elapsed_seconds": 10.926008536000154,
+    "first_collisions": [],
+    "totals": {
+      "admissible_instances": 1567864,
+      "configuration_periods": 1572805
+    }
+  },
+  "result_counts": {
+    "admissible_instances": 1567864,
+    "configuration_periods": 1572805
+  },
+  "schema_version": 1,
+  "source_commit": "6fc77f13b1c9d933d4d8a785b2c425f1ca5e8045",
+  "source_script": "research/cutoff_path_selection/scripts/outward_selector.py",
+  "source_script_sha256": "cbaf0f6022ede24a7ff318cbafc83cd2d0d4db980a8e14dcbe9c9d8d93e37e92"
+}
