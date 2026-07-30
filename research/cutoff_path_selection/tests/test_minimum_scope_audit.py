@@ -127,3 +127,23 @@ def test_targeted_run_records_exact_parameter_lists() -> None:
     result = audit.run_audit((2,), (1,), witness_cap=1)
     assert result["parameter_range"]["p_values"] == [2]
     assert result["parameter_range"]["W_values"] == [1]
+
+
+def test_word_payload_uses_left_to_right_coordinate_convention() -> None:
+    payload = audit.word_payload(
+        16645,
+        9,
+        2,
+        13,
+        {
+            "target": -1,
+            "minimum_charge": 3,
+            "canonical_multiplicity": 1,
+            "canonical_path": (),
+            "minimum_injective": (),
+            "target_injective": (),
+            "unrestricted_injective": (),
+        },
+    )
+    assert payload["ones"] == [-9, -7, -1, 5]
+    assert payload["word_left_to_right"] == "1010000010000010000"

@@ -147,13 +147,15 @@ def word_payload(
     horizon: int,
     result: dict[str, Any],
 ) -> dict[str, Any]:
-    text = format(word, f"0{2 * width + 1}b")
+    initial = optimal.literal.decode(word, width)
+    text = "".join(
+        "1" if coordinate in initial else "0"
+        for coordinate in range(-width, width + 1)
+    )
     payload = {
         "word_integer": word,
         "word_left_to_right": text,
-        "ones": [
-            index - width for index, bit in enumerate(text) if bit == "1"
-        ],
+        "ones": sorted(initial),
         "p": period,
         "W": width,
         "H": horizon,
