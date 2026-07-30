@@ -450,6 +450,180 @@ def solver_version(solver: Path) -> str:
     return (completed.stdout + completed.stderr).strip()
 
 
+def certify_case(args: argparse.Namespace) -> dict[str, object]:
+    """Emit and independently check one bounded UNSAT instance."""
+    query = encode_query(
+        args.left_support,
+        args.right_support,
+        args.centre_period,
+        args.transient,
+        args.horizon,
+        args.exact_centre_period,
+        args.side,
+        args.q_max,
+    )
+    solver = args.solver.resolve()
+    checker = args.checker.resolve()
+    mode = "exact" if args.exact_centre_period else "dividing"
+    stem = (
+        f"p{args.centre_period:02d}-L{args.left_support:02d}"
+        f"-R{args.right_support:02d}-T{args.transient:02d}"
+        f"-H{args.horizon:03d}-{mode}-{args.side}-q{args.q_max:02d}"
+    )
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    cnf_path = args.output_dir / f"{stem}.cnf"
+    proof_path = args.output_dir / f"{stem}.drat"
+    core_path = args.output_dir / f"{stem}.core.cnf"
+    log_path = args.output_dir / f"{stem}.log"
+    record_path = args.output_dir / f"{stem}.json"
+    cnf_path.write_text(query.cnf.render(), encoding="ascii")
+
+    solver_command = [
+        str(solver),
+        f"--seed={args.seed}",
+        "--checkproof=3",
+        "--no-binary",
+        str(cnf_path),
+        str(proof_path),
+    ]
+    started = time.monotonic()
+    solved = subprocess.run(
+        solver_command,
+        capture_output=True,
+        text=True,
+        timeout=args.timeout_seconds,
+        check=False,
+    )
+    solver_elapsed = time.monotonic() - started
+    solver_output = solved.stdout + solved.stderr
+    solver_unsat = (
+        solved.returncode == 20 and "s UNSATISFIABLE" in solver_output
+    )
+
+    checker_command = [
+        str(checker),
+        str(cnf_path),
+        str(proof_path),
+        "-c",
+        str(core_path),
+    ]
+    checked: subprocess.CompletedProcess[str] | None = None
+    checker_elapsed: float | None = None
+    if solver_unsat and proof_path.exists():
+        started = time.monotonic()
+        checked = subprocess.run(
+            checker_command,
+            capture_output=True,
+            text=True,
+            timeout=args.timeout_seconds,
+            check=False,
+        )
+        checker_elapsed = time.monotonic() - started
+    checker_output = (
+        "" if checked is None else checked.stdout + checked.stderr
+    )
+    verified = bool(
+        checked is not None
+        and checked.returncode == 0
+        and "s VERIFIED" in checker_output
+    )
+    log_path.write_text(
+        "===== CADICAL =====\n"
+        + solver_output
+        + "\n===== DRAT-TRIM =====\n"
+        + checker_output,
+        encoding="utf-8",
+    )
+
+    def artifact(path: Path) -> dict[str, object] | None:
+        if not path.exists():
+            return None
+        return {
+            "path": str(path),
+            "bytes": path.stat().st_size,
+            "sha256": file_sha256(path),
+        }
+
+    record: dict[str, object] = {
+        "claim_status": (
+            "PROVED_BOUNDED_UNSAT"
+            if verified
+            else "UNKNOWN_CERTIFICATE_NOT_VERIFIED"
+        ),
+        "scope_warning": (
+            "This proves only the stated finite CNF UNSAT; it is not an "
+            "infinite lifting theorem or a finite-support counterexample result."
+        ),
+        "source_commit": args.source_commit,
+        "model": "finite-support configuration on the bi-infinite zero background",
+        "boundary_condition": (
+            "initial support is contained in [-L,R], with exact zero background"
+        ),
+        "query": {
+            "p": args.centre_period,
+            "L": args.left_support,
+            "R": args.right_support,
+            "transient": args.transient,
+            "inclusive_horizon": args.horizon,
+            "centre_mode": mode,
+            "pair_side": args.side,
+            "excluded_pair_periods": [1, args.q_max],
+            "variables": query.cnf.variable_count,
+            "clauses": len(query.cnf.clauses),
+        },
+        "encoding": (
+            "eight forbidden truth-table rows per Rule 30 transition, "
+            "equality clauses for the centre, and XOR witnesses for "
+            "failure of each tested pair period"
+        ),
+        "solver": {
+            "name": "CaDiCaL",
+            "path": str(solver),
+            "version": solver_version(solver),
+            "sha256": file_sha256(solver),
+            "seed": args.seed,
+            "returncode": solved.returncode,
+            "reported_unsat": solver_unsat,
+            "runtime_seconds": round(solver_elapsed, 6),
+            "command": solver_command,
+        },
+        "checker": {
+            "name": "drat-trim",
+            "path": str(checker),
+            "sha256": file_sha256(checker),
+            "returncode": None if checked is None else checked.returncode,
+            "reported_verified": verified,
+            "runtime_seconds": (
+                None
+                if checker_elapsed is None
+                else round(checker_elapsed, 6)
+            ),
+            "command": checker_command,
+        },
+        "artifacts": {
+            "cnf": artifact(cnf_path),
+            "proof": artifact(proof_path),
+            "core": artifact(core_path),
+            "log": artifact(log_path),
+        },
+        "independent_validation": (
+            "The encoding is exhaustively compared with a literal simulator "
+            "on all small configurations in test_finite_support_search.py; "
+            "drat-trim independently checked this saved CNF and DRAT proof."
+        ),
+        "python": platform.python_version(),
+    }
+    record_path.write_text(
+        json.dumps(record, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+    )
+    if not verified:
+        raise RuntimeError(
+            f"certificate did not verify; inspect {record_path} and {log_path}"
+        )
+    return record
+
+
 def run_grid(args: argparse.Namespace) -> dict[str, object]:
     solver = args.solver.resolve()
     cases: list[dict[str, object]] = []
@@ -598,6 +772,33 @@ def main() -> None:
     grid.add_argument("--source-commit", default="WORKTREE")
     grid.add_argument("--json", type=Path, required=True)
     grid.add_argument("--csv", type=Path, required=True)
+    certify = subparsers.add_parser("certify")
+    certify.add_argument("--left-support", type=int, required=True)
+    certify.add_argument("--right-support", type=int, required=True)
+    certify.add_argument("--centre-period", type=int, required=True)
+    certify.add_argument("--transient", type=int, required=True)
+    certify.add_argument("--horizon", type=int, required=True)
+    certify.add_argument("--exact-centre-period", action="store_true")
+    certify.add_argument("--side", choices=("left", "right"), required=True)
+    certify.add_argument("--q-max", type=int, required=True)
+    certify.add_argument(
+        "--solver",
+        type=Path,
+        default=Path("/home/cliff/opt/bin/cadical"),
+    )
+    certify.add_argument(
+        "--checker",
+        type=Path,
+        default=Path("/home/cliff/opt/bin/drat-trim"),
+    )
+    certify.add_argument("--seed", type=int, default=30)
+    certify.add_argument("--timeout-seconds", type=float, default=60.0)
+    certify.add_argument("--source-commit", default="WORKTREE")
+    certify.add_argument(
+        "--output-dir",
+        type=Path,
+        default=Path("research/width2_lifting/certificates"),
+    )
     args = parser.parse_args()
     if args.mode == "grid":
         args.invoked_command = (
@@ -619,6 +820,9 @@ def main() -> None:
             encoding="utf-8",
         )
         write_grid_csv(args.csv, report["cases"])  # type: ignore[arg-type]
+    elif args.mode == "certify":
+        record = certify_case(args)
+        print(json.dumps(record, indent=2, sort_keys=True))
 
 
 if __name__ == "__main__":
