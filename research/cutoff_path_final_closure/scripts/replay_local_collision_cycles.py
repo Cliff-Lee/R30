@@ -12,7 +12,9 @@ import argparse
 import hashlib
 import json
 import platform
+import shlex
 import subprocess
+import sys
 from collections import Counter
 from pathlib import Path
 from typing import Iterable, Sequence
@@ -293,7 +295,7 @@ def replay_specification(specification: dict[str, object]) -> dict[str, object]:
         raise AssertionError(
             "a local-cycle witness unexpectedly refuted the selector"
         )
-    return {
+    result = {
         **specification,
         "initial": list(initial),
         "path": list(path),
@@ -312,6 +314,11 @@ def replay_specification(specification: dict[str, object]) -> dict[str, object]:
             for time_index in range(horizon + 1)
         ],
     }
+    canonical = json.dumps(
+        result, sort_keys=True, separators=(",", ":")
+    ).encode()
+    result["witness_sha256"] = hashlib.sha256(canonical).hexdigest()
+    return result
 
 
 def sha256_file(path: Path) -> str:
@@ -332,7 +339,7 @@ def git_head() -> str:
     ).stdout.strip()
 
 
-def build_payload() -> dict[str, object]:
+def build_payload(command: Sequence[str] | None = None) -> dict[str, object]:
     script = Path(__file__).resolve()
     witnesses = tuple(
         replay_specification(specification)
@@ -345,6 +352,25 @@ def build_payload() -> dict[str, object]:
         "source_script": str(script.relative_to(ROOT)),
         "source_script_sha256": sha256_file(script),
         "python_version": platform.python_version(),
+        "command": shlex.join(
+            command
+            if command is not None
+            else (sys.executable, str(script))
+        ),
+        "parameter_range": {
+            "p": [2, 2],
+            "W_values": [1, 10, 14],
+            "H": [4, 4],
+        },
+        "exact_conventions": {
+            "charged": "|child| >= |parent|",
+            "cone": "[i-t,i+t] intersect [-W,W], with empty as null",
+            "phase": "arrival time modulo p",
+            "selector": (
+                "closest negative final defect if present, otherwise "
+                "closest positive; outward real parent during backtracking"
+            ),
+        },
         "configuration_class": (
             "explicit nonzero configurations supported within [-W,W]"
         ),
@@ -363,7 +389,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     arguments = parser.parse_args(argv)
-    payload = build_payload()
+    command = [sys.executable, str(Path(__file__).resolve())]
+    if arguments.output != DEFAULT_OUTPUT:
+        command.extend(("--output", str(arguments.output)))
+    payload = build_payload(command)
     arguments.output.parent.mkdir(parents=True, exist_ok=True)
     arguments.output.write_text(
         json.dumps(payload, indent=2, sort_keys=True) + "\n",

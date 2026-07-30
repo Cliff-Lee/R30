@@ -4,8 +4,13 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import itertools
 import json
+import platform
+import shlex
+import subprocess
+import sys
 from collections import Counter
 from pathlib import Path
 from typing import Iterable, Sequence
@@ -21,6 +26,31 @@ DEFAULT_OUTPUT = (
 
 Cone = tuple[int, int] | None
 Colour = tuple[Cone, int]
+
+
+def sha256_file(path: Path) -> str:
+    digest = hashlib.sha256()
+    with path.open("rb") as handle:
+        for block in iter(lambda: handle.read(1 << 20), b""):
+            digest.update(block)
+    return digest.hexdigest()
+
+
+def git_head() -> str:
+    return subprocess.run(
+        ["git", "rev-parse", "HEAD"],
+        cwd=ROOT,
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
+
+
+def object_sha256(value: object) -> str:
+    canonical = json.dumps(
+        value, sort_keys=True, separators=(",", ":")
+    ).encode()
+    return hashlib.sha256(canonical).hexdigest()
 
 
 def rule30(left: int, centre: int, right: int) -> int:
@@ -249,7 +279,7 @@ def synthetic_orientation_witnesses() -> dict[str, object]:
         )
     negative_collision = collision_pairs(negative_path, 2, 3)
     positive_collision = collision_pairs(positive_path, 2, 3)
-    return {
+    result = {
         "classification_only_not_rule30_product": True,
         "negative": {
             "path": negative_path,
@@ -266,12 +296,34 @@ def synthetic_orientation_witnesses() -> dict[str, object]:
             ),
         },
     }
+    result["witness_sha256"] = object_sha256(result)
+    return result
 
 
-def build_payload() -> dict[str, object]:
+def build_payload(command: Sequence[str] | None = None) -> dict[str, object]:
+    script = Path(__file__).resolve()
     return {
         "schema_version": 1,
         "claim_status": "PROVED_BOUNDED",
+        "source_commit": git_head(),
+        "source_script": str(script.relative_to(ROOT)),
+        "source_script_sha256": sha256_file(script),
+        "python_version": platform.python_version(),
+        "command": shlex.join(
+            command
+            if command is not None
+            else (sys.executable, str(script))
+        ),
+        "exact_conventions": {
+            "path_class": (
+                "all fixed-sign nearest-neighbour synthetic paths in the "
+                "stated geometric range; not asserted to be Rule 30 paths"
+            ),
+            "charged": "|child| >= |parent|",
+            "cone": "[i-t,i+t] intersect [-W,W], with empty as null",
+            "phase": "arrival time modulo p",
+            "collision": "two charged arrivals with equal cone and phase",
+        },
         "truth_table": truth_table_audit(),
         "geometric": geometric_audit(),
         "orientation_witnesses": synthetic_orientation_witnesses(),
@@ -287,7 +339,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, default=DEFAULT_OUTPUT)
     args = parser.parse_args(argv)
-    payload = build_payload()
+    command = [sys.executable, str(Path(__file__).resolve())]
+    if args.output != DEFAULT_OUTPUT:
+        command.extend(("--output", str(args.output)))
+    payload = build_payload(command)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(
         json.dumps(payload, indent=2, sort_keys=True) + "\n",
