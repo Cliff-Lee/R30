@@ -1,0 +1,10 @@
+id,status,scope,phase,horizon,entry,variables,clauses,verification,limitation
+ring-minimal-7,PROVED_FINITE_ENUMERATION,periodic rings sizes 1..7,,,,"254 states","two independent local rules","does not concern finite support"
+ring-fullshift-lift,PROVED,spatially 7-periodic full shift,,,,"4 transitions","literal Rule 30 local check","not finite support or zero-tail"
+trace-left-inverse,PROVED,arbitrary genuine width-two temporal trace,,,,"291272 checks through length 7","literal truth-table exhaustion","reconstructs left only"
+tail-01-T200-e050,UNSAT_BOUNDED,finite dependency cone,01,200,50,40401,240352,"drat-trim s VERIFIED","not an infinite-tail theorem"
+tail-10-T200-e050,UNSAT_BOUNDED,finite dependency cone,10,200,50,40401,240352,"drat-trim s VERIFIED","not an infinite-tail theorem"
+tail-01-T200-e200,SAT_BOUNDED,finite dependency cone,01,200,200,40401,240202,"all clauses and literal replay VERIFIED","not an eternal witness"
+tail-10-T200-e200,SAT_BOUNDED,finite dependency cone,10,200,200,40401,240202,"all clauses and literal replay VERIFIED","not an eternal witness"
+tail-01-T200-interior,UNKNOWN,finite dependency cone,01,200,"75;100;125;150;175;190",40401,"varies","10-second samples timed out","UNKNOWN"
+tail-10-T200-interior,UNKNOWN,finite dependency cone,10,200,"100;125;150;175;190",40401,"varies","10-second samples timed out","UNKNOWN"

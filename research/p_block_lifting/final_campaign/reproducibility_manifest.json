@@ -1,0 +1,49 @@
+{
+  "campaign": "final bounded p-block-lifting campaign",
+  "date": "2026-07-30",
+  "repository": "/home/cliff/R30",
+  "required_ancestor": "60df6d9",
+  "starting_commit": "2788571a6533667e40b4fdf7921888cf2adcc2cc",
+  "branch": "research/p_block_lifting-final-campaign",
+  "tools": {
+    "python": "3.12.3",
+    "pytest": "9.1.1",
+    "cadical": "3.0.0",
+    "drat_trim": "/home/cliff/opt/bin/drat-trim"
+  },
+  "commands": [
+    "python3 research/p_block_lifting/final_campaign/experiments/verify_lifting_boundary.py --max-ring 8 --emit research/p_block_lifting/final_campaign/data/lifting_boundary_report.json",
+    "python3 -m py_compile research/p_block_lifting/experiments/*.py research/p_block_lifting/tests/*.py research/p_block_lifting/final_campaign/experiments/*.py research/p_block_lifting/final_campaign/tests/*.py",
+    "python3 -m pytest -q research/p_block_lifting/tests research/p_block_lifting/final_campaign/tests",
+    "/home/cliff/opt/bin/drat-trim research/p_block_lifting/certs/tail-01-T200-e050.cnf research/p_block_lifting/certs/tail-01-T200-e050.drat",
+    "/home/cliff/opt/bin/drat-trim research/p_block_lifting/certs/tail-10-T200-e050.cnf research/p_block_lifting/certs/tail-10-T200-e050.drat"
+  ],
+  "test_results": {
+    "baseline_before_changes": "24 passed in 2.32s",
+    "combined_after_changes": "28 passed in 2.44s",
+    "py_compile": "PASS",
+    "git_diff_check": "PASS",
+    "json_csv_parse": "PASS"
+  },
+  "sha256": {
+    "final_campaign/experiments/verify_lifting_boundary.py": "5b758871900d69c6fcfbad1be0ff49aa3f3b0e5e485648f1f531931735029cf3",
+    "final_campaign/tests/test_lifting_boundary.py": "f24542045af7468c8df9fa8bfc204c8c987700a4e30ec8c736eb38d346aa9202",
+    "final_campaign/data/lifting_boundary_report.json": "bbbe8cfceaede5d3bea06205fe5dd9d10791a2d05018297ded7c99c33a0379f0",
+    "certs/tail-01-T200-e050.cnf": "0568765df865028aeff5b0cf81929786b1c781d9ffdc78e7be34d105d93aad3b",
+    "certs/tail-10-T200-e050.cnf": "491bf4cbe61d5fa5513b685b31ce7a5ad9f2d691d7381318cef41129d037bb84",
+    "certs/tail-01-T200-e050.drat": "5cc6d3ca61c9d5154090b2b8d401b21a4ac7c8547986edcb710041bb6ddca808",
+    "certs/tail-10-T200-e050.drat": "2d1d3ff21fe9205eea13cefb116a555c854064ba32c65aacb9829814010a0a9b",
+    "tmp/zero_tail_01_T200_e200.witness": "b09015ab47aff6b813b4c3c891ae9b033d9630c8a7ff2439885f7df5d7d51deb",
+    "tmp/zero_tail_10_T200_e200.witness": "b68f2bc1c7f200a6b25be1ae050dfd1840fc316c9af08b29c79fbe8772de4d7a"
+  },
+  "certificate_status": {
+    "01_T200_e050": "drat-trim s VERIFIED",
+    "10_T200_e050": "drat-trim s VERIFIED"
+  },
+  "witness_status": {
+    "01_T200_e200": "all clauses and literal Rule 30 replay VERIFIED",
+    "10_T200_e200": "all clauses and literal Rule 30 replay VERIFIED"
+  },
+  "large_artifact_policy": "Depth-200 DRAT and witness files remain intentionally ignored local artifacts; hashes are retained here.",
+  "unknown_policy": "All sampled interior depth-200 timeouts remain UNKNOWN."
+}

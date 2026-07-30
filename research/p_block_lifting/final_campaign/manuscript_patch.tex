@@ -1,0 +1,54 @@
+% Manuscript-ready p=2 boundary material. This file is deliberately not
+% applied to the main manuscript.
+
+\begin{proposition}[One-sided reconstruction from a width-two trace]
+Let $(x_i^t)_{i\in\mathbb Z,t\geq0}$ be a Rule~30 spacetime.  The two
+temporal columns $(x_i^t)_{t\geq0}$ and $(x_{i+1}^t)_{t\geq0}$ uniquely
+determine every column strictly to their left.
+\end{proposition}
+
+\begin{proof}
+Writing the Rule~30 local rule as
+\[
+ f(\ell,c,r)=\ell\oplus(c\lor r),
+\]
+we can solve uniquely for its left input:
+\[
+ x_{i-1}^t=x_i^{t+1}\oplus(x_i^t\lor x_{i+1}^t).
+\]
+This reconstructs column $i-1$ pointwise in time.  Repeating the same
+calculation reconstructs columns $i-2,i-3,\ldots$.
+\end{proof}
+
+\begin{proposition}[Width-one period two does not force its neighbour]
+There exists a spatially periodic Rule~30 spacetime on $\{0,1\}^{\mathbb Z}$
+whose column at site zero has exact temporal period two while the column at
+site one has exact temporal period four.
+\end{proposition}
+
+\begin{proof}
+Repeat the following four words periodically in space, with each displayed
+word listing residues $0,1,\ldots,6$:
+\[
+1111101,\qquad0000001,\qquad1000011,\qquad0100110.
+\]
+A direct application of the Rule~30 table sends each word to the next and
+the last back to the first.  Spatial periodic repetition preserves every
+radius-one neighbourhood, so these ring updates are also updates on the full
+shift.  Site zero has trace $1010$, whereas site one has trace $1001$.
+These have exact periods two and four, respectively.
+\end{proof}
+
+\paragraph{Limitation.}
+The preceding orbit is spatially periodic and therefore has infinite
+support.  It does not address finite-support configurations or
+eventually-zero tails.  In particular, it does not settle whether a
+finite-support Rule~30 configuration can have an eternally alternating
+centre trace.  That question remains open.
+
+\paragraph{Computational note.}
+An exhaustive enumeration, implemented independently with the literal
+eight-row truth table and with the Boolean formula
+$\ell\oplus(c\lor r)$, finds no ring of size at most six with the property
+above.  Thus seven is minimal within the stated periodic-ring class.  This
+finite minimality calculation is separate from the explicit existence proof.

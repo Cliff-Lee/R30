@@ -1,0 +1,73 @@
+{
+  "epistemic_policy": "Every result is limited to its stated scope; UNKNOWN remains UNKNOWN.",
+  "new_results": [
+    {
+      "id": "ring-minimal-7",
+      "status": "PROVED_FINITE_ENUMERATION",
+      "scope": "periodic rings of sizes 1 through 7",
+      "result": "seven is the minimum size for the stated centre-p2/neighbour-not-p2 cycle property",
+      "verification": "literal table and Boolean-form enumerations agree"
+    },
+    {
+      "id": "ring-fullshift-lift",
+      "status": "PROVED",
+      "scope": "spatially seven-periodic configurations on the full shift",
+      "result": "exact period-two centre and exact period-four right neighbour",
+      "verification": "four explicit Rule 30 transitions",
+      "limitation": "not finite support and not an eventual-zero tail"
+    },
+    {
+      "id": "trace-left-inverse",
+      "status": "PROVED",
+      "scope": "arbitrary genuine width-two temporal traces",
+      "result": "centre and right column uniquely reconstruct every column to the left",
+      "formula": "L_t = C_{t+1} XOR (C_t OR R_t)",
+      "computational_dependency": "none"
+    }
+  ],
+  "reverified_bounded_results": [
+    {
+      "phase": "01",
+      "inclusive_horizon": 200,
+      "entry": 50,
+      "status": "UNSAT",
+      "variables": 40401,
+      "clauses": 240352,
+      "verification": "drat-trim s VERIFIED"
+    },
+    {
+      "phase": "10",
+      "inclusive_horizon": 200,
+      "entry": 50,
+      "status": "UNSAT",
+      "variables": 40401,
+      "clauses": 240352,
+      "verification": "drat-trim s VERIFIED"
+    },
+    {
+      "phase": "01",
+      "inclusive_horizon": 200,
+      "entry": 200,
+      "status": "SAT",
+      "variables": 40401,
+      "clauses": 240202,
+      "verification": "all clauses and literal Rule 30 replay VERIFIED"
+    },
+    {
+      "phase": "10",
+      "inclusive_horizon": 200,
+      "entry": 200,
+      "status": "SAT",
+      "variables": 40401,
+      "clauses": 240202,
+      "verification": "all clauses and literal Rule 30 replay VERIFIED"
+    }
+  ],
+  "depth_200_frontier": {
+    "01": [51, 200],
+    "10": [51, 200],
+    "interior_status": "UNKNOWN"
+  },
+  "new_sat_queries": [],
+  "reason_no_new_sat_queries": "The campaign's exact obstruction is settled by four local transitions; additional depth searches would not strengthen it."
+}

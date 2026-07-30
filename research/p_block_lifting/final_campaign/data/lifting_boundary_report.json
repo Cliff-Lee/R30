@@ -1,0 +1,28 @@
+{
+  "counterexamples_found": 7,
+  "first_counterexample": {
+    "centre_trace": "1010",
+    "cycle": [
+      "1111101",
+      "0000001",
+      "1000011",
+      "0100110"
+    ],
+    "initial": "1001000",
+    "period": 4,
+    "preperiod": 1,
+    "right_trace": "1001",
+    "ring_size": 7
+  },
+  "independent_local_rules": [
+    "literal truth table",
+    "l XOR (c OR r)"
+  ],
+  "max_ring": 8,
+  "minimum_counterexample_ring_size": 7,
+  "periodic_line_lift_local_checks": 172,
+  "report_content_sha256_without_hash_field": "494e85c9f11261dc17a223f0dfd7a15c70326f758edde1430759204e07f9fc51",
+  "scope": "periodic rings of sizes 1 through max_ring",
+  "status": "PROVED_FINITE_ENUMERATION",
+  "trace_inverse_checks": 291272
+}
