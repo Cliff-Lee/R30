@@ -10,3 +10,9 @@ src/active_ancestry
 src/decode_word
 src/rank_words
 *.log
+
+# Campaign 2 transient build/runtime files
+campaign2_joint_infinite_core/bin/
+campaign2_joint_infinite_core/**/*.pid
+campaign2_joint_infinite_core/**/*.stdout
+campaign2_joint_infinite_core/**/__pycache__/

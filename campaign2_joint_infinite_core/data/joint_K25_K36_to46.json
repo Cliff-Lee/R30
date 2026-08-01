@@ -1,0 +1,18 @@
+{
+  "target_length": 46,
+  "packets": [
+    {"K": 25, "R_count": 1646, "cascade": [1646,527,163,46,13,3,0], "left_deaths": 1162, "right_deaths": 484, "multi_step_states": 0, "seconds": 4.61192, "target_survivors": []},
+    {"K": 26, "R_count": 1947, "cascade": [1947,569,203,59,14,4,0], "left_deaths": 1389, "right_deaths": 558, "multi_step_states": 0, "seconds": 5.33234, "target_survivors": []},
+    {"K": 27, "R_count": 2288, "cascade": [2288,696,216,72,14,4,4,0], "left_deaths": 1609, "right_deaths": 679, "multi_step_states": 0, "seconds": 7.74003, "target_survivors": []},
+    {"K": 28, "R_count": 2671, "cascade": [2671,735,238,73,16,4,0], "left_deaths": 1864, "right_deaths": 807, "multi_step_states": 0, "seconds": 11.178, "target_survivors": []},
+    {"K": 29, "R_count": 3098, "cascade": [3098,970,266,56,8,0], "left_deaths": 2162, "right_deaths": 936, "multi_step_states": 0, "seconds": 15.678, "target_survivors": []},
+    {"K": 30, "R_count": 3578, "cascade": [3578,1021,235,58,3,1,0], "left_deaths": 2435, "right_deaths": 1143, "multi_step_states": 0, "seconds": 18.9089, "target_survivors": []},
+    {"K": 31, "R_count": 4122, "cascade": [4122,1175,354,94,24,0], "left_deaths": 2916, "right_deaths": 1206, "multi_step_states": 0, "seconds": 29.8654, "target_survivors": []},
+    {"K": 32, "R_count": 4699, "cascade": [4699,1321,353,104,23,2,0], "left_deaths": 3269, "right_deaths": 1430, "multi_step_states": 0, "seconds": 39.8633, "target_survivors": []},
+    {"K": 33, "R_count": 5348, "cascade": [5348,1609,421,98,12,2,2,0], "left_deaths": 3715, "right_deaths": 1633, "multi_step_states": 0, "seconds": 58.0661, "target_survivors": []},
+    {"K": 34, "R_count": 6054, "cascade": [6054,1602,425,106,25,13,0], "left_deaths": 4298, "right_deaths": 1756, "multi_step_states": 0, "seconds": 70.3189, "target_survivors": []},
+    {"K": 35, "R_count": 6850, "cascade": [6850,1989,551,153,41,2,0], "left_deaths": 4926, "right_deaths": 1924, "multi_step_states": 0, "seconds": 104.092, "target_survivors": []},
+    {"K": 36, "R_count": 7747, "cascade": [7747,2203,568,113,22,0], "left_deaths": 5414, "right_deaths": 2333, "multi_step_states": 0, "seconds": 136.68, "target_survivors": []}
+  ],
+  "membership_queries": 34587
+}

@@ -1,0 +1,14 @@
+{
+  "target_length": 32,
+  "packets": [
+    {"K": 17, "R_count": 365, "cascade": [365,108,20,5,0], "left_deaths": 238, "right_deaths": 127, "multi_step_states": 0, "seconds": 0.282896, "target_survivors": []},
+    {"K": 18, "R_count": 452, "cascade": [452,95,23,7,2,0], "left_deaths": 333, "right_deaths": 119, "multi_step_states": 0, "seconds": 0.261483, "target_survivors": []},
+    {"K": 19, "R_count": 549, "cascade": [549,155,45,18,0], "left_deaths": 409, "right_deaths": 140, "multi_step_states": 0, "seconds": 0.441763, "target_survivors": []},
+    {"K": 20, "R_count": 668, "cascade": [668,232,61,15,6,0], "left_deaths": 486, "right_deaths": 182, "multi_step_states": 0, "seconds": 0.758387, "target_survivors": []},
+    {"K": 21, "R_count": 807, "cascade": [807,241,62,12,0], "left_deaths": 591, "right_deaths": 216, "multi_step_states": 0, "seconds": 0.857099, "target_survivors": []},
+    {"K": 22, "R_count": 976, "cascade": [976,263,75,25,12,5,0], "left_deaths": 678, "right_deaths": 298, "multi_step_states": 0, "seconds": 1.23458, "target_survivors": []},
+    {"K": 23, "R_count": 1162, "cascade": [1162,342,112,26,6,1,0], "left_deaths": 845, "right_deaths": 317, "multi_step_states": 0, "seconds": 1.71317, "target_survivors": []},
+    {"K": 24, "R_count": 1382, "cascade": [1382,407,119,39,21,2,0], "left_deaths": 1004, "right_deaths": 378, "multi_step_states": 0, "seconds": 2.39413, "target_survivors": []}
+  ],
+  "membership_queries": 4339
+}

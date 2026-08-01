@@ -1,0 +1,32 @@
+
+TARGET survival >= 1
+none <=24
+
+TARGET survival >= 2
+none <=24
+
+TARGET survival >= 3
+none <=24
+
+TARGET survival >= 4
+none <=24
+
+TARGET survival >= 5
+none <=24
+
+TARGET survival >= 6
+none <=24
+M 6 ambiguous exact 16 of 17 max variants 12
+ example ('101110', {(2, 'L'), (4, 'R'), (3, 'L'), (0, 'R'), (5, 'L'), (2, 'R'), (1, 'L'), (3, 'R'), (5, 'R'), (1, 'R'), (0, 'L')})
+M 8 ambiguous exact 33 of 36 max variants 12
+ example ('10101010', {(2, 'L'), (4, 'R'), (3, 'L'), (0, 'R'), (2, 'R'), (1, 'L'), (3, 'R'), (1, 'R'), (4, 'L'), (0, 'L')})
+M 10 ambiguous exact 59 of 65 max variants 12
+ example ('1101101101', {(2, 'L'), (4, 'R'), (3, 'L'), (0, 'R'), (5, 'L'), (2, 'R'), (1, 'L'), (1, 'R'), (0, 'L')})
+M 12 ambiguous exact 102 of 115 max variants 11
+ example ('011110101010', {(2, 'L'), (0, 'R'), (2, 'R'), (3, 'R'), (1, 'L'), (1, 'R'), (0, 'L')})
+M 16 ambiguous exact 254 of 296 max variants 9
+ example ('0101111010101010', {(3, 'L'), (0, 'R'), (1, 'L'), (1, 'R'), (0, 'L')})
+M 20 ambiguous exact 569 of 668 max variants 8
+ example ('10111101111010101110', {(2, 'L'), (0, 'R'), (1, 'L'), (1, 'R'), (0, 'L')})
+M 24 ambiguous exact 1114 of 1382 max variants 7
+ example ('111101111011110111101011', {(0, 'L'), (0, 'R'), (1, 'R'), (3, 'L')})
