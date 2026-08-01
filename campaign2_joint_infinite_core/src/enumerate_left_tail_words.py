@@ -28,7 +28,7 @@ def tail(w,B=12):
   ch,st=o[0];f+=ch
  return f
 S=defaultdict(set);records=[]
-for K in range(1,19):
+for K in range(1,15):
  maxh=0
  for x in range(1<<K):
   w=f'{x:0{K}b}';f=tail(w)
