@@ -8,7 +8,7 @@ does not support advertising a broader structural theorem.
 
 ## Old central theorem
 
-The preserved manuscript `paper/final_pierre/main.tex` proves the sharp Rule 30
+The preserved manuscript `research/paper_final_pierre/main.tex` proves the sharp Rule 30
 formula
 
 ```text
@@ -25,7 +25,7 @@ bounded p>=2 computations and an explicitly open general-period reduction.
 The new paper `paper/main.tex` defines `M_1^F(ell,r)` with the same asymmetric
 enclosing-box and inclusive-horizon convention and gives its exact value for
 all eight quiescent binary left-permutive elementary rules.  It proves that
-Rule 30 is the unique all-box rigid member.
+Rule 30 is the unique member with finite horizon in every box.
 
 ## Retained material
 

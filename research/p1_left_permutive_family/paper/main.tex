@@ -5,17 +5,26 @@
 \usepackage[margin=1in]{geometry}
 \usepackage{microtype}
 \usepackage{amsmath,amssymb,amsthm}
+\usepackage{aliascnt}
 \usepackage{booktabs,array,longtable}
 \usepackage[numbers,sort&compress]{natbib}
 \usepackage[hidelinks]{hyperref}
-\usepackage[nameinlink,noabbrev]{cleveref}
 
 \newtheorem{theorem}{Theorem}[section]
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{corollary}[theorem]{Corollary}
+\newaliascnt{proposition}{theorem}
+\newtheorem{proposition}[proposition]{Proposition}
+\aliascntresetthe{proposition}
+\newaliascnt{lemma}{theorem}
+\newtheorem{lemma}[lemma]{Lemma}
+\aliascntresetthe{lemma}
+\newaliascnt{corollary}{theorem}
+\newtheorem{corollary}[corollary]{Corollary}
+\aliascntresetthe{corollary}
 \theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
+\newaliascnt{remark}{theorem}
+\newtheorem{remark}[remark]{Remark}
+\aliascntresetthe{remark}
+\usepackage[nameinlink,noabbrev]{cleveref}
 
 \newcommand{\Ftwo}{\mathbb F_2}
 \newcommand{\Z}{\mathbb Z}
@@ -25,12 +34,12 @@
 \newcommand{\valtwo}{v_2}
 
 \hypersetup{
-  pdftitle={Period-one traces in quiescent left-permutive elementary cellular automata},
+  pdftitle={Period-one horizons and constant fibres in quiescent left-permutive elementary cellular automata},
   pdfauthor={Cliff Packman}
 }
 
-\title{Period-One Traces in Quiescent Left-Permutive\\
-Elementary Cellular Automata}
+\title{Period-One Horizons and Constant Fibres in\\
+Quiescent Left-Permutive Elementary Cellular Automata}
 \author{Cliff Packman\\
 \small Independent researcher\\
 \small Correspondence details supplied separately}
@@ -40,10 +49,11 @@ Elementary Cellular Automata}
 \maketitle
 
 \begin{abstract}
-We classify period-one centre traces from nonzero finite configurations for
-the binary radius-one left-permutive cellular automata with quiescent zero.
-There are eight such elementary rules: 30, 60, 90, 120, 150, 180, 210,
-and 240.  For support contained in the asymmetric interval
+We determine constant-prefix horizons and classify constant centre-trace
+fibres for nonzero finite configurations of the binary radius-one
+left-permutive cellular automata with quiescent zero.  There are eight such
+elementary rules: 30, 60, 90, 120, 150, 180, 210, and 240.  For support
+contained in the asymmetric interval
 \([ -\ell,r]\), we determine the exact inclusive period-one horizon for
 every rule and every \(\ell,r\geq0\).  Rule~30 is the unique member whose
 horizon is finite in every box; its sharp formula is
@@ -61,8 +71,10 @@ fibres.  A forced constant-one boundary produces five ultimately periodic
 first columns and three nonperiodic 2-automatic columns; Rule~120's period-five
 entry follows from a complete 26-state, 52-edge finite certificate.  The
 comparison shows that left permutivity, rapid left expansivity, bipermutivity,
-and the absence of finite travellers do not by themselves explain the
-Rule~30 phenomenon beyond the elementary family.
+and the absence of one-step rigid translators do not by themselves explain
+the Rule~30 phenomenon beyond the elementary family.  This period-one result
+does not settle whether the centre trace of the Rule~30 singleton is
+eventually periodic with some larger period; periods \(p\geq2\) remain open.
 \end{abstract}
 
 \input{sections/introduction}

@@ -15,6 +15,12 @@ supported in \([ -\ell,r]\).  How long can
 asymmetric: the left and right zero tails play different roles for a
 left-permutive rule, and replacing \((\ell,r)\) by a width loses sharp
 information even for Rule~30.
+For example, the boxes \([-4,0]\) and \([0,4]\) have the same width, but
+\[
+M^{30}_1(4,0)=4,
+\qquad
+M^{30}_1(0,4)=2.
+\]
 
 We study the natural elementary family
 \[
@@ -35,11 +41,18 @@ There are exactly eight rules.  Our main results are:
 \end{enumerate}
 
 Rule~30 is the unique member with a finite horizon in every enclosing box.
-The other seven failures have several different causes: invisible right
-half-lines, additive cancellation, parity-restricted subdynamics, and finite
-travellers.  Thus the result is a classification of the elementary family,
-not a general necessary-and-sufficient theorem for one-sided permutive
-automata.
+Each of the other seven rules has infinite horizon in some boxes, for several
+different reasons: invisible right half-lines, additive cancellation,
+parity-restricted subdynamics, and rigid translation.  Thus the result is a
+classification of the elementary family, not a general
+necessary-and-sufficient theorem for one-sided permutive automata.
+
+The scope is narrower than a classification of complete trace languages.  We
+optimize the length of a constant prefix beginning at time zero and
+parametrize the finite rows with an eternal constant centre column.  In
+particular, we do not decide whether the centre trace of the Rule~30 singleton
+is eventually periodic with an arbitrary period.  That well-known question,
+and the finite-support problem for every period \(p\geq2\), remain open.
 
 Trace subshifts and ultimate traces provide a general symbolic framework
 \citep{CervelleFormentiGuillon2007Sofic,CervelleFormentiGuillon2010Ultimate},
@@ -52,7 +65,11 @@ box-dependent width-one formula proved here
 \citep{Jen1990Aperiodicity,Kopra2023Rapid}.  Wolfram's sideways inverse for
 Rule~30 is a precursor of our universal reconstruction step
 \citep{Wolfram1986Random}; the finite-tail stopping laws are the additional
-ingredient.
+ingredient.  Finite translating patterns can also be encoded by finite graphs
+\citep{UriasSalazarUgalde1996Traveling}; our translator calculation below is
+the elementary one-step special case.  None of these cited results supplies
+the fixed-zero-background, box-dependent horizon table proved here, and our
+novelty claim is restricted to that classification and its fibre formulas.
 
 The proofs divide into three mechanisms.  Projection and direct recurrence
 settle the degenerate rules.  Formal series settle the additive rules.  The

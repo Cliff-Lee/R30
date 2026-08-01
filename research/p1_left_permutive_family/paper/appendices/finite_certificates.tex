@@ -1,9 +1,19 @@
 \section{The Rule 120 finite certificate}
 \label{app:certificates}
 
-Encode a six-cell prefix by the word \(u_1\cdots u_6\).  At each step the
-seventh cell is an arbitrary label.  Starting from \((0,000000)\), the
-complete reachable phase sets are:
+Encode a six-cell prefix by the word \(u=u_1\cdots u_6\).  For
+\(\varepsilon\in\{0,1\}\), set \(u_0=1\), \(u_7=\varepsilon\), and define
+the labelled transition
+\[
+\Phi_\varepsilon(u)_i
+=f_{120}(u_{i-1},u_i,u_{i+1})
+=u_{i-1}+u_i u_{i+1},
+\qquad 1\leq i\leq6.
+\]
+Thus
+\((s,u)\xrightarrow{\varepsilon}(s+1\bmod5,\Phi_\varepsilon(u))\).
+Starting from \((0,000000)\), the complete reachable phase sets \(S_s\)
+are:
 \begin{center}
 \small
 \begin{tabular}{cl}
@@ -18,11 +28,19 @@ phase & reachable prefixes\\
 \bottomrule
 \end{tabular}
 \end{center}
-Every state has two labelled outgoing edges, one for each possible value of
-\(u_7\), and both targets occur in the next phase set.  Hence the graph has
-26 states and 52 labelled edges.  The first bit of every phase-\(s\) state
-is the \(s\)-th bit of \(01101\).  Any actual infinite right tail selects
-one label at each time and therefore follows a path in this graph.  This proves
+Direct substitution in the displayed transition gives the finite closure
+identity
+\[
+S_{s+1\bmod5}
+=\{\Phi_\varepsilon(u):u\in S_s,
+   \ \varepsilon\in\{0,1\}\}
+\qquad(0\leq s<5).
+\]
+This is a list of 52 explicit local checks, with no omitted boundary cell:
+\(u_0\) is the fixed one and \(u_7\) is the edge label.  Hence the graph has
+26 states and 52 labelled edges.  The first bit of every phase-\(s\) state is
+the \(s\)-th bit of \(01101\).  Any actual infinite right tail selects one
+label at each time and therefore follows a path in this graph.  This proves
 the Rule 120 entry of \cref{thm:forced-column} for every tail, not merely for a
 six-cell truncation.
 

@@ -49,8 +49,11 @@ zero left half-line is invariant.  This orientation-sensitive alternative is
 one of the principal failure mechanisms below.
 
 No rule in the family has a nonzero finite stationary row, by
-\cref{lem:right-edge}.  If a finite row translates rigidly one cell right,
-then \(g(x_i,x_{i+1})=0\) for every adjacent pair.  The resulting four-pair
-check shows that Rule 120 has exactly the nonzero finite no-adjacent-one
-travellers, Rule 240 translates every finite row, and the other six have no
-one-step rigid finite traveller.
+\cref{lem:right-edge}.  Call a row a \emph{one-step rigid (+1) translator}
+when \(F(x)_i=x_{i-1}\) for every \(i\).  Such a row must satisfy
+\(g(x_i,x_{i+1})=0\) for every adjacent pair.  The resulting four-pair check
+shows that Rule 120 has exactly the nonzero finite no-adjacent-one rigid
+translators, Rule 240 translates every finite row, and the other six have
+none.  This statement does not exclude temporally periodic translating
+patterns: the Rule 180 singleton is a two-phase example in
+\cref{app:witnesses}.

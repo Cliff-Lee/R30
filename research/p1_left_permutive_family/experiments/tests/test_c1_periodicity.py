@@ -34,6 +34,38 @@ class BoundaryColumnClassificationTests(unittest.TestCase):
             (5, 7, 6, 4, 4),
         )
 
+    def test_rule120_printed_states_and_edges_with_literal_formula(self) -> None:
+        printed = {
+            0: ("000000", "000110", "000001", "000011", "000111"),
+            1: ("100000", "100100", "100010", "100001", "100101", "100011", "100111"),
+            2: ("110000", "110100", "110010", "110001", "110101", "110011"),
+            3: ("011000", "011010", "011001", "011011"),
+            4: ("111100", "111110", "111101", "111111"),
+        }
+
+        def encode(word: str) -> int:
+            return sum(int(bit) << index for index, bit in enumerate(word))
+
+        expected_states = {
+            (phase, encode(word))
+            for phase, words in printed.items()
+            for word in words
+        }
+        certificate = rule120_certificate(6)
+        self.assertEqual(certificate.states, expected_states)
+        for phase, words in printed.items():
+            for word in words:
+                bits = tuple(map(int, word))
+                for tail in (0, 1):
+                    padded = (1,) + bits + (tail,)
+                    target_word = "".join(
+                        str(padded[i] ^ (padded[i + 1] & padded[i + 2]))
+                        for i in range(6)
+                    )
+                    edge = (phase, encode(word), tail, encode(target_word))
+                    self.assertIn(edge, certificate.edges)
+                    self.assertIn(target_word, printed[(phase + 1) % 5])
+
     def test_rule120_width_six_is_minimal_for_arbitrary_tail_certificate(self) -> None:
         for width in range(1, 6):
             self.assertTrue(rule120_certificate(width).bad_states)
@@ -52,7 +84,7 @@ class BoundaryColumnClassificationTests(unittest.TestCase):
                 )
 
     def test_rule180_two_step_intertwining_identity(self) -> None:
-        for word in rule180_local_words(10):
+        for word in rule180_local_words(14):
             left = rule180_boundary_step_word(
                 rule180_boundary_step_word(rule180_doubling_morphism(word))
             )

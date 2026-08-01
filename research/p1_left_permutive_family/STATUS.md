@@ -112,7 +112,7 @@ Completed tasks:
   `notes/rule_catalogue.md`.
 - Proved the universal right-edge law and the four-rule invariant-zero-half-line
   law.
-- Classified all finite rigid travelling patterns in the family.
+- Classified all finite one-step rigid `+1` translators in the family.
 - Gave explicit unbounded constant-trace mechanisms for every rule except 30.
 
 Proved claims:
@@ -123,14 +123,14 @@ Proved claims:
   asymmetric support box.
 - Rule 120 has exactly the finite no-adjacent-one right-moving patterns; Rule
   240 translates every finite pattern; the other six have no nonzero finite
-  rigid travelling pattern.
+  one-step rigid translator.
 
 False conjectures or corrected assumptions:
 
 - Left permutivity and quiescent zero alone are far from sufficient.
 - Positive/bipermutive behaviour is not sufficient: Rules 90 and 150 have
   explicit constant centre traces.
-- Absence of finite stationary or travelling patterns is not sufficient:
+- Absence of finite stationary patterns or one-step rigid translators is not sufficient:
   Rule 60 has neither, but has a one-sided invisible region.
 
 Current blockers:
@@ -323,7 +323,7 @@ Established claims:
 Counterexamples and corrected assumptions:
 
 - Rapid left expansivity, bipermutivity, nonlinearity, dependence on both
-  non-left variables, absence of finite travellers, and ultimate periodicity
+  non-left variables, absence of one-step rigid translators, and ultimate periodicity
   of the forced first column are each insufficient to characterize rigidity.
 - The local condition `g(0,1)=g(1,1)=1` is an if-and-only-if filter only within
   the eight elementary truth tables; it is not promoted to a general theorem.
@@ -464,3 +464,59 @@ Exact next step:
 
 - Send the classification-note PDF and the cautious cover response to Pierre
   for expert feedback; do not begin a broader-radius generalization first.
+
+## Phase 11 — hostile-review revision
+
+Status: complete.
+
+Recovered completed work:
+
+- Preserved the revised title and scope, the explicit `p >= 2` disclaimer,
+  the asymmetric-box example, the `qquad` repair, the corrected Rule 180
+  translating-pattern terminology, and the Rule 120 phase-state tests.
+- Confirmed that the interrupted session left no syntactically broken source
+  and no Python, test, TeX, or search process running.
+
+Proof and presentation repairs:
+
+- Defined the Rule 180 word map, fixed its endpoint convention, and expanded
+  the restricted morphism and symmetrized-fibre arguments.
+- Expanded the Rule 210 parity-filter proof through the new right edge and
+  stated explicitly that injectivity of the filter is neither claimed nor
+  needed.
+- Printed the Rule 120 six-cell transition formula and checked every displayed
+  phase-state and all 52 labelled edges with an independent literal evaluator.
+- Corrected two Rule 210 equation labels that had been attached to unnumbered
+  displays, and replaced the last informal `zero shield` phrase in the paper.
+- Corrected the Rule 30 lemma cross-reference type and the Kopra bibliography
+  title; added the primary travelling-pattern reference used for terminology.
+
+Final validation:
+
+- Campaign tests: 41 passed.
+- Manuscript claim tests: 4 passed.
+- Preserved p=1 research claims: 5 passed.
+- Preserved Rule 30 manuscript claims: 3 passed.
+- Rule 120 certificate regenerated with 26 states, 52 edges, and SHA-256
+  `6a196eae886b00351e62074f2d249d6568f074b0a68e2e133767180a84074a62`.
+- The final 16-page PDF builds without warnings, unresolved references,
+  citation errors, or overfull/underfull boxes.
+- Every page was rerendered after the last source change and inspected; no
+  clipping, collision, malformed glyph, or unreadable table was found.
+
+Established claims and counterexamples:
+
+- The family theorem and Rule 30 sharp asymmetric formula are unchanged.
+- The Rule 180 overstatement remains false: `B(1011)=11001`; the paper uses
+  only the proved restricted morphic family.
+- No reviewed objection produced a counterexample to the classification.
+
+Current blocker:
+
+- None.  The result remains a complete elementary classification note, not a
+  general theorem for rapidly left-expansive cellular automata.
+
+Exact next step:
+
+- Send the revised PDF together with the reproducible supplement for external
+  mathematical review.

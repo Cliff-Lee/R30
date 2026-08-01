@@ -28,7 +28,7 @@ We also need the Rule 120 columns reconstructed to the left.
 \begin{lemma}[Rule 120 constant-one fibre]
 \label{lem:rule120-fibre}
 Suppose the initial right tail is zero and the Rule 120 centre column is one.
-Then the unique phase-zero left fibre satisfies
+Then the unique time-zero left fibre satisfies
 \[
 x_{-k}=1\quad\Longleftrightarrow\quad
 k\in\{0,1,2,3\}\ \text{or}\ (k\geq5\text{ and }5\mid k).
@@ -41,8 +41,9 @@ For Rule 120, \cref{eq:inverse} becomes
 \[
 C_{j-1}=\sigma C_j+C_jC_{j+1},
 \]
-where \(\sigma\) shifts a temporal column and products are pointwise.
-Represent a period-five column by its labelled phases \(0,\ldots,4\).  The
+where \((\sigma C)(t)=C(t+1)\) and products are pointwise.  Represent a
+period-five column by its labelled phases \(0,\ldots,4\), with phase zero
+equal to time zero.  The
 ordered-pair reconstruction from
 \((C_0,C_1)=(11111,01101)\) is
 \begin{center}
@@ -59,6 +60,6 @@ distance \(k\)&6&7&8&9&10&11\\
 \end{center}
 At distance 11 the ordered pair is exactly the pair at distance 6.  The pair
 map is deterministic, so every subsequent column lies on this five-cycle.
-Reading phase zero gives the asserted initial row.  The reconstruction is
+Reading time zero gives the asserted initial row.  The reconstruction is
 unique, so there is no exceptional finite fibre.
 \end{proof}

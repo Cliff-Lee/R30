@@ -5,12 +5,12 @@ rapid left expansivity and width-two trace aperiodicity.  The matrix is a
 comparison inside the eight-rule family, not a criterion for arbitrary CA.
 
 `ZL` means that an initially zero half-line to the left of the origin is
-invariant.  `RT` means a nonzero finite rigid right traveller exists.  `AC`
+invariant.  `RT` means a nonzero finite one-step rigid `+1` translator exists.  `AC`
 means the recorded constant trace is obtained by additive cancellation (or,
 for Rule 210, by restriction to its Rule 90 parity subdynamics).  `UP` and
 `AA` refer to the forced constant-one first-right column.
 
-| Rule | centre dep. | right dep. | nonlinear | additive | bipermutive | projection shift | `ZL` | finite stationary | `RT` | `AC` | `C_1` `UP` | `C_1` `AA` | const. 0 | const. 1 | all-box rigid | rapid left expansive* |
+| Rule | centre dep. | right dep. | nonlinear | additive | bipermutive | projection shift | `ZL` | finite stationary | `RT` | `AC` | `C_1` `UP` | `C_1` `AA` | const. 0 | const. 1 | finite every box | rapid left expansive* |
 |---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 30  | yes | yes | yes | no  | no  | no  | no  | no | no  | no  | yes | no  | no  | no  | yes | yes |
 | 60  | yes | no  | no  | yes | no  | no  | yes | no | no  | no  | yes | no  | yes | yes | no  | not supplied by the checked corollary |
@@ -24,7 +24,7 @@ for Rule 210, by restriction to its Rule 90 parity subdynamics).  `UP` and
 All eight rules are left-permutive and have quiescent zero, so those two
 columns would be constant `yes`.  No rule has a nonzero finite stationary
 configuration, by the universal right-edge law.  The dagger records that Rule
-180 has a two-phase translating witness but no one-step rigid traveller.
+180 has a two-phase translating witness but no one-step rigid translator.
 
 The starred column uses Kopra's checked Corollary 3.7: the four
 left-permutive, left-spreading elementary rules 30, 90, 150, and 210 are
@@ -51,13 +51,13 @@ assigned to the remaining four rules.
   Rules 90, 150, and 210 still fail.  Rule 60 fails even more strongly through
   its constant-one source at the origin.
 - Absence of finite stationary patterns is not sufficient because it holds
-  for every row.  Absence of rigid travellers is not sufficient because Rules
+  for every row.  Absence of one-step rigid translators is not sufficient because Rules
   60, 90, 150, 180, and 210 all lack one but fail the bound.
 - Ultimate periodicity of the forced `C_1` is not sufficient (60, 120, 210,
   240), while automatic aperiodicity is not a rigidity mechanism (90, 150,
   180).
 - The truth-table condition `g(0,1)=g(1,1)=1` selects Rule 30 alone.  It is an
-  if-and-only-if description of all-box rigidity **within these eight truth
+  if-and-only-if description of finiteness in every box **within these eight truth
   tables**, but no theorem here makes it a necessary-and-sufficient condition
   for larger alphabets, radii, or arbitrary one-sided permutive rules.
 

@@ -13,24 +13,30 @@ The accompanying Python supplement uses the following independent checks.
   phase counts, and the width-one through width-five failures.
   \item The Rule 120 left cycle is evaluated by the phase-labelled ordered-pair
   map and by a literal finite triangle with no periodic wraparound.
-  \item The Rule 180 morphism identity and its no-\(00\) domain are checked on
-  finite local words; the proof in the text is the displayed Boolean identity.
+  \item The Rule 180 morphism identity and its start/end-one, no-\(00\) domain
+  are checked on all 986 admissible words through length 14; the unbounded
+  proof is \cref{lem:rule180-morphism}.
   \item The Rule 210 parity-filter intertwining identity is checked on all
-  words through length 12.  Constructed finite fibres are replayed in both
-  trace engines.
+  8191 words through length 12, including the newly created right-edge cell.
+  Constructed finite fibres are replayed in both trace engines.
 \end{enumerate}
 
-The first reconnaissance enumerated only the stated rectangle
+The first reconnaissance enumerated the 1897 nonzero box-configurations,
+counted with box multiplicity, in the rectangle
 \(0\leq\ell,r\leq4\), with comparisons through time 16.  It was used to
 discover candidate formulas and the Rule 60 correction.  No entry of
 \cref{thm:family-horizon} relies on that rectangle: every unbounded statement
 has an all-time witness or a symbolic proof, and every finite value follows
 from a reconstructed fibre or an exact moving-edge argument.
 
-From the repository root, the campaign suite is run by
+From the repository root, the complete supplement audit is run by
 \begin{verbatim}
-python3 -m unittest discover \
-  research/p1_left_permutive_family/experiments/tests -v
+python3 research/p1_left_permutive_family/experiments/verify.py
 \end{verbatim}
-The manuscript claim tests are in \texttt{paper/tests/}.  The README records
-the build and inherited-test commands.
+It runs the campaign, manuscript, and inherited Rule 30 claim suites and
+prints the Python version, repository commit, test counts, elapsed time, and a
+SHA-256 digest of the canonically ordered Rule 120 state and edge data.  The
+manuscript claim tests are in \texttt{paper/tests/}.  The README records the
+individual commands and the required supplement scope.  The PDF should be
+distributed with the complete campaign directory in a pinned repository
+commit or frozen archive; the PDF alone is not a reproducible supplement.

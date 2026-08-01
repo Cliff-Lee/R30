@@ -22,7 +22,8 @@ Every other rule has an explicit nonzero finite configuration with an eternal
 constant centre trace.  The mechanisms are not uniform: some rules have an
 invariant zero half-line, Rules 90 and 150 have additive cancellation, Rule
 210 has a parity-filtered Rule 90 subdynamics, and Rules 120 and 240 have
-finite travellers.
+one-step rigid translators.  Rule 180 also has a two-phase translating
+singleton, so no broader absence-of-gliders claim is used.
 
 This shows that left permutivity and quiescent zero alone do not force the
 Rule 30 bound.  It also shows why rapid left expansivity by itself is not a

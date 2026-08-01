@@ -125,7 +125,7 @@ Item 3 is a precise one-sided zero-shielding property.  Calling it simply
 “zero spreading” would obscure its orientation, so later structural statements
 should name the invariant half-line explicitly.
 
-## Finite stationary and travelling patterns
+## Finite stationary and one-step rigid translating patterns
 
 There is no nonzero finite stationary configuration for any of the eight
 rules: the universal right-edge identity would move `R` to `R+1`.
@@ -138,14 +138,18 @@ forces `F(x)=T(x)`.  This equality is equivalent to
 g(x_i,x_(i+1))=0 for every i.
 ```
 
-Checking the four possible adjacent pairs gives the complete finite travelling
-classification:
+Checking the four possible adjacent pairs gives the complete classification
+of one-step rigid translations by (+1):
 
 - Rule 120: exactly the nonzero finite configurations with no adjacent ones
   travel right at speed one.
 - Rule 240: every nonzero finite configuration travels right at speed one.
-- Rules 30, 60, 90, 150, 180, and 210: no nonzero finite rigid travelling
-  configuration exists.
+- Rules 30, 60, 90, 150, 180, and 210: no nonzero finite one-step rigid
+  translator exists.
+
+This is not a classification of temporally periodic translating patterns.
+In particular, the Rule 180 singleton returns to its shape after two steps
+translated two cells right.
 
 For Rules 30, 90, 150, and 210, the padded left-boundary pair `01` already
 violates the condition.  For Rule 60 any occupied centre violates it, and for

@@ -46,22 +46,65 @@ one of the two arbitrarily large parities of \(k\).
 
 \subsection{Rule 180}
 
-Let \(B\) advance the finite occupied word from the fixed boundary site zero
-to its right edge, with a zero beyond that edge.  Define
+Let \(\mathcal W\) be the finite binary words that begin and end in one.  If
+\(w=w_0\cdots w_R\in\mathcal W\), it represents the cells from the fixed
+boundary cell at coordinate \(0\), whose state is \(w_0=1\), through the
+rightmost occupied cell \(R\), followed by a zero.  Define
+\begin{equation}
+\begin{split}
+B(w)_0&=1,\\
+B(w)_i&=f_{180}(w_{i-1},w_i,w_{i+1})
+       \quad(1\leq i\leq R),\\
+B(w)_{R+1}&=1,
+\end{split}                                      \label{eq:rule180-B}
+\end{equation}
+where \(w_{R+1}=0\).  The final one is the newly occupied cell, since
+\(f_{180}(1,0,0)=1\); no trimming convention is being suppressed.  Define
 \[
 \varphi(0)=01,\qquad \varphi(1)=11.
 \]
-On the language with no factor \(00\), direct substitution in
-\(f_{180}(a,b,c)=a+b(1+c)\) gives
+
+\begin{lemma}[Rule 180 boundary morphism]
+\label{lem:rule180-morphism}
+If \(w\in\mathcal W\) has no factor \(00\), then
 \begin{equation}
 B^2\varphi(w)=\varphi B(w).                      \label{eq:rule180-morphism}
 \end{equation}
-Both \(\varphi(w)\) and \(B\varphi(w)\) have no factor \(00\), so
-\cref{eq:rule180-morphism} supports induction along the orbit of \(1\).
+Moreover, both \(\varphi(w)\) and \(B\varphi(w)\) have no factor \(00\).
+\end{lemma}
+
+\begin{proof}
+Write \(x=\varphi(w)\), so
+\(x_{2i}=w_i\) and \(x_{2i+1}=1\).  If
+\(y=B(x)\), direct use of
+\(f_{180}(a,b,c)=a+b(1+c)\) gives
+\[
+y_{2i}=1\quad(0\leq i\leq R+1),\qquad
+y_{2i+1}=1+w_i+w_{i+1}\quad(0\leq i\leq R),
+\]
+where \(w_{R+1}=0\).  Thus both claimed words avoid \(00\).  A second
+application of \(B\) gives one at every odd site.  At an internal even site
+\(2i\), \(1\leq i\leq R\), it gives
+\[
+y_{2i-1}+1+y_{2i+1}=1+w_{i-1}+w_{i+1}.
+\]
+If \(w_i=1\), this is
+\(f_{180}(w_{i-1},w_i,w_{i+1})\).  If \(w_i=0\), the no-\(00\) hypothesis
+forces \(w_{i-1}=w_{i+1}=1\), and both expressions are again one.  The
+even site zero is the fixed boundary one.  At the other endpoint,
+\(y_{2R+1}=0\), so the last even output is
+\(f_{180}(0,1,0)=1=B(w)_{R+1}\); the newly appended odd output is also one.
+The even outputs are therefore the letters of \(B(w)\), and the odd outputs
+are all one, which is exactly \(\varphi B(w)\).
+\end{proof}
+
 Writing \(W_t=B^t(1)\), we obtain
 \[
 W_{2n+1}=\varphi(W_n).
 \]
+Indeed, \(W_1=11=\varphi(W_0)\); the lemma shows simultaneously that every
+\(W_t\) has no \(00\) and that
+\(W_{2n+3}=B^2\varphi(W_n)=\varphi(W_{n+1})\).
 If \(c_t\) is the site-one column, this implies
 \[
 c_0=0,\qquad c_{2n+1}=1,\qquad c_{2n+2}=c_n.
@@ -69,7 +112,7 @@ c_0=0,\qquad c_{2n+1}=1,\qquad c_{2n+2}=c_n.
 Its zeros are exactly \(2^k-2\), \(k\geq1\).  The zero gaps are
 unbounded and zeros occur infinitely often, proving non-eventual-periodicity.
 
-The restriction in \cref{eq:rule180-morphism} is essential.  Rule 180 does
+The restriction in \cref{lem:rule180-morphism} is essential.  Rule 180 does
 not preserve the entire no-\(00\) language: for example
 \(B(1011)=11001\).  Only the two morphically generated subclasses just
 stated are used in the proof.

@@ -36,8 +36,10 @@ class ManuscriptClaimTests(unittest.TestCase):
             (30, 4, 0): 4,
             (30, 3, 5): 3,
             (60, 0, 0): None,
+            (90, 2, 0): 2,
             (90, 5, 0): 5,
             (90, 1, 1): None,
+            (120, 3, 0): 3,
             (120, 4, 0): 3,
             (120, 5, 0): 8,
             (180, 0, 0): 0,
@@ -46,6 +48,22 @@ class ManuscriptClaimTests(unittest.TestCase):
         }
         for key, value in expected.items():
             self.assertEqual(family_horizon(*key), value, key)
+
+    def test_referee_repairs_are_present(self) -> None:
+        sources = "\n".join(
+            path.read_text()
+            for path in (PAPER / "main.tex", *PAPER.rglob("*.tex"))
+        )
+        bibliography = (PAPER / "references.bib").read_text()
+        self.assertNotIn(",qquad", sources)
+        self.assertNotIn("Equation \\cref", sources)
+        self.assertNotIn("zero shield", sources)
+        self.assertIn("one-step rigid", sources)
+        self.assertIn("periods \\(p\\geq2\\) remain open", sources)
+        self.assertIn(
+            "Rapid Left Expansivity, a Commonality Between Wolfram's Rule 30 and Powers of p/q",
+            bibliography,
+        )
 
 
 if __name__ == "__main__":

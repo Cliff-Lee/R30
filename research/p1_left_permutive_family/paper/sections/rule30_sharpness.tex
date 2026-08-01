@@ -12,7 +12,7 @@ u_{t,j-1}=u_{t+1,j}+(u_{t,j}\lor u_{t,j+1}).    \label{eq:rule30-inverse}
 We recall the two exact reconstructed fibres needed for the asymmetric bound.
 For a positive word \(q=(q_1,q_2,\ldots)\), put
 \[
-A_k(q)=\bigvee_{j=1}^k q_j,qquad
+A_k(q)=\bigvee_{j=1}^k q_j,\qquad
 E_k(q)=q_k\land\neg A_{k-1}(q),
 \]
 with \(A_0=E_0=0\).
@@ -46,17 +46,27 @@ For a zero trace, let \(P_0=0\), let \(P_k=A_k\) for odd \(k\), and let
 \begin{equation}
 A_n(q')=A_{n+1}(q).                              \label{eq:prefix-or}
 \end{equation}
-A zero input prefix produces a zero output prefix.  Conversely, a zero output
-prefix first forces \(q_1=q_2=0\), and the successive local equations force
-the remaining input prefix to vanish.  Equation \cref{eq:rule30-inverse}
-reduces the column induction to
+Indeed, if \(q_1=\cdots=q_{n+1}=0\), then
+\(q'_1=\cdots=q'_n=0\).  Conversely, \(q'_1=0\) gives
+\(q_1=q_2=0\); after \(q_1,\ldots,q_j=0\) have been obtained,
+\(q'_j=0\) gives \(q_{j+1}=0\).  This proves
+\cref{eq:prefix-or} with the exact input and output lengths shown.  The
+inverse \cref{eq:rule30-inverse} reduces the column induction to
 \[
 P_{k+1}(q)=P_k(q')+\bigl(P_k(q)\lor P_{k-1}(q)\bigr).
 \]
-Using \cref{eq:prefix-or}, the odd step is
-\(A_{k+1}+A_k=E_{k+1}\).  At the even step the two disjoint alternatives
-are an existing prefix one and a first one at \(k+1\), giving
-\(A_{k+1}\).  This proves the assertion.
+The base functions \(P_0=0\) and \(P_1=q_1\) are immediate.  Also
+\(E_j=A_j+A_{j-1}\) in \(\Ftwo\).  If \(k\) is odd, then
+\(P_k(q)\lor P_{k-1}(q)=A_k(q)\) and
+\(P_k(q')=A_{k+1}(q)\), so the right side is \(E_{k+1}(q)\), as required
+for even \(k+1\).  If \(k\) is even, the same disjunction is \(A_k(q)\),
+while
+\[
+P_k(q')=E_k(q')=A_k(q')+A_{k-1}(q')
+=A_{k+1}(q)+A_k(q)=E_{k+1}(q).
+\]
+Adding \(A_k(q)\) gives \(A_{k+1}(q)\), as required for odd \(k+1\).
+This completes the induction.
 \end{proof}
 
 For a zero trace with first positive one at \(m\), the reconstructed

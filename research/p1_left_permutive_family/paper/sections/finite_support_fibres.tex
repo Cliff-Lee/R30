@@ -10,9 +10,9 @@ word therefore determines \(x_0,x_{-1},\ldots\) successively and uniquely.
 For a zero centre word, quiescence gives the all-zero fibre.  For a one centre
 word, write \(z_k=x_{-k}\).
 
-\begin{proposition}[Constant-one one-sided fibres]
+\begin{proposition}[Constant-one one-sided initial fibres]
 \label{prop:one-sided-fibres}
-The phase-zero fibres are those in \cref{tab:one-sided-fibres}.
+The time-zero fibres are those in \cref{tab:one-sided-fibres}.
 \end{proposition}
 
 \begin{table}[ht]
@@ -50,20 +50,31 @@ X(s)=\frac{1+s^2}{1+s+s^2}
 which is the displayed period-three tail.  Rule 120 is
 \cref{lem:rule120-fibre}.
 
-For Rule 180, use the words \(W_t\) of
-\cref{eq:rule180-morphism} and set
-\(V_t=\operatorname{rev}(W_t[2\ldots])W_t\).  On a no-\(00\) word,
+For Rule 180, write the words from \cref{lem:rule180-morphism} as
+\(W_t=w_0w_1\cdots w_R\), with indices beginning at zero, and set
+\[
+V_t=w_R\cdots w_1w_0w_1\cdots w_R.
+\]
+Place the central letter \(w_0\) at coordinate zero.  Define \(Y_t\) to be
+\(V_t\) on \([-R,R]\), zero on \(R+1,R+2,\ldots\), zero at \(-R-1\),
+and one on \(\ldots,-R-3,-R-2\).  On a no-\(00\) word,
 \[
 f_{180}(a,b,c)+f_{180}(c,b,a)=(a+c)(1+b)=0:
 \]
 if \(b=1\) the last factor vanishes, while \(b=0\) forces
-\(a=c=1\).  The two endpoint substitutions show
+\(a=c=1\).  Hence the update of the symmetric interior is the reflected
+boundary update on each side.  The four endpoint substitutions are
 \[
-F_{180}({}^{\infty}1\,0V_t0^{\infty})
-={}^{\infty}1\,0V_{t+1}0^{\infty}.
+111\mapsto1,\qquad 110\mapsto0,\qquad
+101\mapsto1,\qquad 100\mapsto1,
 \]
-At time zero this is the row with \(z=10111\cdots\), and its centre is
-the initial one of \(W_t\) at every time.  Finally, the left Heaviside row
+with \(000\mapsto0\) on the right zero tail.  They place the new left
+separator at \(-R-2\) and the two new endpoint ones at
+\(\pm(R+1)\).  Thus \(F_{180}(Y_t)=Y_{t+1}\) exactly.
+At time zero, \(W_0=1\), so \(Y_0\) has \(x_0=1\), \(x_{-1}=0\),
+\(x_i=1\) for \(i\leq-2\), and a zero right tail: this is
+\(z=10111\cdots\).  The centre is always the explicitly marked letter
+\(w_0=1\).  Finally, the left Heaviside row
 \(x_i=1\) iff \(i\leq0\) advances one site right under Rules 210 and 240;
 the four boundary neighbourhoods give this directly for Rule 210, and Rule
 240 is the projection shift.  Triangular uniqueness completes the table.
@@ -73,9 +84,11 @@ Let \(K_F(\ell)\) be the first occupied distance in
 \cref{tab:one-sided-fibres} strictly greater than \(\ell\).  If there is
 no such distance, the fibre is finite and gives an eternal trace.  Otherwise
 its truncation first changes the centre at time \(K_F(\ell)\), so its
-inclusive horizon is \(K_F(\ell)-2\).  The zero fibre contributes at most
-\(\ell-2\): a nonzero initial bit at \(-\ell\) reaches the centre at time
-\(\ell\).  Triangular uniqueness shows that these are the only branches.
+inclusive horizon is \(K_F(\ell)-2\).  When \(\ell=0\), the nonzero
+zero-centre branch is empty and contributes \(-1\) by convention.  When
+\(\ell\geq1\), the zero fibre contributes at most \(\ell-2\): a nonzero
+initial bit at \(-\ell\) reaches the centre at time \(\ell\).  Triangular
+uniqueness shows that these are the only branches.
 
 \subsection{Every finite constant fibre}
 
@@ -96,27 +109,56 @@ D(Pp)=F_{90}(Dp).
 \end{lemma}
 
 \begin{proof}
-Put
-\(A_i(p)=\prod_{j<i,\ i-j\text{ odd}}(1+p_j)\), so
-\((Dp)_i=p_iA_i(p)\).  The two elementary identities
+Regard \(p\) as a one-sided infinite word with \(p_0=0\) and an eventual
+zero tail; this convention includes the newly created right-edge cell.  Set
+\((Dp)_0=0\), put \(q=Pp\), and
+\(A_i(p)=\prod_{1\leq j<i,\ i-j\text{ odd}}(1+p_j)\), with empty products
+equal to one.  Thus \((Dp)_i=p_iA_i(p)\).  The two elementary identities
 \[
-(Pp)_i=p_{i-1}+p_{i+1}(1+p_i),\qquad
+q_i=p_{i-1}+p_{i+1}(1+p_i),\qquad
 A_{i+1}(p)=(1+p_i)A_{i-1}(p)
 \]
 give
 \[
 (Dp)_{i-1}+(Dp)_{i+1}=(Pp)_iA_{i-1}(p).
 \]
-It remains to replace the last factor by \(A_i(Pp)\).  The Boolean identity
-\[
-(Pp)_iA_i(Pp)=(Pp)_iA_{i-1}(p)                 \label{eq:filter-aux}
-\]
-follows by induction on \(i\): use
-\(A_i(Pp)=A_{i-2}(Pp)(1+(Pp)_{i-1})\), insert the two formulas above,
-and cancel every term containing both a bit and its complement.  The boundary
-case is the empty product at \(i=1\).  Combining the displayed identities is
-exactly the Rule 90 update of \(Dp\).
+It remains to prove the Boolean identity
+\begin{equation}
+q_iA_i(q)=q_iA_{i-1}(p).                       \label{eq:filter-aux}
+\end{equation}
+For \(i=1\) both products are empty.  For \(i\geq2\), the local formula gives
+\begin{equation}
+q_i(q_{i-1}+p_{i-2})
+=q_i p_i(1+p_{i-1})=0,                         \label{eq:filter-neighbour}
+\end{equation}
+because each term in
+\([p_{i-1}+p_{i+1}(1+p_i)]p_i(1+p_{i-1})\)
+contains a bit and its complement.  Thus, whenever \(q_i=1\),
+\(q_{i-1}=p_{i-2}\).
+
+Now suppose \(q_i=1\).  The condition \(A_{i-1}(p)=1\) says that every
+\(p_k\) with \(k\leq i-2\) and \(k\equiv i\pmod2\) is zero.  It forces
+\(q_j=0\) for every \(j\leq i-3\) of the opposite parity, because both
+inputs \(p_{j-1},p_{j+1}\) then vanish; it also forces \(q_{i-1}=0\) by
+\cref{eq:filter-neighbour}.  Hence \(A_i(q)=1\).
+
+Conversely, if \(A_{i-1}(p)=0\), choose the greatest
+\(k\leq i-2\), \(k\equiv i\pmod2\), with \(p_k=1\).  If \(k=i-2\), then
+\cref{eq:filter-neighbour} gives \(q_{i-1}=1\).  If \(k\leq i-4\),
+maximality gives \(p_{k+2}=0\), and therefore
+\(q_{k+1}=p_k+p_{k+2}(1+p_{k+1})=1\).  In either case an earlier
+opposite-parity bit of \(q\) is one, so \(A_i(q)=0\).  This proves
+\cref{eq:filter-aux} when \(q_i=1\); when \(q_i=0\), both sides vanish.
+Combining it with the preceding neighbour sum is exactly the Rule 90 update
+of \(Dp\), at every positive coordinate including the new right edge.
 \end{proof}
+
+\begin{remark}
+The filter \(D\) is not injective: for example, \(D(10)=D(11)=10\).
+Injectivity is neither claimed nor needed.  The parameter \(p\) remains the
+positive half of the full row, while left permutivity uniquely reconstructs
+the negative half from its spacetime.
+\end{remark}
 
 \begin{theorem}[Finite constant fibres]
 \label{thm:finite-fibres}
@@ -149,9 +191,15 @@ Rule & constant zero & constant one\\
 \begin{proof}
 For Rules 60, 120, 180, and 240, \(g(0,c)=0\).  With centre column zero,
 \cref{eq:inverse} forces every negative column to be zero; conversely the
-zero half-line is invariant.  Rule 60 ignores all positive data and its
-binomial transform shows that a constant trace has no negative initial bits
-and value \(x_0\).
+zero half-line is invariant.  For Rule 60,
+\[
+F_{60}^t(x)_0=\sum_{j=0}^t\binom{t}{j}x_{-j}\pmod2,
+\]
+and positive data never enter the centre.  If this trace is constant, its
+value is \(x_0\).  At time \(t\), after
+\(x_{-1},\ldots,x_{-(t-1)}=0\) have been obtained, constancy leaves the
+coefficient-one term \(x_{-t}\), so induction forces every negative initial
+bit to vanish.  This proves both Rule 60 rows in the table.
 
 For Rule 90, a finite row has trace series \(Q(q)\), where
 \[
@@ -160,7 +208,9 @@ Q(s)=x_0+\sum_{k\geq1}(x_{-k}+x_k)s^k.
 Substitution by the positive-valuation series \(q\) is injective.  Hence a
 zero trace is equivalent to \(Q=0\), namely reflection symmetry with zero
 centre.  A one trace would require
-\(Q(q)=(1+q^2)/(1+q+q^2)\), which is not a polynomial in \(q\).
+\(Q(q)=(1+q^2)/(1+q+q^2)\).  This is not a polynomial in \(q\): modulo
+\(1+q+q^2\), its numerator is congruent to \(q\), so the denominator does
+not divide the numerator in \(\Ftwo[q]\).
 For Rule 150 the trace series is \((1+z)^{-1}Q(q)\); its constant finite
 traces are therefore exactly the reflection-symmetric rows, with value
 \(x_0\).
@@ -171,15 +221,20 @@ reflect \(Dp\) to the negative side.  By
 ones, Rule 210 agrees with Rule 90 on this subdynamics.  The two neighbours of
 the centre agree and cancel, so \cref{eq:parity-filter} is sufficient.
 Conversely, a zero centre column reconstructs the negative half uniquely;
-\cref{lem:rule210-filter} identifies its phase-zero row as \(Dp\).
+\cref{lem:rule210-filter} identifies its initial row as \(Dp\).
 
 It remains to exclude constant one where the table says none.  Rule 30 is
 excluded by \cref{thm:rule30-sharp}.  The Rule 90 series argument was just
 given.  Rules 120 and 180 have a nondecreasing left edge.  If a finite
 constant-one row existed, that edge would eventually stabilize.  For Rule
-120, stability forces the boundary pattern \(110\), but the zero then becomes
-one at the next step.  For Rule 180 it forces \(10\), and again the zero
-becomes one.  Both are contradictions.  For Rule 210,
+120, write the stable left edge as \(L\).  For all sufficiently large \(t\),
+\(u_{t,L-1}=0\) and \(u_{t,L}=1\).  Since
+\(f_{120}(0,1,c)=c\), persistence forces \(u_{t,L+1}=1\).  Then
+\(f_{120}(1,1,d)=1+d\) forces \(u_{t,L+2}=0\), but
+\(f_{120}(1,0,e)=1\) gives \(u_{t+1,L+2}=1\), a contradiction.  For
+Rule 180, persistence at \(L\) and \(f_{180}(0,1,c)=1+c\) force
+\(u_{t,L+1}=0\), whereas \(f_{180}(1,0,d)=1\) gives
+\(u_{t+1,L+1}=1\).  For Rule 210,
 \(f_{210}(a,1,c)=a\), so a one centre column forces every column to its left
 to be one.  Rule 240 has \(F^t(x)_0=x_{-t}\), which would require an infinite
 left tail.

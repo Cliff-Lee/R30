@@ -98,7 +98,8 @@ structural theorem beyond elementary rules.
 
 ## Test record
 
-- Campaign discovery: 39 passed.
+- Campaign discovery and proof audit: 41 passed.
+- Manuscript claim tests: 4 passed.
 - Preserved p=1 research claims: 5 passed with `PYTHONPATH=src`.
 - Preserved final-manuscript claims: 3 passed with `PYTHONPATH=src`.
 - An initial inherited invocation without `PYTHONPATH=src` failed to import
@@ -125,3 +126,19 @@ Outcome B.  The exact family table, finite fibres, forced-column dichotomy,
 and preserved sharp Rule 30 corollary support a short specialist
 classification note.  The hypothesis matrix does not support advertising a
 broader structural necessary-and-sufficient theorem.
+
+## Hostile-review revision audit
+
+The final referee pass did not change the theorem table.  It strengthened the
+Rule 180 endpoint definitions, the Rule 210 Boolean induction, and the Rule
+120 finite-certificate presentation.  The displayed Rule 120 transition was
+checked independently against every one of the 26 printed phase-states and 52
+labelled edges.  The rebuilt PDF has 16 pages.  Its final log contains no
+LaTeX warning, unresolved reference, citation error, or box warning, and all
+16 rerendered pages passed visual inspection.
+
+One rendering defect was found during that visual pass: labels placed in two
+unnumbered Rule 210 displays inherited the section counter.  Both displays are
+now numbered equations (10) and (11), and their prose references were checked
+in extracted PDF text.  This was a typesetting/reference defect, not a change
+to the parity-filter identity.
