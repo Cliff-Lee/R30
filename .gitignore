@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+src/enumerate_right_language
+src/incremental_right_language
+src/enumerate_windows
+src/core_predecessor
+src/word_threshold
+src/active_ancestry
+src/decode_word
+src/rank_words
+*.log
