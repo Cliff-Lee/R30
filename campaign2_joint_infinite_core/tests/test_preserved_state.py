@@ -43,10 +43,11 @@ def test_exact_r18_hash():
 
 
 def test_validation_cascades():
-    text = (DATA / "validation_K17_K24.log").read_text()
-    for k, cascade in EXPECTED_CASCADES.items():
-        needle = f"K={k} R={cascade[0]} cascade " + " ".join(map(str, cascade))
-        assert needle in text
+    obj = json.loads((DATA / "validation_K17_K24.json").read_text())
+    observed = {
+        packet["K"]: packet["cascade"] for packet in obj["packets"]
+    }
+    assert observed == EXPECTED_CASCADES
 
 
 def test_joint_tree_checkpoint():
