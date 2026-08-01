@@ -31,13 +31,13 @@ b=v\oplus((e\lor g)[c=d]),\quad
 a=u\oplus((d\lor e)[b=c]).
 \]
 
-`PROVED`: all 64 identities
-`H(L,C,R)=O iff Lambda(C,R,O)=L` hold.  The two implications are checked
-separately, giving 128 local assertions.
+`PROVED`: all 64 spatial block neighbourhoods agree with two literal Rule 30
+steps.  All 64 identities `H(L,C,R)=O iff Lambda(C,R,O)=L` also hold; the two
+inverse implications are checked separately, giving 128 inverse assertions.
 
 ## Compact exact data
 
-`VERIFIED_COMPACT_ARTIFACT`:
+`FINITE-EXHAUSTIVE`, with committed counts and hashes rechecked:
 
 * `R18.txt` has 452 words and SHA-256
   `e958e361a9cc35de61068c3ac4952208c8d8ce81ebc22ec4b65b936ae6707aa9`.
@@ -102,7 +102,8 @@ endpoint-quotient pair `01010101 / 11011011`.
 `UNKNOWN`: the imported Git bundle does not contain the named K=37 certificate
 manifest, a compact polarity-class manifest, or a compact witness file for the
 hostile quotient pair.  Searches of every imported ref found no such artifact.
-The fast verifier reports these as `SOURCE_UNAVAILABLE_IN_IMPORTED_BUNDLE`.
+The fast verifier reports their local verification status as `UNKNOWN` and
+records the supplied statement separately as `SOURCE`.
 This is an artifact-provenance gap, not a mathematical contradiction.  None of
 the new proof arguments may cite these three items as independently verified
 premises unless their compact artifacts are supplied or reconstructed under a

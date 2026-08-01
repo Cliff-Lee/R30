@@ -1,0 +1,44 @@
+{
+  "blocked_temporal_period": 2,
+  "central_blocks": [
+    "11",
+    "11"
+  ],
+  "first_right_blocks": [
+    "11",
+    "00"
+  ],
+  "interface_period": "10",
+  "left_block_periods": [
+    [
+      "10",
+      "11",
+      "11",
+      "01",
+      "11",
+      "11",
+      "11"
+    ],
+    [
+      "01",
+      "00",
+      "10",
+      "11",
+      "00",
+      "00",
+      "11"
+    ]
+  ],
+  "left_completion_eventually_zero": false,
+  "other_phase_interface_period": "01",
+  "rule30_rows": [
+    "1111101",
+    "0000001",
+    "1000011",
+    "0100110"
+  ],
+  "rule30_spatial_period": 7,
+  "rule30_temporal_period": 4,
+  "status": "PROVED",
+  "verification": "literal Rule 30 replay"
+}

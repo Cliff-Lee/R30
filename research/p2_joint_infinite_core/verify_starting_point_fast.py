@@ -4,8 +4,8 @@
 This verifier deliberately does not regenerate Z3 languages or certificates.
 It checks the compact committed artifacts and the algebraic identities on their
 finite local domains.  Items for which the imported bundle contains no compact
-artifact are reported as SOURCE_UNAVAILABLE, never silently accepted as a
-machine-verified checkpoint.
+artifact are reported as UNKNOWN with their supplied status recorded as
+SOURCE, never silently accepted as a machine-verified checkpoint.
 """
 
 from __future__ import annotations
@@ -66,6 +66,31 @@ def r30(left: int, centre: int, right: int) -> int:
     return left ^ (centre | right)
 
 
+def literal_f2_central_block(
+    left: int, centre: int, right: int
+) -> int:
+    """Apply literal Rule 30 twice to the middle pair of six cells."""
+
+    row = [*bits(left), *bits(centre), *bits(right)]
+    first = [
+        r30(
+            row[j - 1] if j else 0,
+            row[j],
+            row[j + 1] if j + 1 < len(row) else 0,
+        )
+        for j in range(len(row))
+    ]
+    second = [
+        r30(
+            first[j - 1] if j else 0,
+            first[j],
+            first[j + 1] if j + 1 < len(first) else 0,
+        )
+        for j in range(len(first))
+    ]
+    return (second[2] << 1) | second[3]
+
+
 def ring_step(row: str) -> str:
     n = len(row)
     return "".join(
@@ -124,12 +149,19 @@ def main() -> int:
     assert branch == "research/p2-joint-infinite-core"
     assert base_is_ancestor
     checks["repository"] = {
-        "status": "PROVED_BY_GIT",
+        "status": "PROVED",
+        "method": "Git ancestry and branch inspection",
         "branch": branch,
         "head": head,
         "campaign1_checkpoint_is_ancestor": base_is_ancestor,
     }
 
+    for left in range(4):
+        for centre in range(4):
+            for right in range(4):
+                assert h(left, centre, right) == literal_f2_central_block(
+                    left, centre, right
+                )
     for centre in range(4):
         for right in range(4):
             for output in range(4):
@@ -138,14 +170,18 @@ def main() -> int:
         for left in range(4):
             for right in range(4):
                 assert lam(centre, right, h(left, centre, right)) == left
-    checks["H_and_Lambda"] = {"status": "PROVED", "cases": 128}
+    checks["H_and_Lambda"] = {
+        "status": "PROVED",
+        "F_squared_cases": 64,
+        "inverse_cases": 128,
+    }
 
     r18 = DATA / "R_to36" / "R18.txt"
     r18_words = r18.read_text().split()
     assert len(r18_words) == 452
     assert sha256(r18) == EXPECTED_R18_SHA256
     checks["R18"] = {
-        "status": "VERIFIED_COMPACT_ARTIFACT",
+        "status": "FINITE-EXHAUSTIVE",
         "count": len(r18_words),
         "sha256": sha256(r18),
     }
@@ -156,7 +192,7 @@ def main() -> int:
     }
     assert cascades == EXPECTED_CASCADES
     checks["K17_K24_cascades"] = {
-        "status": "VERIFIED_COMPACT_ARTIFACT",
+        "status": "FINITE-EXHAUSTIVE",
         "cascades": cascades,
     }
 
@@ -179,7 +215,7 @@ def main() -> int:
         language = set((DATA / "R_to36" / f"R{len(word)}.txt").read_text().split())
         assert word not in language
     checks["six_forbidden_words"] = {
-        "status": "VERIFIED_COMPACT_ARTIFACT",
+        "status": "FINITE-EXHAUSTIVE",
         "words": forbidden,
     }
 
@@ -192,7 +228,7 @@ def main() -> int:
         parents = set((ROOT / "data" / f"W_d{d}_L11.txt").read_text().split())
         assert child == {word[1:] for word in parents}
     checks["reverse_tree_windows"] = {
-        "status": "VERIFIED_COMPACT_ARTIFACT",
+        "status": "FINITE-EXHAUSTIVE",
         "W36_L10_count": 44,
         "W36_L10_sha256": sha256(w36),
         "suffix_recursion_checked_ages": [0, 27],
@@ -206,7 +242,7 @@ def main() -> int:
     }
     assert alternating_windows <= set(w36.read_text().split())
     checks["alternating_period7_branch"] = {
-        "status": "PROVED_PLUS_FINITE_REPLAY",
+        "status": "PROVED",
         "orbit": PERIOD7_ORBIT,
         "W36_alternating_windows_present": sorted(alternating_windows),
         "left_completion_eventually_zero": False,
@@ -216,13 +252,19 @@ def main() -> int:
     # Campaign-1 checkpoints.  Their statements remain SOURCE items from the
     # supplied campaign brief and are not used as machine-verified premises.
     checks["K37_frontier_certificate_manifest"] = {
-        "status": "SOURCE_UNAVAILABLE_IN_IMPORTED_BUNDLE"
+        "status": "UNKNOWN",
+        "source_status": "SOURCE",
+        "reason": "Compact manifest unavailable in imported bundle",
     }
     checks["residual_polarity_class_manifest"] = {
-        "status": "SOURCE_UNAVAILABLE_IN_IMPORTED_BUNDLE"
+        "status": "UNKNOWN",
+        "source_status": "SOURCE",
+        "reason": "Compact manifest unavailable in imported bundle",
     }
     checks["hostile_endpoint_quotient_pair"] = {
-        "status": "SOURCE_UNAVAILABLE_IN_IMPORTED_BUNDLE",
+        "status": "UNKNOWN",
+        "source_status": "SOURCE",
+        "reason": "Compact witness unavailable in imported bundle",
         "pair": ["01010101", "11011011"],
     }
 

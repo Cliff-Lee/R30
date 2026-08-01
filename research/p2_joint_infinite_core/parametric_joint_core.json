@@ -1,0 +1,124 @@
+{
+  "conclusion": "No finite or parametric joint-core family with proved coverage was found.",
+  "fixed_suffix_hostile_pairs": [
+    {
+      "common_suffix": "0",
+      "next_options_a": [
+        "0"
+      ],
+      "next_options_b": [],
+      "prefix_a": "010",
+      "prefix_b": "110",
+      "prefix_length": 3,
+      "suffix_length": 1
+    },
+    {
+      "common_suffix": "10",
+      "next_options_a": [
+        "0"
+      ],
+      "next_options_b": [],
+      "prefix_a": "010",
+      "prefix_b": "110",
+      "prefix_length": 3,
+      "suffix_length": 2
+    },
+    {
+      "common_suffix": "101",
+      "next_options_a": [
+        "0"
+      ],
+      "next_options_b": [
+        "1"
+      ],
+      "prefix_a": "01101",
+      "prefix_b": "10101",
+      "prefix_length": 5,
+      "suffix_length": 3
+    },
+    {
+      "common_suffix": "1010",
+      "next_options_a": [
+        "0"
+      ],
+      "next_options_b": [],
+      "prefix_a": "011010",
+      "prefix_b": "101010",
+      "prefix_length": 6,
+      "suffix_length": 4
+    },
+    {
+      "common_suffix": "10111",
+      "next_options_a": [],
+      "next_options_b": [
+        "0"
+      ],
+      "prefix_a": "0110111",
+      "prefix_b": "1010111",
+      "prefix_length": 7,
+      "suffix_length": 5
+    },
+    {
+      "common_suffix": "101010",
+      "next_options_a": [
+        "1"
+      ],
+      "next_options_b": [],
+      "prefix_a": "01101010",
+      "prefix_b": "10101010",
+      "prefix_length": 8,
+      "suffix_length": 6
+    },
+    {
+      "common_suffix": "1010101",
+      "next_options_a": [
+        "1"
+      ],
+      "next_options_b": [],
+      "prefix_a": "011010101",
+      "prefix_b": "101010101",
+      "prefix_length": 9,
+      "suffix_length": 7
+    },
+    {
+      "common_suffix": "10101010",
+      "next_options_a": [
+        "1"
+      ],
+      "next_options_b": [],
+      "prefix_a": "0110101010",
+      "prefix_b": "1010101010",
+      "prefix_length": 10,
+      "suffix_length": 8
+    },
+    {
+      "common_suffix": "101010101",
+      "next_options_a": [],
+      "next_options_b": [
+        "1"
+      ],
+      "prefix_a": "01101010101",
+      "prefix_b": "10101010101",
+      "prefix_length": 11,
+      "suffix_length": 9
+    },
+    {
+      "common_suffix": "1010101010",
+      "next_options_a": [
+        "1"
+      ],
+      "next_options_b": [
+        "0"
+      ],
+      "prefix_a": "011010101010",
+      "prefix_b": "101010101010",
+      "prefix_length": 12,
+      "suffix_length": 10
+    }
+  ],
+  "parametric_families": [],
+  "proved_coverage": null,
+  "status": "UNKNOWN",
+  "strict_rank_function": null,
+  "unbounded_parameter_identified": "complete pair of growing left anti-diagonals plus complete ordered right staircase"
+}

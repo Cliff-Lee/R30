@@ -23,6 +23,15 @@ def test_block_inverse_exhaustively() -> None:
                 assert MODULE.h(MODULE.lam(centre, right, output), centre, right) == output
 
 
+def test_block_rule_is_literal_f_squared() -> None:
+    for left in range(4):
+        for centre in range(4):
+            for right in range(4):
+                assert MODULE.h(left, centre, right) == MODULE.literal_f2_central_block(
+                    left, centre, right
+                )
+
+
 def test_nonempty_staircase_semigroup() -> None:
     assert (
         MODULE.nonempty_transformation_semigroup()
