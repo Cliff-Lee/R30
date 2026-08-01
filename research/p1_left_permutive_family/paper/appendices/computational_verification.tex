@@ -1,0 +1,36 @@
+\section{Computational verification}
+\label{app:verification}
+
+The accompanying Python supplement uses the following independent checks.
+\begin{enumerate}
+  \item Each local rule is evaluated from its Wolfram integer, from its
+  independently recovered \(g\)-table, and from its algebraic normal form.
+  All three agree on every neighbourhood.
+  \item Centre traces are computed both by sparse full-row evolution and by a
+  recursive light-cone evaluator.
+  \item The Rule 120 first-column certificate is regenerated from the zero
+  prefix under both arbitrary tail labels.  Tests fix its 26 states, 52 edges,
+  phase counts, and the width-one through width-five failures.
+  \item The Rule 120 left cycle is evaluated by the phase-labelled ordered-pair
+  map and by a literal finite triangle with no periodic wraparound.
+  \item The Rule 180 morphism identity and its no-\(00\) domain are checked on
+  finite local words; the proof in the text is the displayed Boolean identity.
+  \item The Rule 210 parity-filter intertwining identity is checked on all
+  words through length 12.  Constructed finite fibres are replayed in both
+  trace engines.
+\end{enumerate}
+
+The first reconnaissance enumerated only the stated rectangle
+\(0\leq\ell,r\leq4\), with comparisons through time 16.  It was used to
+discover candidate formulas and the Rule 60 correction.  No entry of
+\cref{thm:family-horizon} relies on that rectangle: every unbounded statement
+has an all-time witness or a symbolic proof, and every finite value follows
+from a reconstructed fibre or an exact moving-edge argument.
+
+From the repository root, the campaign suite is run by
+\begin{verbatim}
+python3 -m unittest discover \
+  research/p1_left_permutive_family/experiments/tests -v
+\end{verbatim}
+The manuscript claim tests are in \texttt{paper/tests/}.  The README records
+the build and inherited-test commands.

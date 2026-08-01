@@ -1,0 +1,75 @@
+\section{The three nonperiodic forced columns}
+\label{sec:automatic-cases}
+
+\subsection{Rules 90 and 150}
+
+Work in \(\Ftwo[[z]]\), and put
+\(U_i(z)=\sum_{t\geq0}u_i(t)z^t\) and
+\(U_0=1/(1+z)\).  The causal half-line solution has
+\(U_i=q^iU_0\), where \(q\) is the unique series of positive valuation
+satisfying the appropriate kernel equation.
+
+For Rule 90,
+\[
+q=z(1+q^2),\qquad q=\sum_{m\geq1}z^{2^m-1}.
+\]
+Thus \(U_1=q/(1+z)\), and
+\[
+C^{90}_1(t)=\#\{m\geq1:2^m-1\leq t\}\bmod2
+=\lfloor\log_2(t+1)\rfloor\bmod2.
+\]
+Equivalently, if \(c_t=C^{90}_1(t)\),
+\[
+c_0=0,\quad c_{2n+1}=1+c_n,\quad
+c_{2n}=1+c_{n-1}\quad(n\geq1).
+\]
+The alternating constant runs have unbounded lengths and both symbols occur
+infinitely often, so the sequence is not eventually periodic.
+
+For Rule 150,
+\[
+(1+z)q=z(1+q^2).
+\]
+Writing \(C=q/(1+z)\) gives
+\[
+C(z)=\frac{z}{1+z^2}+zC(z^2),
+\]
+hence
+\[
+c_{2n}=0,\qquad c_{2n+1}=1+c_n.
+\]
+Induction yields \(c_t=\valtwo(t+1)\bmod2\).  If this sequence had an
+eventual period \(p\), choose \(k>\valtwo(p)\) beyond the transient.
+The values at \(2^k-1\) have the parity of \(k\), whereas the values at
+\(2^k-1+p\) have the fixed parity of \(\valtwo(p)\), a contradiction for
+one of the two arbitrarily large parities of \(k\).
+
+\subsection{Rule 180}
+
+Let \(B\) advance the finite occupied word from the fixed boundary site zero
+to its right edge, with a zero beyond that edge.  Define
+\[
+\varphi(0)=01,\qquad \varphi(1)=11.
+\]
+On the language with no factor \(00\), direct substitution in
+\(f_{180}(a,b,c)=a+b(1+c)\) gives
+\begin{equation}
+B^2\varphi(w)=\varphi B(w).                      \label{eq:rule180-morphism}
+\end{equation}
+Both \(\varphi(w)\) and \(B\varphi(w)\) have no factor \(00\), so
+\cref{eq:rule180-morphism} supports induction along the orbit of \(1\).
+Writing \(W_t=B^t(1)\), we obtain
+\[
+W_{2n+1}=\varphi(W_n).
+\]
+If \(c_t\) is the site-one column, this implies
+\[
+c_0=0,\qquad c_{2n+1}=1,\qquad c_{2n+2}=c_n.
+\]
+Its zeros are exactly \(2^k-2\), \(k\geq1\).  The zero gaps are
+unbounded and zeros occur infinitely often, proving non-eventual-periodicity.
+
+The restriction in \cref{eq:rule180-morphism} is essential.  Rule 180 does
+not preserve the entire no-\(00\) language: for example
+\(B(1011)=11001\).  Only the two morphically generated subclasses just
+stated are used in the proof.

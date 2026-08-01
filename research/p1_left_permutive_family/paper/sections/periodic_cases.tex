@@ -1,0 +1,64 @@
+\section{Ultimately periodic forced columns}
+\label{sec:periodic-cases}
+
+For Rule 30 the pair \((u_1,u_2)=(0,1)\) is reached at time two.
+The identities \(f_{30}(1,0,1)=0\) and
+\(f_{30}(0,1,c)=1\) preserve it, giving \(010^\infty\).
+Rule 60 ignores the right input, so
+\[
+u_1(t+1)=1+u_1(t),
+\]
+and its column is \((01)^\infty\).  For Rule 210, the first step creates
+one and \(f_{210}(1,1,c)=1\) preserves it.  Rule 240 copies the fixed left
+input after the first step.
+
+Rule 120 is the only periodic entry that requires a finite arbitrary-tail
+argument.  A six-cell prefix
+\(P_t=(u_1(t),\ldots,u_6(t))\) is augmented by the phase
+\(t\bmod5\).  At each step the unknown bit \(u_7(t)\) is allowed to be
+either zero or one.  Starting from the zero prefix, closure under both labels
+produces 26 phase-states and 52 labelled edges.  Every state in phase
+\(s\) begins with the \(s\)-th bit of \(01101\).  Since every actual
+right tail defines a labelled path in this graph, the first cell follows the
+period-five word for all time.  The full phase sets and the completeness
+argument are given in \cref{app:certificates}.
+
+We also need the Rule 120 columns reconstructed to the left.
+
+\begin{lemma}[Rule 120 constant-one fibre]
+\label{lem:rule120-fibre}
+Suppose the initial right tail is zero and the Rule 120 centre column is one.
+Then the unique phase-zero left fibre satisfies
+\[
+x_{-k}=1\quad\Longleftrightarrow\quad
+k\in\{0,1,2,3\}\ \text{or}\ (k\geq5\text{ and }5\mid k).
+\]
+In particular it is not finitely supported.
+\end{lemma}
+
+\begin{proof}
+For Rule 120, \cref{eq:inverse} becomes
+\[
+C_{j-1}=\sigma C_j+C_jC_{j+1},
+\]
+where \(\sigma\) shifts a temporal column and products are pointwise.
+Represent a period-five column by its labelled phases \(0,\ldots,4\).  The
+ordered-pair reconstruction from
+\((C_0,C_1)=(11111,01101)\) is
+\begin{center}
+\small
+\begin{tabular}{c|cccccc}
+distance \(k\)&0&1&2&3&4&5\\
+\hline
+\(C_{-k}\)&11111&10010&10111&11101&01110&10000\\
+\addlinespace
+distance \(k\)&6&7&8&9&10&11\\
+\hline
+\(C_{-k}\)&00001&00010&00100&01000&10000&00001
+\end{tabular}
+\end{center}
+At distance 11 the ordered pair is exactly the pair at distance 6.  The pair
+map is deterministic, so every subsequent column lies on this five-cycle.
+Reading phase zero gives the asserted initial row.  The reconstruction is
+unique, so there is no exceptional finite fibre.
+\end{proof}

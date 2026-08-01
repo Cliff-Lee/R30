@@ -1,0 +1,56 @@
+\section{The eight-rule family}
+\label{sec:catalogue}
+
+The three free values \(g(0,1),g(1,0),g(1,1)\) give eight truth tables.
+Evaluating their Wolfram integers gives the following complete list.
+
+\begin{theorem}[Family catalogue]
+\label{thm:catalogue}
+The binary radius-one left-permutive elementary rules with quiescent zero are
+exactly
+\[
+30,\ 60,\ 90,\ 120,\ 150,\ 180,\ 210,\ 240.
+\]
+Their algebraic normal forms are those in \cref{tab:catalogue}.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\caption{The quiescent left-permutive elementary family.  The word lists
+outputs on \(111,110,\ldots,000\).}
+\label{tab:catalogue}
+\small
+\begin{tabular}{rccc}
+\toprule
+Rule & output word & \(g(00)g(01)g(10)g(11)\) & \(f(a,b,c)\)\\
+\midrule
+30  & 00011110 & 0111 & \(a+b+c+bc\)\\
+60  & 00111100 & 0011 & \(a+b\)\\
+90  & 01011010 & 0101 & \(a+c\)\\
+120 & 01111000 & 0001 & \(a+bc\)\\
+150 & 10010110 & 0110 & \(a+b+c\)\\
+180 & 10110100 & 0010 & \(a+b+bc\)\\
+210 & 11010010 & 0100 & \(a+c+bc\)\\
+240 & 11110000 & 0000 & \(a\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Rules 60, 90, 150, and 240 are additive; Rules 30, 120, 180, and 210 are
+nonlinear.  Rules 90 and 150 are bipermutive, while Rule 240 is the projection
+shift.  Reflection fixes Rules 90 and 150.  State conjugacy interchanges Rules
+180 and 210, but it also exchanges the background state, so we will not use it
+to transfer finite-zero-background statements.
+
+At the left edge of a finite row, the potential new cell has neighbourhood
+\(001\) and output \(g(0,1)\).  Hence Rules 30, 90, 150, and 210 expand the
+left edge one cell per step.  For Rules 60, 120, 180, and 240, an initially
+zero left half-line is invariant.  This orientation-sensitive alternative is
+one of the principal failure mechanisms below.
+
+No rule in the family has a nonzero finite stationary row, by
+\cref{lem:right-edge}.  If a finite row translates rigidly one cell right,
+then \(g(x_i,x_{i+1})=0\) for every adjacent pair.  The resulting four-pair
+check shows that Rule 120 has exactly the nonzero finite no-adjacent-one
+travellers, Rule 240 translates every finite row, and the other six have no
+one-step rigid finite traveller.

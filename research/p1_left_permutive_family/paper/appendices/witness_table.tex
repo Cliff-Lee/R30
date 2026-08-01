@@ -1,0 +1,40 @@
+\section{Eternal finite witnesses}
+\label{app:witnesses}
+
+Write \(e_j\) for the singleton at site \(j\).  The witnesses used for the
+infinite entries of \cref{thm:family-horizon} are:
+
+\begin{center}
+\small
+\begin{tabular}{rccl}
+\toprule
+Rule & row & trace & all-time mechanism\\
+\midrule
+60  & \(e_0\) & 1 & zero left half-line; \(f=a+b\)\\
+90  & \(e_{-1}+e_1\) & 0 & reflection and additive cancellation\\
+120 & \(e_1\) & 0 & singleton translates behind a zero shield\\
+150 & \(e_0\) & 1 & reflection and neighbour cancellation\\
+180 & \(e_1\) & 0 & invariant zero half-line\\
+210 & \(e_{-1}+e_1\) & 0 & Rule 90 parity subdynamics\\
+240 & \(e_1\) & 0 & projection shift\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For Rule 180 the exact orbit is
+\[
+F_{180}^t(e_1)=
+\begin{cases}
+e_{t+1},&t\text{ even},\\
+e_t+e_{t+1},&t\text{ odd}.
+\end{cases}
+\]
+This follows from
+\(F_{180}(e_j)=e_j+e_{j+1}\) and
+\(F_{180}(e_j+e_{j+1})=e_{j+2}\).  In particular it is a two-phase
+translating pattern, not a filled interval and not a one-step rigid traveller.
+
+For Rule 210, a row supported on one parity has no adjacent occupied sites,
+so the nonlinear term \(bc\) vanishes and Rule 210 agrees with Rule 90.  The
+two-particle symmetric seed stays in alternating parity classes, proving the
+zero trace for all time.

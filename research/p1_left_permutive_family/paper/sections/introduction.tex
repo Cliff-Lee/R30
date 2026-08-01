@@ -1,0 +1,62 @@
+\section{Introduction}
+\label{sec:introduction}
+
+For a one-dimensional cellular automaton, a temporal column can be much
+simpler than the surrounding spacetime.  This makes single-column periodicity
+a delicate test of how one-sided information propagates.  Rule~30 is the best
+known example: broad temporal aperiodicity results coexist with an open
+single-column problem \citep{Jen1990Aperiodicity,Kopra2023Rapid}.  Here we ask
+a finite-background question whose period-one case can be settled completely.
+
+Let \(F\) be an elementary cellular automaton, let
+\(c_x(t)=F^t(x)_0\), and suppose that the nonzero initial configuration is
+supported in \([ -\ell,r]\).  How long can
+\(c_x(t)=c_x(t+1)\) hold from time zero?  The enclosing interval is kept
+asymmetric: the left and right zero tails play different roles for a
+left-permutive rule, and replacing \((\ell,r)\) by a width loses sharp
+information even for Rule~30.
+
+We study the natural elementary family
+\[
+f(a,b,c)=a\xor g(b,c),\qquad g(0,0)=0.
+\]
+There are exactly eight rules.  Our main results are:
+\begin{enumerate}
+  \item an exact formula for the period-one horizon for every box and every
+  rule (\cref{thm:family-horizon});
+  \item a parametrization of every finite constant-zero and constant-one
+  fibre (\cref{thm:finite-fibres});
+  \item an exact classification of the first right column forced by a
+  constant-one centre and a zero initial right tail
+  (\cref{thm:forced-column}); and
+  \item recovery of the sharp asymmetric Rule~30 theorem by the original
+  Rule-30-specific reconstruction identity
+  (\cref{thm:rule30-sharp}).
+\end{enumerate}
+
+Rule~30 is the unique member with a finite horizon in every enclosing box.
+The other seven failures have several different causes: invisible right
+half-lines, additive cancellation, parity-restricted subdynamics, and finite
+travellers.  Thus the result is a classification of the elementary family,
+not a general necessary-and-sufficient theorem for one-sided permutive
+automata.
+
+Trace subshifts and ultimate traces provide a general symbolic framework
+\citep{CervelleFormentiGuillon2007Sofic,CervelleFormentiGuillon2010Ultimate},
+while traced communication complexity measures related information flow
+\citep{GolesGuillonRapaport2011Traced}.  Additive cellular automata admit a
+power-series treatment \citep{MartinOdlyzkoWolfram1984Algebraic}.  Jen's
+temporal-column results and Kopra's rapid-left-expansivity theory are closest
+to our propagation setting, but their width and hypotheses do not imply the
+box-dependent width-one formula proved here
+\citep{Jen1990Aperiodicity,Kopra2023Rapid}.  Wolfram's sideways inverse for
+Rule~30 is a precursor of our universal reconstruction step
+\citep{Wolfram1986Random}; the finite-tail stopping laws are the additional
+ingredient.
+
+The proofs divide into three mechanisms.  Projection and direct recurrence
+settle the degenerate rules.  Formal series settle the additive rules.  The
+nonlinear cases use finite boundary graphs, morphisms, moving edges, and one
+explicit parity filter.  All computations in the supplement check finite
+Boolean identities or finite certificates; no bounded support enumeration is
+used as an unbounded proof.

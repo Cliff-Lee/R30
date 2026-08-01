@@ -1,0 +1,73 @@
+\section{Definitions and conventions}
+\label{sec:definitions}
+
+Coordinates increase to the right.  An elementary rule has local map
+\(f:\{0,1\}^3\to\{0,1\}\), with neighbourhood
+\((a,b,c)=(x_{i-1},x_i,x_{i+1})\), and global map
+\[
+F(x)_i=f(x_{i-1},x_i,x_{i+1}).
+\]
+The Wolfram bit of a neighbourhood is indexed by \(4a+2b+c\).  We use
+addition and multiplication in \(\Ftwo\) in Boolean formulas.
+
+The rule is \emph{left-permutive} if \(a\mapsto f(a,b,c)\) is a
+permutation for every \((b,c)\).  In the binary case this is equivalent to
+\begin{equation}
+f(a,b,c)=a+g(b,c).                              \label{eq:left-permutive}
+\end{equation}
+Zero is quiescent exactly when \(g(0,0)=0\).
+
+For \(x\in\{0,1\}^{\Z}\), write
+\[
+\supp(x)=\{i:x_i=1\},\qquad c_x(t)=F^t(x)_0.
+\]
+For \(\ell,r\in\Nzero\), let
+\begin{equation}
+\mathcal X_{\ell,r}
+=\{x\ne0:\supp(x)\subseteq[-\ell,r]\}.        \label{eq:box}
+\end{equation}
+The interval is an enclosing box: neither endpoint nor the centre is required
+to be occupied.
+
+For a rule \(F\), define the inclusive period-one horizon
+\begin{equation}
+M^F_1(\ell,r)=\sup\left\{H\in\Nzero:
+\begin{array}{l}
+\text{some }x\in\mathcal X_{\ell,r}\text{ satisfies}\\[-2pt]
+c_x(t)=c_x(t+1)\quad(0\leq t\leq H)
+\end{array}\right\}.                            \label{eq:horizon}
+\end{equation}
+We set \(\sup\varnothing=-1\), and write \(M^F_1=\infty\) when the
+set of horizons is unbounded.  Thus a first disagreement at time \(\tau\)
+gives horizon \(\tau-1\).  The equalities through \(H\) make the trace
+constant at the \(H+2\) times \(0,\ldots,H+1\).
+
+A trace is \emph{eventually constant with value \(q\)} if
+\(c_x(t)=q\) for every sufficiently large \(t\).  This is distinct from
+\cref{eq:horizon}, which always begins at time zero.
+
+Write \(u_{t,j}=F^t(x)_j\).  Left permutivity gives the universal sideways
+inverse
+\begin{equation}
+u_{t,j-1}=u_{t+1,j}+g(u_{t,j},u_{t,j+1}).        \label{eq:inverse}
+\end{equation}
+It reconstructs a unique left triangle from a centre word and initial right
+data.  The index in \cref{eq:inverse} is literal: reconstructing distance
+\(k\) consumes one unit of available time.
+
+\begin{lemma}[Universal right edge]
+\label{lem:right-edge}
+If \(x\) is nonzero and finite and \(R\) is its rightmost occupied site,
+then the rightmost occupied site of \(F^t(x)\) is \(R+t\).
+\end{lemma}
+
+\begin{proof}
+At \(R+1\) the neighbourhood is \(100\), whose output is one by
+\cref{eq:left-permutive} and \(g(0,0)=0\).  No farther site can be born in
+one step.  Induction proves the assertion.
+\end{proof}
+
+Consequently a nonzero finite row remains nonzero and finite.  If its trace
+is constant after time \(T\), the row \(F^T(x)\) is a nonzero finite row
+with an exactly constant trace from its time zero.  This observation will
+bridge exact and eventual constants without a state transformation.

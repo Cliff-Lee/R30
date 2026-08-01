@@ -1,0 +1,45 @@
+\section{The forced first right column}
+\label{sec:forced-columns}
+
+Fix \(u_0(t)=1\) for every \(t\geq0\), initialize
+\(u_i(0)=0\) for \(i\geq1\), and evolve the positive half-line by the
+local rule.  Let
+\[
+C^F_1(t)=u_1(t).
+\]
+This is the first right column forced by a constant-one centre and a zero
+initial right tail.  It is not the trace of an arbitrary initial row.
+
+\begin{theorem}[Forced first-column classification]
+\label{thm:forced-column}
+The eight columns are as follows.
+\begin{center}
+\small
+\begin{tabular}{rll}
+\toprule
+Rule & \(C^F_1(t)\) & status\\
+\midrule
+30  & \(0,1,0,0,0,\ldots\) & ultimately fixed\\
+60  & \(t\bmod2\) & period two\\
+90  & \(\lfloor\log_2(t+1)\rfloor\bmod2\) & nonperiodic, 2-automatic\\
+120 & \((01101)^\infty\) & period five\\
+150 & \(\valtwo(t+1)\bmod2\) & nonperiodic, 2-automatic\\
+180 & \(0\) exactly for \(t=2^k-2\), \(k\geq1\) & nonperiodic, 2-automatic\\
+210 & \(0,1,1,1,\ldots\) & ultimately fixed\\
+240 & \(0,1,1,1,\ldots\) & ultimately fixed\\
+\bottomrule
+\end{tabular}
+\end{center}
+Thus five columns are ultimately periodic and three are nonperiodic
+2-automatic columns.
+\end{theorem}
+
+The direct recurrences are proved in \cref{sec:periodic-cases}, the additive
+and morphic recurrences in \cref{sec:automatic-cases}, and the finite Rule 120
+certificate in \cref{app:certificates}.  Automaticity here follows from the
+displayed binary recurrences, not from a long prefix.
+
+The relevance to finite support is twofold.  First, \(C^F_1\) is the right
+input to the inverse \cref{eq:inverse}.  Second, a finite certificate must be
+robust to the cells beyond the inspected prefix.  Omitting those arbitrary
+tail labels would give a false finite-state proof in the Rule 120 case.

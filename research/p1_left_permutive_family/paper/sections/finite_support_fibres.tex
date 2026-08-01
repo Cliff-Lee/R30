@@ -1,0 +1,249 @@
+\section{Finite constant fibres and the family theorem}
+\label{sec:finite-fibres}
+
+\subsection{Triangular one-sided fibres}
+
+Assume first that the initial right tail is zero.  At time \(k\), the bit
+\(x_{-k}\) enters the centre along the all-left path with coefficient one,
+and no more distant initial cell lies in the light cone.  Prescribing a centre
+word therefore determines \(x_0,x_{-1},\ldots\) successively and uniquely.
+For a zero centre word, quiescence gives the all-zero fibre.  For a one centre
+word, write \(z_k=x_{-k}\).
+
+\begin{proposition}[Constant-one one-sided fibres]
+\label{prop:one-sided-fibres}
+The phase-zero fibres are those in \cref{tab:one-sided-fibres}.
+\end{proposition}
+
+\begin{table}[ht]
+\centering
+\caption{Constant-one initial fibres with zero initial right tail.}
+\label{tab:one-sided-fibres}
+\small
+\begin{tabular}{rll}
+\toprule
+Rule & beginning of \(z_0z_1z_2\cdots\) & occupied distances\\
+\midrule
+30  & \(101010\cdots\) & even \(k\)\\
+60  & \(1000\cdots\) & \(k=0\)\\
+90  & \(111011011\cdots\) & \(k=0\) or \(3\nmid k\)\\
+120 & \(111101000010000\cdots\) & \(0,1,2,3\), and positive multiples of 5\\
+150 & \(1000\cdots\) & \(k=0\)\\
+180 & \(101111\cdots\) & \(k=0\) or \(k\geq2\)\\
+210 & \(1111\cdots\) & every \(k\)\\
+240 & \(1111\cdots\) & every \(k\)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+Rule 30 is proved in \cref{sec:rule30}.  The Rule 60 and 150 singleton
+identities and triangular uniqueness give \(1000\cdots\).  For Rule 90,
+let \(X(s)=\sum_{k\geq0}z_ks^k\).  A source at distance \(k\)
+contributes \(q^k\) to the trace series, where
+\(q=z(1+q^2)\).  The constant-one condition is
+\(X(q)=1/(1+z)\).  Since \(z=q/(1+q^2)\),
+\[
+X(s)=\frac{1+s^2}{1+s+s^2}
+=1+\frac{s+s^2}{1+s^3},
+\]
+which is the displayed period-three tail.  Rule 120 is
+\cref{lem:rule120-fibre}.
+
+For Rule 180, use the words \(W_t\) of
+\cref{eq:rule180-morphism} and set
+\(V_t=\operatorname{rev}(W_t[2\ldots])W_t\).  On a no-\(00\) word,
+\[
+f_{180}(a,b,c)+f_{180}(c,b,a)=(a+c)(1+b)=0:
+\]
+if \(b=1\) the last factor vanishes, while \(b=0\) forces
+\(a=c=1\).  The two endpoint substitutions show
+\[
+F_{180}({}^{\infty}1\,0V_t0^{\infty})
+={}^{\infty}1\,0V_{t+1}0^{\infty}.
+\]
+At time zero this is the row with \(z=10111\cdots\), and its centre is
+the initial one of \(W_t\) at every time.  Finally, the left Heaviside row
+\(x_i=1\) iff \(i\leq0\) advances one site right under Rules 210 and 240;
+the four boundary neighbourhoods give this directly for Rule 210, and Rule
+240 is the projection shift.  Triangular uniqueness completes the table.
+\end{proof}
+
+Let \(K_F(\ell)\) be the first occupied distance in
+\cref{tab:one-sided-fibres} strictly greater than \(\ell\).  If there is
+no such distance, the fibre is finite and gives an eternal trace.  Otherwise
+its truncation first changes the centre at time \(K_F(\ell)\), so its
+inclusive horizon is \(K_F(\ell)-2\).  The zero fibre contributes at most
+\(\ell-2\): a nonzero initial bit at \(-\ell\) reaches the centre at time
+\(\ell\).  Triangular uniqueness shows that these are the only branches.
+
+\subsection{Every finite constant fibre}
+
+For Rule 210 we need one finite filter.  For a finitely supported positive
+word \(p=(p_1,p_2,\ldots)\), define
+\begin{equation}
+(Dp)_i=p_i\prod_{\substack{1\leq j<i\\i-j\text{ odd}}}(1+p_j).
+\label{eq:parity-filter}
+\end{equation}
+The output is supported on at most one parity class.
+
+\begin{lemma}[Rule 210 parity filter]
+\label{lem:rule210-filter}
+Let \(P\) be the Rule 210 positive-half-line map with boundary zero.  Then
+\[
+D(Pp)=F_{90}(Dp).
+\]
+\end{lemma}
+
+\begin{proof}
+Put
+\(A_i(p)=\prod_{j<i,\ i-j\text{ odd}}(1+p_j)\), so
+\((Dp)_i=p_iA_i(p)\).  The two elementary identities
+\[
+(Pp)_i=p_{i-1}+p_{i+1}(1+p_i),\qquad
+A_{i+1}(p)=(1+p_i)A_{i-1}(p)
+\]
+give
+\[
+(Dp)_{i-1}+(Dp)_{i+1}=(Pp)_iA_{i-1}(p).
+\]
+It remains to replace the last factor by \(A_i(Pp)\).  The Boolean identity
+\[
+(Pp)_iA_i(Pp)=(Pp)_iA_{i-1}(p)                 \label{eq:filter-aux}
+\]
+follows by induction on \(i\): use
+\(A_i(Pp)=A_{i-2}(Pp)(1+(Pp)_{i-1})\), insert the two formulas above,
+and cancel every term containing both a bit and its complement.  The boundary
+case is the empty product at \(i=1\).  Combining the displayed identities is
+exactly the Rule 90 update of \(Dp\).
+\end{proof}
+
+\begin{theorem}[Finite constant fibres]
+\label{thm:finite-fibres}
+The nonzero finite rows with a constant centre trace are precisely the rows in
+\cref{tab:finite-fibres}.
+\end{theorem}
+
+\begin{table}[ht]
+\centering
+\caption{Complete finite constant fibres.  A ``positive word'' is supported
+on sites \(i\geq1\).}
+\label{tab:finite-fibres}
+\small
+\begin{tabular}{r>{\raggedright\arraybackslash}p{0.35\textwidth}>{\raggedright\arraybackslash}p{0.35\textwidth}}
+\toprule
+Rule & constant zero & constant one\\
+\midrule
+30 & none & none\\
+60 & arbitrary nonzero positive word & \(x_0=1\), no negative bits, positive word arbitrary\\
+90 & nonzero finite reflection-symmetric row with \(x_0=0\) & none\\
+120 & arbitrary nonzero positive word & none\\
+150 & nonzero finite reflection-symmetric row with \(x_0=0\) & finite reflection-symmetric row with \(x_0=1\)\\
+180 & arbitrary nonzero positive word & none\\
+210 & \(x_i=p_i,\ x_0=0,\ x_{-i}=(Dp)_i\) for nonzero finite positive \(p\) & none\\
+240 & arbitrary nonzero positive word & none\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+For Rules 60, 120, 180, and 240, \(g(0,c)=0\).  With centre column zero,
+\cref{eq:inverse} forces every negative column to be zero; conversely the
+zero half-line is invariant.  Rule 60 ignores all positive data and its
+binomial transform shows that a constant trace has no negative initial bits
+and value \(x_0\).
+
+For Rule 90, a finite row has trace series \(Q(q)\), where
+\[
+Q(s)=x_0+\sum_{k\geq1}(x_{-k}+x_k)s^k.
+\]
+Substitution by the positive-valuation series \(q\) is injective.  Hence a
+zero trace is equivalent to \(Q=0\), namely reflection symmetry with zero
+centre.  A one trace would require
+\(Q(q)=(1+q^2)/(1+q+q^2)\), which is not a polynomial in \(q\).
+For Rule 150 the trace series is \((1+z)^{-1}Q(q)\); its constant finite
+traces are therefore exactly the reflection-symmetric rows, with value
+\(x_0\).
+
+For Rule 210, evolve the positive half-word \(p\) with boundary zero and
+reflect \(Dp\) to the negative side.  By
+\cref{lem:rule210-filter}, \(Dp\) follows Rule 90; since it has no adjacent
+ones, Rule 210 agrees with Rule 90 on this subdynamics.  The two neighbours of
+the centre agree and cancel, so \cref{eq:parity-filter} is sufficient.
+Conversely, a zero centre column reconstructs the negative half uniquely;
+\cref{lem:rule210-filter} identifies its phase-zero row as \(Dp\).
+
+It remains to exclude constant one where the table says none.  Rule 30 is
+excluded by \cref{thm:rule30-sharp}.  The Rule 90 series argument was just
+given.  Rules 120 and 180 have a nondecreasing left edge.  If a finite
+constant-one row existed, that edge would eventually stabilize.  For Rule
+120, stability forces the boundary pattern \(110\), but the zero then becomes
+one at the next step.  For Rule 180 it forces \(10\), and again the zero
+becomes one.  Both are contradictions.  For Rule 210,
+\(f_{210}(a,1,c)=a\), so a one centre column forces every column to its left
+to be one.  Rule 240 has \(F^t(x)_0=x_{-t}\), which would require an infinite
+left tail.
+\end{proof}
+
+By \cref{lem:right-edge}, an eventual constant of a nonzero finite row is
+exactly a constant of some later nonzero finite row.  Thus the possible
+eventual constants are none for Rule 30, both zero and one for Rules 60 and
+150, and zero only for Rules 90, 120, 180, 210, and 240.
+
+\subsection{The exact horizon table}
+
+\begin{theorem}[Eight-rule period-one classification]
+\label{thm:family-horizon}
+For all \(\ell,r\geq0\), the exact values of
+\(M^F_1(\ell,r)\) are:
+\begin{align*}
+M^{30}_1(\ell,r)&=
+\begin{cases}
+\ell,&r=0,\ \ell\text{ even},\\
+\ell-1,&r=0,\ \ell\text{ odd},\\
+\max\{\ell,r-2\},&r\geq1;
+\end{cases}\\[3pt]
+M^{60}_1(\ell,r)&=M^{150}_1(\ell,r)=\infty;\\[3pt]
+M^{90}_1(\ell,r)&=
+\begin{cases}
+\infty,&\ell,r\geq1,\\
+n,&\min\{\ell,r\}=0,\ n=\max\{\ell,r\}\equiv2\pmod3,\\
+n-1,&\min\{\ell,r\}=0,\ n\not\equiv2\pmod3;
+\end{cases}\\[3pt]
+M^{120}_1(\ell,r)&=
+\begin{cases}
+\infty,&r\geq1,\\
+\ell-1,&r=0,\ 0\leq\ell\leq2,\\
+5(\lfloor\ell/5\rfloor+1)-2,&r=0,\ \ell\geq3;
+\end{cases}\\[3pt]
+M^{180}_1(\ell,r)&=
+\begin{cases}\infty,&r\geq1,\\ \max\{0,\ell-1\},&r=0;\end{cases}\\[3pt]
+M^{210}_1(\ell,r)&=
+\begin{cases}
+\infty,&\ell,r\geq1,\\
+\ell-1,&r=0,\\
+r-2,&\ell=0,\ r\geq1;
+\end{cases}\\[3pt]
+M^{240}_1(\ell,r)&=
+\begin{cases}\infty,&r\geq1,\\ \ell-1,&r=0.\end{cases}
+\end{align*}
+\end{theorem}
+
+\begin{proof}
+The Rule 30 line is \cref{thm:rule30-sharp}.  Rules 60 and 150 have the
+constant-one singleton \(e_0\).  The constant-zero rows
+\(e_{-1}+e_1\) for Rules 90 and 210 and \(e_1\) for Rules 120, 180, and
+240 prove all displayed infinite regions; their all-time mechanisms appear in
+\cref{app:witnesses}.
+
+Every finite \(r=0\) value follows from
+\cref{tab:one-sided-fibres} by taking the first occupied distance beyond
+\(\ell\), as explained after \cref{prop:one-sided-fibres}.  Rule 90 is
+reflection-invariant, which supplies its right axis.  Finally consider Rule
+210 on \([0,r]\).  If \(x_0=1\), then
+\(f_{210}(0,1,c)=0\), so the first comparison fails.  If \(x_0=0\) and
+\(L\geq1\) is the leftmost occupied site, its left edge is exactly
+\(L-t\).  The trace is zero through time \(L-1\) and one at time \(L\),
+giving horizon \(L-2\leq r-2\), with equality for \(e_r\).
+These alternatives exhaust the finite regions.
+\end{proof}
